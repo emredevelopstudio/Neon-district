@@ -67,6 +67,6 @@ Das spielbare Spiel gibt es als Download.
 Code und Spieldesign: *(dein Name)*
 
 Fremde Modelle, Texturen und Sounds stehen mit Quelle und Lizenz in [CREDITS.md](CREDITS.md).
-Die Lizenz für den Code folgt.
+Code: Alle Rechte vorbehalten, nur zum Ansehen (siehe [LICENSE](LICENSE)).
 
 Dieses Spiel steht in keiner Verbindung zu Autoherstellern oder anderen Rennspielen.
