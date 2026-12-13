@@ -1,0 +1,144 @@
+{
+  "rules": {
+    "leaderboards": {
+      ".read": false,
+      ".write": false
+    },
+    "villaStadtblick": {
+      "v1": {
+        "players": {
+          ".indexOn": [
+            "updatedAt"
+          ],
+          ".read": "auth != null && query.orderByChild == 'updatedAt' && query.startAt != null && query.limitToLast != null && query.limitToLast <= 32",
+          "$connection": {
+            ".write": "auth != null && $connection.matches(/^[a-f0-9]{32}$/) && (!data.exists() || data.child('uid').val() == auth.uid) && (!newData.exists() || newData.child('uid').val() == auth.uid)",
+            ".validate": "newData.hasChildren(['uid', 'name', 'vehicle', 'x', 'y', 'z', 'yaw', 'updatedAt']) && (newData.hasChild('drive') ? newData.child('vehicle').val() != '' : newData.child('x').val() > -16.5 && newData.child('x').val() < 16.5 && newData.child('y').val() > -0.5 && newData.child('y').val() < 13 && newData.child('z').val() > -14.5 && newData.child('z').val() < 41.5)",
+            "uid": {
+              ".validate": "newData.isString() && newData.val() == auth.uid"
+            },
+            "name": {
+              ".validate": "newData.isString() && newData.val() == root.child('privateRanked/profiles').child(auth.uid).child('name').val()"
+            },
+            "vehicle": {
+              ".validate": "newData.isString() && (newData.val() == '' || newData.val().matches(/^(bmw|bmw_m4_f82|audi_r8_v10_gt|porsche_911_gt2_rs)$/))"
+            },
+            "x": {
+              ".validate": "newData.isNumber() && newData.val() >= -12000 && newData.val() <= 12000"
+            },
+            "y": {
+              ".validate": "newData.isNumber() && newData.val() >= -500 && newData.val() <= 2500"
+            },
+            "z": {
+              ".validate": "newData.isNumber() && newData.val() >= -12000 && newData.val() <= 12000"
+            },
+            "yaw": {
+              ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() < 360"
+            },
+            "updatedAt": {
+              ".validate": "newData.isNumber() && newData.val() >= now - 3000 && newData.val() <= now"
+            },
+            "drive": {
+              ".validate": "newData.hasChildren(['pitch', 'roll', 'vx', 'vy', 'vz'])",
+              "pitch": {
+                ".validate": "newData.isNumber() && newData.val() >= -180 && newData.val() <= 180"
+              },
+              "roll": {
+                ".validate": "newData.isNumber() && newData.val() >= -180 && newData.val() <= 180"
+              },
+              "vx": {
+                ".validate": "newData.isNumber() && newData.val() >= -180 && newData.val() <= 180"
+              },
+              "vy": {
+                ".validate": "newData.isNumber() && newData.val() >= -180 && newData.val() <= 180"
+              },
+              "vz": {
+                ".validate": "newData.isNumber() && newData.val() >= -180 && newData.val() <= 180"
+              },
+              "$other": {
+                ".validate": false
+              }
+            },
+            "$other": {
+              ".validate": false
+            }
+          }
+        }
+      },
+      "v2": {
+        "players": {
+          ".indexOn": [
+            "updatedAt"
+          ],
+          ".read": "auth != null && query.orderByChild == 'updatedAt' && query.startAt != null && query.limitToLast != null && query.limitToLast <= 32",
+          "$connection": {
+            ".write": "auth != null && $connection.matches(/^[a-f0-9]{32}$/) && (!data.exists() || data.child('uid').val() == auth.uid) && (!newData.exists() || newData.child('uid').val() == auth.uid)",
+            ".validate": "newData.hasChildren(['uid', 'name', 'vehicle', 'x', 'y', 'z', 'yaw', 'updatedAt']) && (!newData.hasChild('drive') || newData.child('vehicle').val() != '')",
+            "uid": {
+              ".validate": "newData.isString() && newData.val() == auth.uid"
+            },
+            "name": {
+              ".validate": "newData.isString() && newData.val() == root.child('privateRanked/profiles').child(auth.uid).child('name').val()"
+            },
+            "vehicle": {
+              ".validate": "newData.isString() && (newData.val() == '' || newData.val().matches(/^(bmw|c63_coupe|bmw_m4_f82|bmw_m4_g82|lamborghini_svj|bugatti_chiron|porsche_911_turbo_s|bmw_m8_f92|porsche_911_gt2_rs|mercedes_s65_w222|bmw_m5_f90|nissan_skyline_rb26|audi_rs6_avant_gt|audi_r8_v10_gt|ferrari_laferrari)$/))"
+            },
+            "x": {
+              ".validate": "newData.isNumber() && newData.val() >= -12000 && newData.val() <= 12000"
+            },
+            "y": {
+              ".validate": "newData.isNumber() && newData.val() >= -500 && newData.val() <= 2500"
+            },
+            "z": {
+              ".validate": "newData.isNumber() && newData.val() >= -12000 && newData.val() <= 12000"
+            },
+            "yaw": {
+              ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() < 360"
+            },
+            "updatedAt": {
+              ".validate": "newData.isNumber() && newData.val() >= now - 3000 && newData.val() <= now"
+            },
+            "drive": {
+              ".validate": "newData.hasChildren(['pitch', 'roll', 'vx', 'vy', 'vz'])",
+              "pitch": {
+                ".validate": "newData.isNumber() && newData.val() >= -180 && newData.val() <= 180"
+              },
+              "roll": {
+                ".validate": "newData.isNumber() && newData.val() >= -180 && newData.val() <= 180"
+              },
+              "vx": {
+                ".validate": "newData.isNumber() && newData.val() >= -180 && newData.val() <= 180"
+              },
+              "vy": {
+                ".validate": "newData.isNumber() && newData.val() >= -180 && newData.val() <= 180"
+              },
+              "vz": {
+                ".validate": "newData.isNumber() && newData.val() >= -180 && newData.val() <= 180"
+              },
+              "$other": {
+                ".validate": false
+              }
+            },
+            "$other": {
+              ".validate": false
+            },
+            "ghost": {
+              ".validate": "newData.isBoolean()"
+            },
+            "appearance": {
+              ".validate": "newData.isNumber() && newData.val() >= 0 && newData.val() < 720 && newData.val() % 1 == 0"
+            }
+          }
+        }
+      }
+    },
+    "ranked": {
+      ".read": false,
+      ".write": false
+    },
+    "privateRanked": {
+      ".read": false,
+      ".write": false
+    }
+  }
+}

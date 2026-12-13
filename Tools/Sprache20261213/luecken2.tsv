@@ -1,0 +1,470 @@
+ anfahren	NeonWorldMap.cs
+Neon District	NeonWorldMap.cs
+Zum markierten Kartenpunkt fahren	NeonWorldMap.cs
+Zum Wegpunkt in 	NeonWorldMap.cs
+ fahren	NeonWorldMap.cs
+Transparent	NeonWorldMap.cs
+Schnellreise …	NeonWorldMap.cs
+Keine Route	NeonWorldMap.cs
+Links abbiegen	NeonWorldMap.cs
+Rechts abbiegen	NeonWorldMap.cs
+Wenden	NeonWorldMap.cs
+Chunk {}-{}	NeonWorldMap.cs
+:ramp:	NeonWorldMap.cs
+Neon Ridge	NeonWorldMap.cs
+SUZUKA CIRCUIT	NeonWorldMap.cs
+Map marker prefab/catalogue missing	NeonWorldMap.Presentation.cs
+Shared IMGUI map marker renderer	NeonWorldMap.Presentation.cs
+Villa / Spielerhaus	NeonWorldMap.Presentation.cs
+Meditation Villa	NeonWorldMap.Presentation.cs
+Stadtblick Immobilien	NeonWorldMap.Presentation.cs
+Fontanelles House	NeonWorldMap.Presentation.cs
+Spielergarage	NeonWorldMap.Presentation.cs
+Tuningwerkstatt	NeonWorldMap.Presentation.cs
+Neon Ridge Raceway	NeonWorldMap.Presentation.cs
+Neon Ring Circuit	NeonWorldMap.Presentation.cs
+Suzuka Circuit	NeonWorldMap.Presentation.cs
+travel:	NeonWorldMap.Presentation.cs
+sprint:	NeonWorldMap.Presentation.cs
+OPEN WORLD   /   GPS & REISEZIELE	NeonWorldMap.Presentation.cs
+Spieler  [C]	NeonWorldMap.Presentation.cs
+Schnellreise	NeonWorldMap.Presentation.cs
+Alle aus	NeonWorldMap.Presentation.cs
+Rennstrecke	NeonWorldMap.Presentation.cs
+Aktive GPS-Route	NeonWorldMap.Presentation.cs
+Wiese / Wald, Park	NeonWorldMap.Presentation.cs
+Industrie	NeonWorldMap.Presentation.cs
+Rennstrecken / Kurbs	NeonWorldMap.Presentation.cs
+{} · über {} km/h	NeonWorldMap.Presentation.cs
+Deine nächste Fahrt	NeonWorldMap.Presentation.cs
+NEON DISTRICT	NeonWorldMap.Presentation.cs
+ min	NeonWorldMap.Presentation.cs
+ Luftlinie	NeonWorldMap.Presentation.cs
+Route planen   ›	NeonWorldMap.Presentation.cs
+Ort 	NeonWorldMap.Presentation.cs
+Zur Startaufstellung reisen	NeonWorldMap.Presentation.cs
+Schnellreise starten	NeonWorldMap.Presentation.cs
+Beim Besuch freischalten	NeonWorldMap.Presentation.cs
+ORTE & ZIELE	NeonWorldMap.Presentation.cs
+Ebene: 	NeonWorldMap.Presentation.cs
+Freigeschaltet · per GPS erreichbar	NeonWorldMap.Look.cs
+1 weiterer Ort	NeonWorldMap.Look.cs
+ weitere Orte	NeonWorldMap.Look.cs
+Kein Wegpunkt gesetzt	NeonWorldMap.Look.cs
+Aktive Route: 	NeonWorldMap.Look.cs
+   |   Distanz: 	NeonWorldMap.Look.cs
+   |   Fahrzeit: ≈ 	NeonWorldMap.Look.cs
+Nitro	VehicleTuning.cs
+Optional camera motion blur	VehicleTuning.cs
+Vorschau verworfen	VehicleTuning.cs
+bremssättel	VehicleTuning.cs
+Turbo	VehicleTuning.cs
+Kompressor	VehicleTuning.cs
+Kraftstoff	VehicleTuning.cs
+Innereien	VehicleTuning.cs
+Automatisch abgestimmt: 	VehicleTuning.cs
+Selected car - bmw	VehicleTuning.cs
+Chiron	VehicleTuning.cs
+Porsche	VehicleTuning.cs
+New car	VehicleTuning.cs
+Skyline	VehicleTuning.cs
+M5 original wheel steer 0	VehicleTuning.cs
+M5 original	VehicleTuning.cs
+G82 replacement steering pivot 1	VehicleTuning.cs
+G82 replacement	VehicleTuning.cs
+M5 original wheel steer 	VehicleTuning.cs
+ steering pivot 	VehicleTuning.cs
+SVJ steering pivot 	VehicleTuning.cs
+M5 F90 wheel steering 	VehicleTuning.cs
+Skyline wheel steering 	VehicleTuning.cs
+ suspension 	VehicleTuning.cs
+M5 original wheel roll 	VehicleTuning.cs
+M5 F90 wheel rolling 	VehicleTuning.cs
+Skyline wheel rolling 	VehicleTuning.cs
+ rolling 	VehicleTuning.cs
+ rolling pivot 	VehicleTuning.cs
+ U/min\n	VehicleTuning.cs
+ Nm\nMAX 	VehicleTuning.cs
+Bisherige Motorbasis bleibt erhalten.	VehicleTuning.cs
+Aufladungsumbau	VehicleTuning.cs
+Aufladung	VehicleTuning.cs
+Engpass: 	VehicleTuning.cs
+EINGEBAUT  	VehicleTuning.cs
+VORHER  	VehicleTuning.cs
+VORSCHAU  	VehicleTuning.cs
+Engpass:	VehicleTuning.cs
+MOTORSTUFE STIMMT TEILE AUTOMATISCH AB	VehicleTuning.cs
+LETZTES ERGEBNIS	VehicleTuning.cs
+ U/min   	VehicleTuning.cs
+MAX 	VehicleTuning.cs
+Motor 	VehicleTuning.cs
+ kW · Rad 	VehicleTuning.cs
+GAS: 	VehicleTuning.cs
+ U/min	VehicleTuning.cs
+Messlauf	VehicleTuning.cs
+Auslauf	VehicleTuning.cs
+Abgeschlossen	VehicleTuning.cs
+Abgebrochen	VehicleTuning.cs
+ZUM TUNEN IM MARKIERTEN BEREICH ANHALTEN	VehicleTuning.cs
+Zum Tunen zuerst anhalten	VehicleTuning.cs
+Fahrwerk	VehicleTuning.WorkshopUI.cs
+Antrieb	VehicleTuning.WorkshopUI.cs
+Optik	VehicleTuning.WorkshopUI.cs
+Motorblock	VehicleTuning.WorkshopUI.cs
+Bremskraft	VehicleTuning.WorkshopUI.cs
+Reifenabstimmung (bisherig)	VehicleTuning.WorkshopUI.cs
+Abgasanlage	VehicleTuning.WorkshopUI.cs
+Antriebsart	VehicleTuning.WorkshopUI.cs
+Bisheriger Einbau	VehicleTuning.WorkshopUI.cs
+Serienantrieb	VehicleTuning.WorkshopUI.cs
+Serie · Saugmotor	VehicleTuning.WorkshopUI.cs
+Serie	VehicleTuning.WorkshopUI.cs
+Je Stufe 15 % steifere Stabilisatoren gegen Seitenneigung.	VehicleTuning.WorkshopUI.cs
+  ›  TEILE	VehicleTuning.WorkshopUI.cs
+  ›  VARIANTEN	VehicleTuning.WorkshopUI.cs
+Workshop edge shading	VehicleTuning.WorkshopUI.cs
+{} · {} % Teilerabatt · +{} % Zeitrennen/Drift	VehicleTuning.WorkshopUI.cs
+Schaltpause: {} → {} s	VehicleTuning.WorkshopUI.cs
+Bremsmoment: {} → {} Nm	VehicleTuning.WorkshopUI.cs
+Handbremsmoment: {} → {} Nm	VehicleTuning.WorkshopUI.cs
+Federsteifigkeit: {} → {}	VehicleTuning.WorkshopUI.cs
+Stabilisatorsteifigkeit: {} → {}	VehicleTuning.WorkshopUI.cs
+Vorschau · 	VehicleTuning.WorkshopUI.cs
+Variante ansehen	VehicleTuning.WorkshopUI.cs
+Teile ansehen	VehicleTuning.WorkshopUI.cs
+Eingebaut	VehicleTuning.WorkshopUI.cs
+Gekauft	VehicleTuning.WorkshopUI.cs
+Elite	VehicleTuning.WorkshopUI.cs
+Racing	VehicleTuning.WorkshopUI.cs
+Racing+	VehicleTuning.WorkshopUI.cs
+Performance	VehicleTuning.WorkshopUI.cs
+Performance+	VehicleTuning.WorkshopUI.cs
+Sport	VehicleTuning.WorkshopUI.cs
+Sport+	VehicleTuning.WorkshopUI.cs
+Drift	VehicleTuning.WorkshopUI.cs
+Heck	VehicleTuning.WorkshopUI.cs
+Grip	VehicleTuning.WorkshopUI.cs
+Tief	VehicleTuning.WorkshopUI.cs
+Allrad	VehicleTuning.WorkshopUI.cs
+Steif	VehicleTuning.WorkshopUI.cs
+Stufe 3	VehicleTuning.WorkshopUI.cs
+Teil erforderlich	VehicleTuning.WorkshopUI.cs
+ · {} Cr fehlen	VehicleTuning.WorkshopUI.cs
+Teile ansehen  [Y]	VehicleTuning.WorkshopUI.cs
+Teile ansehen  [TAB]	VehicleTuning.WorkshopUI.cs
+•     NEON  /  PERFORMANCE     •••	VehicleTuning.WorkshopUI.cs
+•     NEON  /  KAROSSERIE     •••	VehicleTuning.WorkshopUI.cs
+IM BESITZ	VehicleTuning.WorkshopUI.cs
+Karosserielack	VehicleTuning.WorkshopUI.cs
+Beschreibung	VehicleTuning.WorkshopUI.cs
+Varianten ansehen	VehicleTuning.WorkshopUI.cs
+Vergleich · 	VehicleTuning.WorkshopUI.cs
+Auswahl {} / {}	VehicleTuning.WorkshopUI.cs
+Derzeit eingebaut	VehicleTuning.WorkshopUI.cs
+Dir fehlen {} Cr	VehicleTuning.WorkshopUI.cs
+Teil einbauen	VehicleTuning.WorkshopUI.cs
+Eingebaut · 	VehicleTuning.WorkshopUI.cs
+Bisherigen Einbau wiederherstellen	VehicleTuning.WorkshopUI.cs
+Bremsmoment [Nm]	VehicleTuning.WorkshopUI.cs
+Motorleistung [PS]	VehicleTuning.WorkshopUI.cs
+Max. Drehmoment [Nm]	VehicleTuning.WorkshopUI.cs
+Schaltzeit [s]	VehicleTuning.WorkshopUI.cs
+Seitenhaftung · Reifenfaktor	VehicleTuning.WorkshopUI.cs
+Handbremsmoment [Nm]	VehicleTuning.WorkshopUI.cs
+Federsteifigkeit · Faktor	VehicleTuning.WorkshopUI.cs
+Stabilisatorsteifigkeit · Faktor	VehicleTuning.WorkshopUI.cs
+KLASSE / PI    {}  →  {}	VehicleTuning.WorkshopUI.cs
+Engpass	VehicleTuning.WorkshopUI.cs
+Stick / D-Pad · Navigation	VehicleTuning.WorkshopUI.cs
+↑↓ Einstellung   ←→ Wert	VehicleTuning.WorkshopUI.cs
+←→ Stufe	VehicleTuning.WorkshopUI.cs
+ Vergleich	VehicleTuning.WorkshopUI.cs
+Lack & Details	VehicleTuning.VisualWorkshop.cs
+Vorderachse	VehicleTuning.VisualWorkshop.cs
+Hinterachse	VehicleTuning.VisualWorkshop.cs
+ gemeinsam.\nAndere Achse bleibt unverändert.\nReifen und Bremsen bleiben erhalten.	VehicleTuning.VisualWorkshop.cs
+Original / Teil eingebaut	VehicleTuning.VisualWorkshop.cs
+Einbauen & speichern	VehicleTuning.VisualWorkshop.cs
+Fahrzeuglicht: 	VehicleTuning.VisualWorkshop.cs
+↑ Fahrzeugaktionen    ↓ Teile    ←→ Wechseln	VehicleTuning.VisualWorkshop.cs
+Haube 	VehicleTuning.PresentationControls.cs
+Drehmoment [Nm]	VehicleTuning.WorkshopPresentation.cs
+Vmax [km/h]	VehicleTuning.WorkshopPresentation.cs
+Garage floor	GarageFirstPerson.cs
+Villa front door	GarageFirstPerson.cs
+Villa front interior door	GarageFirstPerson.cs
+Workshop floor	GarageFirstPerson.cs
+ ansprechen	GarageFirstPerson.cs
+TAB / 	GarageFirstPerson.cs
+ ansehen	GarageFirstPerson.cs
+  Einsteigen	GarageFirstPerson.cs
+  Aussteigen	GarageFirstPerson.cs
+MEINE GARAGE  /  FAHRZEUG	GarageVehicleUI.cs
+KLASSE / PI	GarageVehicleUI.cs
+KILOMETERSTAND  ·  	GarageVehicleUI.cs
+ANTRIEBSMOMENT*	GarageVehicleUI.cs
+BREMSMOMENT*	GarageVehicleUI.cs
+DIREKT FAHREN	GarageVehicleUI.cs
+HAUBE ZU	GarageVehicleUI.cs
+HAUBE AUF	GarageVehicleUI.cs
+HAUBE –	GarageVehicleUI.cs
+KOFFERRAUM ZU	GarageVehicleUI.cs
+KOFFERRAUM AUF	GarageVehicleUI.cs
+KOFFERRAUM –	GarageVehicleUI.cs
+ ABSENKEN	GarageVehicleUI.cs
+Selected car - porsche_911_gt3_rs_992	GarageWorkshopInteractions.cs
+Villa Lift pad	GarageWorkshopInteractions.cs
+Motor gestartet	GarageWorkshopInteractions.cs
+Motor ausgeschaltet	GarageWorkshopInteractions.cs
+Zum Ausschalten zuerst anhalten	GarageWorkshopInteractions.cs
+ starten	GarageWorkshopInteractions.cs
+ Motor	GarageWorkshopInteractions.cs
+Fahrzeugtablet	NeonVillaTablet.cs
+ – Villa verlassen	NeonVillaTablet.cs
+SAMMLUNG WIRD GELADEN	NeonVillaTabletDeviceView.cs
+  /  FAHRZEUGE AUSWAEHLEN	NeonVillaTabletDeviceView.cs
+DEINE PRIVATE FAHRZEUGSAMMLUNG	NeonVillaTabletDeviceView.cs
+  FAHRZEUGE	NeonVillaTabletDeviceView.cs
+Tablet model presentation	NeonVillaTabletPresentation.cs
+Preview - 	NeonVillaTabletPresentation.cs
+Tablet 	NeonVillaTabletPresentation.cs
+Tablet rounded panel	NeonVillaTabletPresentation.cs
+Segoe UI	NeonVillaTabletPresentation.cs
+Arial	NeonVillaTabletPresentation.cs
+ %  ·  FAHRZEUGWAHL	NeonVillaTabletPresentation.cs
+NEON  /  FAHRZEUGSAMMLUNG	NeonVillaTabletPresentation.cs
+  ·  Gesamte Sammlung	NeonVillaTabletPresentation.cs
+Modell suchen …	NeonVillaTabletPresentation.cs
+Rang	NeonVillaTabletPresentation.cs
+RANG / PI	NeonVillaTabletPresentation.cs
+ kg  ·  Werte inklusive deiner gespeicherten Upgrades	NeonVillaTabletPresentation.cs
+RUNDEN. REKORDE. PLATZIERUNGEN.	NeonLeaderboardDeviceView.cs
+GEMEINSAME ONLINE-ZEITEN	NeonLeaderboardDeviceView.cs
+Timing tablet surface	NeonLeaderboardPresentation.cs
+Consolas	NeonLeaderboardPresentation.cs
+Courier New	NeonLeaderboardPresentation.cs
+Kurzstrecke	NeonLeaderboardPresentation.cs
+Rundenzeit	NeonLeaderboardPresentation.cs
+Frühere Wertung	NeonLeaderboardPresentation.cs
+TIMING  /  	NeonLeaderboardPresentation.cs
+nicht erreichbar	NeonLeaderboardPresentation.cs
+ONLINE · LADEN	NeonLeaderboardPresentation.cs
+ONLINE · TRAINING	NeonLeaderboardPresentation.cs
+ONLINE · LIVE	NeonLeaderboardPresentation.cs
+LOKALES PROFIL	NeonLeaderboardPresentation.cs
+NEON  /  TIMING TERMINAL	NeonLeaderboardPresentation.cs
+Neon Ring	NeonLeaderboardPresentation.cs
+ANGEMELDET ALS	NeonLeaderboardPresentation.cs
+DEIN PROFIL	NeonLeaderboardPresentation.cs
+Profilname bearbeiten  ›	NeonLeaderboardPresentation.cs
+Gemeinsame Bestenliste	NeonLeaderboardPresentation.cs
+BESTZEIT DIESER WERTUNG	NeonLeaderboardPresentation.cs
+DEINE BESTZEIT	NeonLeaderboardPresentation.cs
+GEWERTETE ZEITEN	NeonLeaderboardPresentation.cs
+gemeinsam · Top 100	NeonLeaderboardPresentation.cs
+in deinem Profil	NeonLeaderboardPresentation.cs
+FAHRZEUG / MODUS	NeonLeaderboardPresentation.cs
+Abgesichertes Training	NeonLeaderboardPresentation.cs
+DEINE ZEIT	NeonLeaderboardPresentation.cs
+EIGENES PROFIL	NeonLeaderboardPresentation.cs
+Neon Ridge Raceway runtime	NeonRidgeSession.cs
+Ergebnis · 	NeonRidgeSession.cs
+)} · {Format(timing.TotalTime)} · +{credits:N0} Cr	NeonRidgeSession.cs
+Freies Fahren	NeonRidgeSession.cs
+Zeitrennen	NeonRidgeSession.cs
+Training	NeonRidgeSession.cs
+BMW M3 E92	NeonRidgeSession.cs
+Mercedes C63	NeonRidgeSession.cs
+BMW M4 F82	NeonRidgeSession.cs
+BMW M4 G82	NeonRidgeSession.cs
+Bugatti Chiron	NeonRidgeSession.cs
+Lamborghini Aventador SVJ	NeonRidgeSession.cs
+Porsche 911 Turbo S	NeonRidgeSession.cs
+Frontantrieb	NeonRidgeSession.cs
+Heckantrieb	NeonRidgeSession.cs
+NEON RIDGE RACEWAY – 	NeonRidgeSession.cs
+Zur Open World	NeonRidgeSession.cs
+\nZeit 	NeonRidgeSession.cs
+ s\nSession-Bestzeit 	NeonRidgeSession.cs
+\nSektoren 	NeonRidgeSession.cs
+Startplatz belegt – bitte kurz warten	NeonRingSession.cs
+Session beenden	NeonRingSession.cs
+NEON RING · ZEITRENNEN	NeonRingSession.cs
+NEON RING · FREIES FAHREN	NeonRingSession.cs
+Gold	NeonCitySprintController.cs
+Silber	NeonCitySprintController.cs
+Bronze	NeonCitySprintController.cs
+ Start	NeonCitySprintController.cs
+ZIEL · 	NeonCitySprintController.cs
+ Abbruch	NeonCitySprintController.cs
+{} Start · {} km	NeonCitySprintController.cs
+Highscore {} · {}	NeonDriftZoneController.UI.cs
+Freies Driften	NeonDriftZoneController.UI.cs
+Restzeit {}:{}	NeonDriftZoneController.UI.cs
+Gold erreicht	NeonDriftZoneController.UI.cs
+DRIFTKAI  ·  {}	NeonDriftZoneController.UI.cs
+{} Punkte	NeonDriftZoneController.UI.cs
+Combo +{} ×{}  ·  {}	NeonDriftZoneController.UI.cs
++{} Punkte gesichert	NeonDriftZoneController.UI.cs
+Kollision	NeonDriftZoneController.UI.cs
+Dreher	NeonDriftZoneController.UI.cs
+Stillstand	NeonDriftZoneController.UI.cs
+Wertungszone verlassen	NeonDriftZoneController.UI.cs
+ · Combo −{}	NeonDriftZoneController.UI.cs
+Zurück in die Wertungszone fahren	NeonDriftZoneController.UI.cs
+  Versuch beenden	NeonDriftZoneController.UI.cs
+{} Punkte · {}	NeonDriftZoneController.UI.cs
+Neuer Rekord · bisher {}	NeonDriftZoneController.UI.cs
+Highscore {}	NeonDriftZoneController.UI.cs
+ · inkl. Erstbonus	NeonDriftZoneController.UI.cs
+ · Wiederholungsbonus	NeonDriftZoneController.UI.cs
+Rennsession zuerst verlassen.	NeonDroneMode.cs
+{} km/h     {} m AGL	NeonDroneMode.cs
+Tempo {} m/s · Kollision {}	NeonDroneMode.cs
+Lade Umgebung …	NeonDroneMode.cs
+Freier Flug	NeonDroneMode.cs
+Suzuka starten [	NeonSuzukaLapTimer.cs
+SUZUKA · 	NeonSuzukaLapTimer.cs
+Beschleunigung	NeonGarageShowroom.View.cs
+Geschwindigkeit	NeonGarageShowroom.View.cs
+Bremsleistung	NeonGarageShowroom.View.cs
+Getunt  ·  Serie 	NeonGarageShowroom.View.cs
+Motor	NeonGarageShowroom.View.cs
+Max. Drehmoment	NeonGarageShowroom.View.cs
+Werte inkl. Tuning  ·  Serie 	NeonGarageShowroom.View.cs
+ Teile verbaut	NeonGarageShowroom.View.cs
+Vergleich	NeonGarageShowroom.View.cs
+Klasse	NeonGarageShowroom.View.cs
+Hinterrad	NeonGarageShowroom.View.cs
+Karosserie	NeonGarageShowroom.View.cs
+Front	NeonGarageShowroom.View.cs
+Seite	NeonGarageShowroom.View.cs
+Innen	NeonGarageShowroom.View.cs
+Fahren	NeonGarageShowroom.View.cs
+Fahrzeugdaten	NeonGarageShowroom.View.cs
+Vergleich beenden	NeonGarageShowroom.View.cs
+Vergleichen	NeonGarageShowroom.View.cs
+Einsteigen	NeonGarageShowroom.View.cs
+Innenraum ansehen	NeonGarageShowroom.View.cs
+Tuning & Anpassung	NeonGarageShowroom.View.cs
+ absenken	NeonGarageShowroom.cs
+Keine beweglichen Karosserieteile	NeonGarageShowroom.cs
+Villa parked - 	NeonGarageShowroom.cs
+Selected car - 	NeonGarageShowroom.cs
+Imported BMW (visual)	NeonGarageShowroom.cs
+FAIL abort 	NeonGarageShowroomQa.cs
+PASS 	NeonGarageShowroomQa.cs
+ checks	NeonGarageShowroomQa.cs
+FAIL 	NeonGarageShowroomQa.cs
+FAIL runtime 	NeonGarageShowroomQa.cs
+Nach Neuladen der Welt (Startmenue-Weg) ist das Garagenmenue installiert	NeonGarageShowroomQa.cs
+diagnostic run (no saves)	NeonGarageShowroomQa.cs
+garage components installed	NeonGarageShowroomQa.cs
+Aufloesung 	NeonGarageShowroomQa.cs
+, Profil 	NeonGarageShowroomQa.cs
+id;Hersteller;Modell;Klasse;PS;Nm;kg;0-100 s;Vmax km/h;Brems g;Antrieb;Gaenge;Hubraum;Reifen vorn;Reifen hinten;Getriebe	NeonGarageShowroomQa.cs
+Daten 	NeonGarageShowroomQa.cs
+Serienzustand korrekt erkannt 	NeonGarageShowroomQa.cs
+, Teile 	NeonGarageShowroomQa.cs
+Tuning wirkt auf Werte 	NeonGarageShowroomQa.cs
+Isolierte Einstellungen: 	NeonGarageShowroomQa.cs
+ Fahrzeuge im Besitz	NeonGarageShowroomQa.cs
+Villa betreten	NeonGarageShowroomQa.cs
+zu Fuss in der Garage	NeonGarageShowroomQa.cs
+Standplatz neben dem aktiven Fahrzeug	NeonGarageShowroomQa.cs
+Menue erscheint beim Hinlaufen (Laufen frei) [nah=	NeonGarageShowroomQa.cs
+ aktiv=	NeonGarageShowroomQa.cs
+ offen=	NeonGarageShowroomQa.cs
+ gesperrt=	NeonGarageShowroomQa.cs
+Lauf-Hinweise ausgeblendet, solange das Menue steht	NeonGarageShowroomQa.cs
+Fahrzeugdaten aus dem Hinlauf-Menue	NeonGarageShowroomQa.cs
+Zurueck: Menue bleibt aus, bis man sich abwendet	NeonGarageShowroomQa.cs
+Lauf-Hinweise nach dem Schliessen wieder da	NeonGarageShowroomQa.cs
+Showroom uebernimmt das Menue	NeonGarageShowroomQa.cs
+Kamera umkreist das Fahrzeug (	NeonGarageShowroomQa.cs
+Ansicht 	NeonGarageShowroomQa.cs
+Kamera nicht in Wand/Fahrzeug (	NeonGarageShowroomQa.cs
+Drehen per Eingabe	NeonGarageShowroomQa.cs
+Innenraumkamera	NeonGarageShowroomQa.cs
+INFO Innenraum fuer 	NeonGarageShowroomQa.cs
+Vergleichsfahrzeug wechseln	NeonGarageShowroomQa.cs
+Untermenue Karosserie	NeonGarageShowroomQa.cs
+Untermenue zurueck	NeonGarageShowroomQa.cs
+Tuning in der Garage ehrlich als nicht verfuegbar markiert	NeonGarageShowroomQa.cs
+Fahrzeuge in der Garage: 	NeonGarageShowroomQa.cs
+Standplatz an 	NeonGarageShowroomQa.cs
+Hinlaufen zu 	NeonGarageShowroomQa.cs
+: Menueblock erscheint	NeonGarageShowroomQa.cs
+Daten angezeigt fuer 	NeonGarageShowroomQa.cs
+alle 	NeonGarageShowroomQa.cs
+ Garagenfahrzeuge per Hinlaufen (	NeonGarageShowroomQa.cs
+aktives Fahrzeug unveraendert	NeonGarageShowroomQa.cs
+Verkaufsdialog ueber bestehende Aktion	NeonGarageShowroomQa.cs
+Showroom bleibt waehrend Dialog geschlossen	NeonGarageShowroomQa.cs
+Menue geschlossen, Gehen freigegeben	NeonGarageShowroomQa.cs
+Kamera exakt zurueckgegeben	NeonGarageShowroomQa.cs
+zurueck zum aktiven Fahrzeug	NeonGarageShowroomQa.cs
+Menue erneut oeffnen	NeonGarageShowroomQa.cs
+Einsteigen ueber Menue	NeonGarageShowroomQa.cs
+Villa parked	NeonGarageShowroomQa.cs
+Bild 	NeonGarageShowroomQa.cs
+FAIL Bild 	NeonGarageShowroomQa.cs
+Voraussetzung fehlt: 	NeonGarageShowroomQa.cs
+M3 GTS (E92)	NeonVehicleSpecSheet.cs
+Sportcoupé	NeonVehicleSpecSheet.cs
+Saugmotor	NeonVehicleSpecSheet.cs
+Schaltgetriebe	NeonVehicleSpecSheet.cs
+C 63 Coupé	NeonVehicleSpecSheet.cs
+Biturbo	NeonVehicleSpecSheet.cs
+Automatik (AMG Speedshift MCT)	NeonVehicleSpecSheet.cs
+M4 Coupé (F82)	NeonVehicleSpecSheet.cs
+Reihensechszylinder	NeonVehicleSpecSheet.cs
+M4 Competition Coupé (G82)	NeonVehicleSpecSheet.cs
+Automatik (M Steptronic)	NeonVehicleSpecSheet.cs
+Bugatti	NeonVehicleSpecSheet.cs
+Hypersportwagen	NeonVehicleSpecSheet.cs
+Doppelkupplung (DSG)	NeonVehicleSpecSheet.cs
+Lamborghini	NeonVehicleSpecSheet.cs
+Aventador SVJ	NeonVehicleSpecSheet.cs
+Supersportwagen	NeonVehicleSpecSheet.cs
+Automatisiert (ISR)	NeonVehicleSpecSheet.cs
+911 Turbo S (992)	NeonVehicleSpecSheet.cs
+Sportwagen	NeonVehicleSpecSheet.cs
+Doppelkupplung (PDK)	NeonVehicleSpecSheet.cs
+Carbon-Keramik (PCCB)	NeonVehicleSpecSheet.cs
+M8 Coupé (F92)	NeonVehicleSpecSheet.cs
+Gran Turismo	NeonVehicleSpecSheet.cs
+Sportlimousine	NeonVehicleSpecSheet.cs
+Nissan	NeonVehicleSpecSheet.cs
+Skyline GT-R (R34)	NeonVehicleSpecSheet.cs
+Doppelkupplung	NeonVehicleSpecSheet.cs
+Toyota	NeonVehicleSpecSheet.cs
+Supra Turbo (A80)	NeonVehicleSpecSheet.cs
+Audi	NeonVehicleSpecSheet.cs
+R8 V10 GT RWD	NeonVehicleSpecSheet.cs
+Doppelkupplung (S tronic)	NeonVehicleSpecSheet.cs
+Ferrari	NeonVehicleSpecSheet.cs
+V12 + Elektromotor	NeonVehicleSpecSheet.cs
+Saugmotor + HY-KERS	NeonVehicleSpecSheet.cs
+Unbekannt	NeonVehicleSpecSheet.cs
+Allradantrieb	NeonVehicleSpecSheet.cs
+Hinterradantrieb	NeonVehicleSpecSheet.cs
+Cockpit bedienen	NeonTwoCarCockpitControls.cs
+Cockpit	NeonTwoCarCockpitControls.cs
+Bildschirm umschalten	NeonTwoCarCockpitControls.cs
+Motor ausschalten	NeonTwoCarCockpitControls.cs
+Motor starten	NeonTwoCarCockpitControls.cs
+Fern: an	NeonTwoCarCockpitControls.cs
+Fern: aus	NeonTwoCarCockpitControls.cs
+Warnblinker: an	NeonTwoCarCockpitControls.cs
+Warnblinker: aus	NeonTwoCarCockpitControls.cs
+Display	NeonTwoCarCockpitControls.cs
+Warnblinker	NeonTwoCarCockpitControls.cs
+START IN 	NeonRaceStart.cs
+LOS!	NeonRaceStart.cs
+LOS!  ·  	NeonRaceStart.cs
+Traceback (most recent call last):
+  File "C:\Users\Emre\Desktop\auto game\Unity-Umstieg\NeonDistrictUnity\Tools\Sprache20261213\luecken.py", line 15, in <module>
+    for line in open(f, encoding='utf-8-sig'):
+                ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+OSError: [Errno 22] Invalid argument: 'Assets/Scripts/OpenWorld/NeonVenueNotice*.cs'

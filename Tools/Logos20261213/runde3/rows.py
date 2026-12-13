@@ -1,0 +1,66 @@
+# Blank rows (same strings as NeonNoBadges.BlankRows) with the extracted file used for the offline preview.
+R = []
+def row(s, f=None): R.append((s, f))
+W = "untitledAudi_R8V10GTRewardRecycled_2023_Wheel1A_3D_3DWheel2A_Material1"
+C = "wheeMercedesAMG_S63CoupeRewardRecycled_2020_Wheel1A_3D_3DWh_c96cb19"
+# ---- tyres: o:cu,cv,r0,r1[,refU,refV] ring; with a reference point the ring copies the text-free direction (normals turned along)
+row("car_bmw_m3e92gts_2012_Mesh:M_Tire_High*|phong11*|*||o:0.5,0.5,0.36,0.495,0.809,0.201|n", "e92/image_0_normal.png")
+row(f"*|{C}|*||o:0.5,0.5,0.30,0.357,0.767,0.306", "c63/image_0_base.png")
+row(f"*|{C}|*||o:0.5,0.5,0.30,0.357,0.767,0.306|n", "c63/image_1_normal.png")
+row("*|4k_tire|*||o:0.5,0.5,0.36,0.50,0.077,0.575", "svj/4k_df.png")
+row("*|4k_tire|*||o:0.5,0.5,0.36,0.50,0.077,0.575|n", "svj/4k_nr.png")
+row("*|wheel|image_0||o:0.5,0.5,0.30,0.375,0.67,0.794", "gt2/image_0_base.png")
+row("*|wheel|image_0|@0.45,0.93|0,0.86,0.40,1", "gt2/image_0_base.png")
+row("*|wheel|image_2||o:0.5,0.5,0.30,0.375,0.67,0.794|n", "gt2/image_2_normal.png")
+row("*|wheel|image_2|128,128,255|0,0.86,0.40,1|n", "gt2/image_2_normal.png")
+row(f"*|{W}|*|30,30,30|0,0,0.371,0.186", "r8/image_3_base.png")
+row(f"*|{W}|*|@0.13,0.5|0,0.189,0.111,0.851", "r8/image_3_base.png")
+row(f"*|{W}|*||o:0.5,0.5,0.32,0.376,0.82,0.358", "r8/image_3_base.png")
+row(f"*|{W}|*|128,128,255|0,0,0.371,0.186|n", "r8/image_5_normal.png")
+row(f"*|{W}|*||o:0.5,0.5,0.32,0.376,0.82,0.358|n", "r8/image_5_normal.png")
+row("*|tyre side wall|*|254,254,254||n")
+row("*|EXT_TYRE|EXT_NEOVA_DIFFUSE|@0.40,0.87|0.155,0.84,0.24,0.92;0.66,0.84,0.85,0.92", "r34/EXT_NEOVA_DIFFUSE.png")
+row("*|EXT_THREAD|EXT_NEOVA_DIFFUSE|@0.40,0.87|0.155,0.84,0.24,0.92;0.66,0.84,0.85,0.92", "r34/EXT_NEOVA_DIFFUSE.png")
+row("*|EXT_TYRE|EXT_NEOVA_NM|@0.40,0.87|0.155,0.84,0.24,0.92;0.66,0.84,0.85,0.92|n", "r34/EXT_NEOVA_NM.png")
+row("*|EXT_THREAD|EXT_NEOVA_NM|@0.40,0.87|0.155,0.84,0.24,0.92;0.66,0.84,0.85,0.92|n", "r34/EXT_NEOVA_NM.png")
+# ---- wheels, hubs, calipers
+row("*|Vehicle_Exterior_mm_wheel|*|@0.60,0.49|0.435,0.425,0.555,0.55", "m5-bmw_m5_f90_outpiston/image_2_base.png")
+row("*|Vehicle_Exterior_mm_wheel|*|@0.30,0.90|0,0.77,0.215,0.995;0.735,0.875,0.875,0.965", "m5-bmw_m5_f90_outpiston/image_2_base.png")
+row("*|Vehicle_Exterior_mm_misc|*|@0.09,0.955|0.104,0.94,0.152,0.968", "m5-bmw_m5_f90_outpiston/image_0_base.png")
+row("*|material|image_6|22,22,24|0.55,0.355,0.965,0.77", "e46-Fahrzeuge/image_6_base.png")
+row("*|material|image_6|0,0,0|0.885,0.185,0.98,0.35", "e46-Fahrzeuge/image_6_base.png")
+row("*|inner_rim|image_6|22,22,24|0.55,0.355,0.965,0.77", None)
+row("*|inner_rim|image_6|0,0,0|0.885,0.185,0.98,0.35", None)
+row("*|tciiicentercap|*||m:0.54,0.43,0.90,0.585", "r34/TCIII_Center_Cap.png")
+# ---- interiors
+for m in ("Symbols", "Symbols 2", "Symbols Emissive"):
+    row(f"*|{m}|Symbols|@0.45,0.25|0.40,0,0.64,0.045;0.02,0.05,0.33,0.36;0.49,0.065,1,0.115;0,0.365,0.41,0.51;0.495,0.65,0.69,0.72;0.505,0.885,0.58,0.96;0.515,0.825,0.67,0.88", "bmw_m4_g82_neues_modell/image_2_base.png")
+row("int_consoledisplay|screen|*|6,6,8", None)
+row("*|r35_screen|*|6,6,8", None)
+row("*|r35_steeringwheel|*|@0.60,0.55|0.645,0.40,0.835,0.68", "r35-nissan_gtr_r35_interior_blacksnow/image_19_base.png")
+row("*|r35_gauges|*|@0.45,0.60|0.48,0.60,0.64,0.675", "r35-nissan_gtr_r35_interior_blacksnow/image_21_base.png")
+row("*|TwiXeR_992_ID06_stitch_001|*|10,10,10", None)
+for m in ("TwiXeR_992_symbols_6", "TwiXeR_992_gauges_9000.001_0*"):
+    row(f"*|{m}|*|@0.12,0.665|0.41,0.112,0.565,0.142;0.135,0.535,0.245,0.575;0.135,0.585,0.445,0.64;0.475,0.415,0.57,0.442", "gt3/image_7_base.png")
+row("*|Inside_stickers|*|@0.70,0.995|0.755,0.755,0.99,0.985", "laf/image_3_base.png")
+row("*|Inside_stickers|*|@0.70,0.60|0.72,0.525,0.835,0.65", "laf/image_3_base.png")
+row("*|Inside_stickers|*|@0.62,0.25|0.56,0.17,0.70,0.24", "laf/image_3_base.png")
+row("*|Inside_stickers|*|@0.15,0.05|0,0,0.115,0.115;0.415,0,0.54,0.07", "laf/image_3_base.png")
+row("*|untitledAudi_R8V10GTRewardRecycled_2023InteriorC_Material1|*|@0.25,0.57|0.305,0.535,0.475,0.615;0.285,0.71,0.40,0.76", "r8/image_10_base.png")
+row("*|untitledAudi_R8V10GTRewardRecycled_2023InteriorC_Material1|*|@0.76,0.215|0.78,0.16,0.995,0.205", "r8/image_10_base.png")
+for m in ("Steering wheel", "Dynamic", "Central console"):
+    row(f"*|{m}|Interior details|@0.30,0.20|0.16,0.165,0.30,0.20", "amg/image_2_base.png")
+    row(f"*|{m}|Interior details|@0.55,0.33|0.55,0.265,0.78,0.315", "amg/image_2_base.png")
+row("*|INT_DEcals|INT_Decals|@0.5,0.80|0.81,0.82,1,0.985;0,0.495,0.165,0.57;0.81,0.535,1,0.665", "r34/INT_Decals.png")
+row("*|dash_text|*|@0.5,0.6|0,0.19,0.398,0.285", "r34/dash_text.png")
+for m in ("HELLA_HORN", "HELLA_HORN_GLOSS"):
+    row(f"*|{m}|*|41,42,41|0.54,0.17,0.80,0.38", "r34/Hella_horn.png")
+for m in ("INT_Details_Extra", "INT_Plastic", "INT_Metal", "interior_logo"):
+    row(f"*|{m}|INT_Details_EXTRA|@0.95,0.80|0.52,0.65,0.92,0.96", "r34/INT_Details_EXTRA.png")
+row("bmw_e46m3_05_cockpit*|*|image_9|48,55,59|0.155,0.08,0.255,0.14", "e46-Fahrzeuge/image_9_base.png")
+row("bmw_e46m3_05_cockpit*|*|image_9|@0.07,0.05|0.025,0.43,0.305,0.48;0.64,0.48,0.765,0.55;0.585,0.84,0.745,1;0.40,0.365,0.485,0.41", "e46-Fahrzeuge/image_9_base.png")
+row("*|m8f92_Interior*|*|@0.37,0.385|0.14,0.365,0.355,0.40", "m8-bmw_m8_f92_sketchfab_interior_source/image_5_base.png")
+for m in ("Steering wheel", "Dynamic", "Central console"):
+    row(f"*|{m}|Interior details|201,203,204|0.31,0.605,0.36,0.65;0.212,0.808,0.268,0.858", "amg/image_2_base.png")
+row("*|Speakers|*|@0.5,0.02|0.465,0.45,0.53,0.555", "amg/image_7_base.png")
+row("*|Speakers doors|*|@0.95,0.95|o:0.255,0.10,0,0.022;o:0.64,0.22,0,0.022;o:0.36,0.53,0,0.022;0.455,0.355,0.585,0.41;0.415,0.665,0.55,0.72", "amg/image_12_base.png")

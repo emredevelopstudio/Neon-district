@@ -1,0 +1,746 @@
+# Ganze Saetze, die der Code aus Teilen zusammensetzt (Deutsch<TAB>Englisch, {} = Taste/Name/Zahl). Vorrang vor Teilstuecken.
+Hebebühne zuerst mit {} absenken	Lower the car lift first with {}
+NEON RIDGE RACEWAY – {} zum Betreten (anhalten)	NEON RIDGE RACEWAY – {} to enter (stop)
+Hebebühne mit {} absenken, bevor du einsteigst	Lower the car lift with {} before you get in
+Hebebühne mit {} absenken, bevor du aussteigst	Lower the car lift with {} before you get out
+Motor mit {} starten	Start the engine with {}
+Zum ausgewählten Auto gehen, dann {} drücken	Walk to the selected car, then press {}
+Hebebühne freihalten, dann {} drücken	Keep the car lift clear, then press {}
+Hebebühne angehalten · Bereich freimachen und {} drücken	Car lift stopped · clear the area and press {}
+Hebebühne oben · {} zum Absenken	Car lift up · {} to lower
+Nitro {} gedrückt halten. Am meisten bringt es auf langen Geraden.	Hold nitro {}. It helps most on long straights.
+Handbremse {} kurz ziehen, dann kommt der Wagen in engen Kurven quer.	Pull the handbrake {} briefly and the car goes sideways in tight corners.
+Karte {}: Im stehenden Wagen kannst du zu entdeckten Orten schnellreisen.	Map {}: when the car is standing still you can fast travel to discovered places.
+Festgefahren? {} setzt dein Auto zurück auf die Straße.	Stuck? {} puts your car back on the road.
+Kamera {}  ·  Licht {}  ·  Fernlicht {}	Camera {}  ·  Lights {}  ·  High beam {}
+Festgefahren?	Stuck?
+Fernlicht	High beam
+SHIFT RECHTS	RIGHT SHIFT
+STRG	CTRL
+STRG RECHTS	RIGHT CTRL
+ALT RECHTS	RIGHT ALT
+LEERTASTE	SPACE
+Unten	Lower
+Oben	Upper
+D E I N  S P I E L	Y O U R  G A M E
+D I E   S T A D T   G E H Ö R T   D E N   S C H N E L L S T E N	T H E   C I T Y   B E L O N G S   T O   T H E   F A S T E S T
+D R O H N E N M O D U S	D R O N E  M O D E
+R E N N E N  ·  {}	R A C E S  ·  {}
+S P I E L F O R T S C H R I T T	G A M E  P R O G R E S S
+T I P P	T I P
+V O R B E R E I T U N G	P R E P A R I N G
+VORBEREITUNG  ·  {} %	PREPARING  ·  {} %
+BEREIT  ·  {} %	READY  ·  {} %
+Vorbereitung fehlgeschlagen	Preparation failed
+Erneut vorbereiten	Prepare again
+DEIN SETUP	YOUR SETUP
+Spielwelt	Game world
+Grafikmodus	Graphics mode
+Rendering ab Sehr hoch	Rendering from Very high
+An (wirkt ab Sehr hoch)	On (from Very high)
+Fenstermodus	Window mode
+FPS-Limit	FPS limit
+Unbegrenzt	Unlimited
+Helligkeit	Brightness
+Von vorn beginnen?	Start over?
+Wird vorbereitet …	Preparing …
+Neustart in Testsitzung deaktiviert	Restart disabled in test session
+Spielstand 01	Save game 01
+Letzter Standort	Last location
+Gespeichert	Saved
+Orte  {} / {}       Rennarten  {} / {}	Places  {} / {}       Race types  {} / {}
+Zeitpunkt unbekannt	Time unknown
+Offene Spielwelt	Open game world
+Villa · Garage	Villa · Garage
+Standardbelegung wiederherstellen	Restore default bindings
+Sehr hoch	Very high
+Profil	Profile
+Nativ · 100 %	Native · 100 %
+Voll	Full
+~ % (bisher)	 % (previous)
+~ · hart	 · hard
+Geschwindigkeitseffekte	Speed effects
+Fahrphysik	Driving physics
+Kameraempfindlichkeit	Camera sensitivity
+Schattenart	Shadow type
+Auspuff	Exhaust
+Verkehrsstil	Traffic style
+Nebeldichte	Fog density
+Scheibenwischer	Wipers
+Umgebung	Ambience
+Hupen	Horns
+Randlos	Borderless
+Hart	Hard
+Weich	Soft
+Ruhig	Calm
+Aggressiv	Aggressive
+Tag	Day
+Allgemein [F1]	General [F1]
+Standardbelegung wiederhergestellt.	Default bindings restored.
+Hoch	High
+Aus	Off
+An	On
+Entwicklermodus	Developer mode
+Drohnenmodus	Drone mode
+Vorbereitung fehlgeschlagen. Bitte erneut versuchen.	Preparation failed. Please try again.
+Villa Stadtblick  ·  {} / {} verdient	Villa Stadtblick  ·  {} / {} earned
+Club-Rang · {}	Club rank · {}
+Geistermodus: {}	Ghost mode: {}
+Probefahrt beenden	End test drive
+SPIEL STARTEN	START GAME
+Spielstand laden	Load save game
+Karriere	Career
+Empfohlen: {} · {}	Recommended: {} · {}
+Hauptstory	Main story
+Epilog abgeschlossen · 9/9	Epilogue completed · 9/9
+{}/{} ab Bronze · {}/{} Gold	{}/{} bronze or better · {}/{} gold
+{} · {} Pkt.	{} · {} pts
+Immobilien	Property
+Besiegt	Beaten
+Herausforderbar	Can be challenged
+Gesperrt	Locked
+GPS setzen	Set GPS
+Versuch abbrechen	Cancel attempt
+Showdown starten	Start showdown
+GPS · {}	GPS · {}
+STRECKE   /   FAHRZEUG   /   MODUS   /   START	TRACK   /   VEHICLE   /   MODE   /   START
+Zeitfahren	Time trial
+Freie Fahrt	Free drive
+Starten	Start
+Nutzername · {}	Username · {}
+Erneut verbinden	Reconnect
+Abmelden	Log out
+Anmelden	Log in
+Konto erstellen	Create account
+Nutzername	Username
+Passwort	Password
+Passwort wiederholen	Repeat password
+Bestehendes Konto verbinden	Connect existing account
+Wird verarbeitet …	Processing …
+Geistermodus	Ghost mode
+{} KM   /   13 M BREIT	{} KM   /   13 M WIDE
+5,81 KM   /   14 M BREIT	5.81 KM   /   14 M WIDE
+4,20 KM   /   11 M BREIT	4.20 KM   /   11 M WIDE
+NEON DISTRICT  /  RENNSTRECKE	NEON DISTRICT  /  RACE TRACK
+Weiterfahren	Drive on
+Zeitrennen · {}	Time race · {}
+Showdown · {}	Showdown · {}
+Reset  [{}	Reset  [{}
+Pannenhilfe	Roadside assistance
+MANUELL [{}	MANUAL [{}
+Prolog	Prologue
+Leyla · Funk	Leyla · radio
+Wohnwagen Fontanelles	Trailer Fontanelles
+Kontrollen	Checkpoints
+Fahndung	Manhunt
+Heat {} · {}   +{} Cr offen	Heat {} · {}   +{} Cr pending
+Vorbereitung: {}	Preparation: {}
+Vorbereitung unterbrochen	Preparation interrupted
+Texturverzeichnis fehlt	Texture folder missing
+Texturverzeichnis ist leer	Texture folder is empty
+Material fehlt: {}	Material missing: {}
+Umgebung nicht bereit	Surroundings not ready
+Umgebung: {}	Surroundings: {}
+Grafikgerät fehlt	Graphics device missing
+Shader-Renderziel fehlt	Shader render target missing
+In deiner Garage	In your garage
+Verabschieden	Say goodbye
+~  ·  {} Credits	  ·  {} credits
+Neuwagen ansehen	View new cars
+Fahrzeugdetails	Vehicle details
+Probefahrt (2 Min.)	Test drive (2 min)
+Galerie	Gallery
+STADTBLICK IMMOBILIEN  /  LEA	STADTBLICK PROPERTY  /  LEA
+MEINE GARAGE  /  FAHRZEUGVERKAUF	MY GARAGE  /  VEHICLE SALE
+Gebrauchtwagenhof	Used car yard
+Neuwagen	New cars
+Serienzustand	Stock condition
+Ausstellungsmodell	Display model
+{} Cr gebraucht · {} Cr neu	{} Cr used · {} Cr new
+Rechte Maustaste  Drehen  ·  Rad  Zoom	Right mouse button  Rotate  ·  Wheel  Zoom
+Zur eigenen Garage in Fontanelles fahren	Drive to your own garage in Fontanelles
+Ende · GPS aus	End · GPS off
+Modell	Model
+Klasse und PI	Class and PI
+Preis	Price
+Donnerstag	Thursday
+Zum markierten Kartenpunkt fahren	Drive to the marked map point
+Zum Wegpunkt in {} fahren	Drive to the waypoint in {}
+~ anfahren	 drive to
+Schnellreise …	Fast travel …
+Keine Route	No route
+Links abbiegen	Turn left
+Rechts abbiegen	Turn right
+Wenden	Turn around
+Villa / Spielerhaus	Villa / player house
+Stadtblick Immobilien	Stadtblick Property
+Spielergarage	Player garage
+Tuningwerkstatt	Tuning workshop
+OPEN WORLD   /   GPS & REISEZIELE	OPEN WORLD   /   GPS & DESTINATIONS
+Spieler  [C]	Player  [C]
+Schnellreise	Fast travel
+Alle aus	All off
+Rennstrecke	Race track
+Aktive GPS-Route	Active GPS route
+Wiese / Wald, Park	Meadow / forest, park
+Industrie	Industry
+Rennstrecken / Kurbs	Race tracks / kerbs
+{} · über {} km/h	{} · over {} km/h
+Deine nächste Fahrt	Your next drive
+~ Luftlinie	 as the crow flies
+Route planen   ›	Plan route   ›
+~Ort 	Place 
+Zur Startaufstellung reisen	Travel to the starting grid
+Schnellreise starten	Start fast travel
+Beim Besuch freischalten	Unlocked by visiting
+ORTE & ZIELE	PLACES & DESTINATIONS
+Ebene: {}	Level: {}
+Freigeschaltet · per GPS erreichbar	Unlocked · reachable by GPS
+1 weiterer Ort	1 more place
+{} weitere Orte	{} more places
+Kein Wegpunkt gesetzt	No waypoint set
+Aktive Route: {}   |   Distanz: {}   |   Fahrzeit: ≈ {}	Active route: {}   |   Distance: {}   |   Driving time: ≈ {}
+~Aktive Route: 	Active route: 
+~   |   Distanz: 	   |   Distance: 
+~   |   Fahrzeit: ≈ 	   |   Driving time: ≈ 
+Vorschau verworfen	Preview discarded
+Kompressor	Supercharger
+Kraftstoff	Fuel
+Innereien	Internals
+~Automatisch abgestimmt: 	Tuned automatically: 
+~ U/min	 rpm
+Bisherige Motorbasis bleibt erhalten.	The previous engine base is kept.
+Aufladungsumbau	Forced induction conversion
+Aufladung	Forced induction
+~Engpass: 	Bottleneck: 
+Engpass	Bottleneck
+~EINGEBAUT  	FITTED  
+~VORHER  	BEFORE  
+~VORSCHAU  	PREVIEW  
+MOTORSTUFE STIMMT TEILE AUTOMATISCH AB	ENGINE STAGE TUNES PARTS AUTOMATICALLY
+LETZTES ERGEBNIS	LAST RESULT
+~ kW · Rad 	 kW · wheel 
+~GAS: 	THROTTLE: 
+Messlauf	Measuring run
+Auslauf	Run-down
+Abgeschlossen	Completed
+Abgebrochen	Cancelled
+ZUM TUNEN IM MARKIERTEN BEREICH ANHALTEN	STOP IN THE MARKED AREA TO TUNE
+Zum Tunen zuerst anhalten	Stop first to tune
+Fahrwerk	Suspension
+Antrieb	Drivetrain
+Optik	Visuals
+Motorblock	Engine block
+Bremskraft	Braking force
+Reifenabstimmung (bisherig)	Tyre tuning (previous)
+Abgasanlage	Exhaust system
+Antriebsart	Drive type
+Bisheriger Einbau	Previous fit
+Serienantrieb	Stock drivetrain
+Serie · Saugmotor	Stock · naturally aspirated
+Serie	Stock
+Je Stufe 15 % steifere Stabilisatoren gegen Seitenneigung.	Each step gives 15 % stiffer anti-roll bars against body roll.
+  ›  TEILE	  ›  PARTS
+  ›  VARIANTEN	  ›  VARIANTS
+{} · {} % Teilerabatt · +{} % Zeitrennen/Drift	{} · {} % parts discount · +{} % time races/drift
+Schaltpause: {} → {} s	Shift pause: {} → {} s
+Bremsmoment: {} → {} Nm	Braking torque: {} → {} Nm
+Handbremsmoment: {} → {} Nm	Handbrake torque: {} → {} Nm
+Federsteifigkeit: {} → {}	Spring stiffness: {} → {}
+Stabilisatorsteifigkeit: {} → {}	Anti-roll stiffness: {} → {}
+~Vorschau · 	Preview · 
+Variante ansehen	View variant
+Teile ansehen	View parts
+Eingebaut	Fitted
+Gekauft	Bought
+Heck	Rear
+Tief	Low
+Allrad	AWD
+Steif	Stiff
+Stufe 3	Stage 3
+Teil erforderlich	Part required
+~ · {} Cr fehlen	 · {} Cr short
+Teile ansehen  [Y]	View parts  [Y]
+Teile ansehen  [TAB]	View parts  [TAB]
+•     NEON  /  KAROSSERIE     •••	•     NEON  /  BODYWORK     •••
+IM BESITZ	OWNED
+Karosserielack	Body paint
+Beschreibung	Description
+Varianten ansehen	View variants
+~Vergleich · 	Comparison · 
+Auswahl {} / {}	Selection {} / {}
+Derzeit eingebaut	Currently fitted
+Dir fehlen {} Cr	You are {} Cr short
+Teil einbauen	Fit part
+~Eingebaut · 	Fitted · 
+Bisherigen Einbau wiederherstellen	Restore previous fit
+Bremsmoment [Nm]	Braking torque [Nm]
+Motorleistung [PS]	Engine power [hp]
+Max. Drehmoment [Nm]	Max. torque [Nm]
+Schaltzeit [s]	Shift time [s]
+Seitenhaftung · Reifenfaktor	Lateral grip · tyre factor
+Handbremsmoment [Nm]	Handbrake torque [Nm]
+Federsteifigkeit · Faktor	Spring stiffness · factor
+Stabilisatorsteifigkeit · Faktor	Anti-roll stiffness · factor
+KLASSE / PI    {}  →  {}	CLASS / PI    {}  →  {}
+Stick / D-Pad · Navigation	Stick / D-pad · navigation
+↑↓ Einstellung   ←→ Wert	↑↓ Setting   ←→ Value
+←→ Stufe	←→ Stage
+~ Vergleich	 comparison
+Lack & Details	Paint & details
+Vorderachse	Front axle
+Hinterachse	Rear axle
+Original / Teil eingebaut	Original / part fitted
+Einbauen & speichern	Fit & save
+~Fahrzeuglicht: 	Vehicle lights: 
+↑ Fahrzeugaktionen    ↓ Teile    ←→ Wechseln	↑ Vehicle actions    ↓ Parts    ←→ Switch
+~Haube 	Bonnet 
+Drehmoment [Nm]	Torque [Nm]
+~ ansprechen	 talk
+~ ansehen	 view
+~  Einsteigen	  Get in
+~  Aussteigen	  Get out
+MEINE GARAGE  /  FAHRZEUG	MY GARAGE  /  VEHICLE
+KLASSE / PI	CLASS / PI
+~KILOMETERSTAND  ·  	MILEAGE  ·  
+ANTRIEBSMOMENT*	DRIVE TORQUE*
+BREMSMOMENT*	BRAKING TORQUE*
+DIREKT FAHREN	DRIVE NOW
+HAUBE ZU	BONNET CLOSED
+HAUBE AUF	BONNET OPEN
+HAUBE –	BONNET –
+KOFFERRAUM ZU	BOOT CLOSED
+KOFFERRAUM AUF	BOOT OPEN
+KOFFERRAUM –	BOOT –
+~ ABSENKEN	 LOWER
+Motor gestartet	Engine started
+Motor ausgeschaltet	Engine switched off
+Zum Ausschalten zuerst anhalten	Stop first to switch off
+~ starten	 start
+Fahrzeugtablet	Vehicle tablet
+~ – Villa verlassen	 – leave villa
+SAMMLUNG WIRD GELADEN	LOADING COLLECTION
+~  /  FAHRZEUGE AUSWAEHLEN	  /  CHOOSE VEHICLES
+DEINE PRIVATE FAHRZEUGSAMMLUNG	YOUR PRIVATE VEHICLE COLLECTION
+~  FAHRZEUGE	  VEHICLES
+~ %  ·  FAHRZEUGWAHL	 %  ·  VEHICLE CHOICE
+NEON  /  FAHRZEUGSAMMLUNG	NEON  /  VEHICLE COLLECTION
+~  ·  Gesamte Sammlung	  ·  Whole collection
+Modell suchen …	Search model …
+Rang	Rank
+RANG / PI	RANK / PI
+~ kg  ·  Werte inklusive deiner gespeicherten Upgrades	 kg  ·  values include your saved upgrades
+RUNDEN. REKORDE. PLATZIERUNGEN.	LAPS. RECORDS. PLACINGS.
+GEMEINSAME ONLINE-ZEITEN	SHARED ONLINE TIMES
+Kurzstrecke	Short course
+Rundenzeit	Lap time
+Frühere Wertung	Earlier ranking
+nicht erreichbar	not reachable
+ONLINE · LADEN	ONLINE · LOADING
+LOKALES PROFIL	LOCAL PROFILE
+ANGEMELDET ALS	LOGGED IN AS
+DEIN PROFIL	YOUR PROFILE
+Profilname bearbeiten  ›	Edit profile name  ›
+Gemeinsame Bestenliste	Shared leaderboard
+BESTZEIT DIESER WERTUNG	BEST TIME OF THIS RANKING
+DEINE BESTZEIT	YOUR BEST TIME
+GEWERTETE ZEITEN	RANKED TIMES
+gemeinsam · Top 100	shared · top 100
+in deinem Profil	in your profile
+FAHRZEUG / MODUS	VEHICLE / MODE
+Abgesichertes Training	Protected practice
+DEINE ZEIT	YOUR TIME
+EIGENES PROFIL	OWN PROFILE
+~Ergebnis · 	Result · 
+Freies Fahren	Free driving
+Zeitrennen	Time race
+Frontantrieb	Front-wheel drive
+Heckantrieb	Rear-wheel drive
+Zur Open World	To the open world
+~\nZeit 	\nTime 
+~\nSektoren 	\nSectors 
+Startplatz belegt – bitte kurz warten	Starting spot taken – please wait
+Session beenden	End session
+NEON RING · ZEITRENNEN	NEON RING · TIME RACE
+NEON RING · FREIES FAHREN	NEON RING · FREE DRIVING
+Silber	Silver
+~ Abbruch	 cancel
+~ZIEL · 	FINISH · 
+{} Start · {} km	{} start · {} km
+Freies Driften	Free drifting
+Restzeit {}:{}	Time left {}:{}
+Gold erreicht	Gold reached
+DRIFTKAI  ·  {}	DRIFT QUAY  ·  {}
+{} Punkte	{} points
++{} Punkte gesichert	+{} points secured
+Kollision	Collision
+Dreher	Spin
+Stillstand	Standstill
+Wertungszone verlassen	Left the scoring zone
+~ · Combo −{}	 · combo −{}
+Zurück in die Wertungszone fahren	Drive back into the scoring zone
+~  Versuch beenden	  End attempt
+{} Punkte · {}	{} points · {}
+Neuer Rekord · bisher {}	New record · previously {}
+~ · inkl. Erstbonus	 · incl. first-time bonus
+~ · Wiederholungsbonus	 · repeat bonus
+Rennsession zuerst verlassen.	Leave the race session first.
+Tempo {} m/s · Kollision {}	Speed {} m/s · collision {}
+Lade Umgebung …	Loading surroundings …
+Freier Flug	Free flight
+~Suzuka starten [	Start Suzuka [
+Beschleunigung	Acceleration
+Geschwindigkeit	Speed
+Bremsleistung	Braking performance
+~Getunt  ·  Serie 	Tuned  ·  stock 
+Max. Drehmoment	Max. torque
+~Werte inkl. Tuning  ·  Serie 	Values incl. tuning  ·  stock 
+~ Teile verbaut	 parts fitted
+Vergleich	Comparison
+Klasse	Class
+Hinterrad	Rear wheel
+Karosserie	Body
+Seite	Side
+Innen	Interior
+Fahren	Drive
+Fahrzeugdaten	Vehicle data
+Vergleich beenden	End comparison
+Vergleichen	Compare
+Einsteigen	Get in
+Innenraum ansehen	View interior
+Tuning & Anpassung	Tuning & customisation
+~ absenken	 lower
+Keine beweglichen Karosserieteile	No movable body parts
+Sportcoupé	Sports coupé
+Saugmotor	Naturally aspirated
+Schaltgetriebe	Manual gearbox
+Automatik (AMG Speedshift MCT)	Automatic (AMG Speedshift MCT)
+Reihensechszylinder	Inline six
+Automatik (M Steptronic)	Automatic (M Steptronic)
+Hypersportwagen	Hypercar
+Doppelkupplung (DSG)	Dual clutch (DSG)
+Supersportwagen	Supercar
+Automatisiert (ISR)	Automated (ISR)
+Sportwagen	Sports car
+Doppelkupplung (PDK)	Dual clutch (PDK)
+Carbon-Keramik (PCCB)	Carbon ceramic (PCCB)
+Sportlimousine	Sports saloon
+Doppelkupplung	Dual clutch
+Doppelkupplung (S tronic)	Dual clutch (S tronic)
+V12 + Elektromotor	V12 + electric motor
+Saugmotor + HY-KERS	Naturally aspirated + HY-KERS
+Unbekannt	Unknown
+Allradantrieb	All-wheel drive
+Hinterradantrieb	Rear-wheel drive
+Cockpit bedienen	Use cockpit
+Bildschirm umschalten	Switch screen
+Motor ausschalten	Switch engine off
+Motor starten	Start engine
+Fern: an	High beam: on
+Fern: aus	High beam: off
+Warnblinker: an	Hazards: on
+Warnblinker: aus	Hazards: off
+Warnblinker	Hazard lights
+~START IN 	START IN 
+LOS!	GO!
+~LOS!  ·  	GO!  ·  
+Torbereich belegt · Tor öffnet wieder	Door area blocked · door opens again
+Garagentor öffnet · für Ausfahrt warten	Garage door opening · wait to drive out
+Tor öffnet aus Sicherheitsgründen vollständig	Door opens fully for safety
+Torbereich freimachen, bevor das Tor schließt	Clear the door area before the door closes
+Zum Torbedienen vom Fahrzeug weggehen	Step away from the vehicle to operate the door
+~  Garagentor schließen	  Close garage door
+~  Garagentor öffnen	  Open garage door
+Neon Ridge Raceway – Zufahrt	Neon Ridge Raceway – access road
+Neon Ring Circuit – Zufahrt	Neon Ring Circuit – access road
+Suzuka Circuit – Startaufstellung	Suzuka Circuit – starting grid
+Interagieren · Fontanelles House betreten	Interact · enter Fontanelles House
+Villen / Spielerhaus	Villas / player house
+Garagen	Garages
+Rennstrecken	Race tracks
+Freie Fahrt / Events	Free roam / events
+Besondere Orte	Special places
+Wegpunkt	Waypoint
+Spieler 1	Player 1
+Kurzstrecke · Zeitfahren	Short course · time trial
+Titelbild	Title screen
+Startbildschirm	Start screen
+Seitenschweller	Side skirts
+Felgenfarbe	Rim colour
+Tieferlegung	Lowering
+Lackfarbe	Paint colour
+Auspuffendrohre	Exhaust tips
+Kennzeichen	Licence plate
+Unterbodenbeleuchtung	Underglow
+Motorleistung	Engine power
+Aufladung / Umbau	Forced induction / conversion
+Bremsen	Brakes
+Gewichtsreduzierung	Weight reduction
+Auspuffanlage	Exhaust system
+Antriebsumbau	Drivetrain conversion
+Ansaugung	Intake
+Kraftstoffsystem	Fuel system
+Motorinnereien	Engine internals
+Stabilisatoren	Anti-roll bars
+Zylinderkopf	Cylinder head
+Nockenwelle	Camshaft
+Differenzialsperre	Limited-slip differential
+Handbremskraft	Handbrake force
+Ausgewogen	Balanced
+Allradantrieb (AWD)	All-wheel drive (AWD)
+Heckantrieb (RWD)	Rear-wheel drive (RWD)
+Blau	Blue
+Rot	Red
+Schwarz	Black
+Graphit	Graphite
+Gelb	Yellow
+Matt	Matte
+Kein kompatibles Teil	No compatible part
+~Stufe 	Stage 
+100 % hinten · frei rollende Vorderachse	100 % rear · free-rolling front axle
+{} vorne / {} hinten · gleiche Motorleistung	{} front / {} rear · same engine power
+Reifenhaftung +8 % je Stufe	Tyre grip +8 % per stage
+Bremsmoment +15 % je Stufe	Braking torque +15 % per stage
+Fahrzeugmasse −5 % je Stufe	Vehicle mass −5 % per stage
+~Empfohlen: 	Recommended: 
+Deutlich ↓	Clearly ↓
+Dieses Modell steht bereits in deiner Garage.	This model is already in your garage.
+Villa verlassen	Leave villa
+Villa betreten	Enter villa
+~  ·  hindurchgehen	  ·  walk through
+Seitenschweller links	Side skirt left
+Seitenschweller rechts	Side skirt right
+Diffusor	Diffuser
+Luftfilter	Air filter
+Austauschfilter	Replacement filter
+Kaltluftansaugung	Cold air intake
+Motoraufladung	Forced induction
+Elektriksystem	Electrical system
+Verlegter Kabelbaum	Rerouted wiring harness
+Gehonter Block v1	Honed block v1
+Gehonter Block v2	Honed block v2
+Vormontierter Block v5	Pre-assembled block v5
+Elite-vorbereiteter Block v6	Elite-prepared block v6
+Rennvorbereiteter Block v7	Race-prepared block v7
+Polierter Zylinderkopf	Polished cylinder head
+Gehonter Zylinderkopf	Honed cylinder head
+Kanalbearbeiteter Zylinderkopf	Ported cylinder head
+Auspuffsystem	Exhaust system
+Rennabgasanlage ohne Kat	Race exhaust without cat
+Komplette Rennabgasanlage	Complete race exhaust
+Nitrosystem	Nitro system
+Ohne Nitrosystem	No nitro system
+Aktions-Nitro · 5 lb	Action nitro · 5 lb
+Aktions-Nitro · 10 lb	Action nitro · 10 lb
+Aktions-Nitro · 15 lb	Action nitro · 15 lb
+Halb einstellbares Fahrwerk	Semi-adjustable suspension
+Einstellbares Fahrwerk	Adjustable suspension
+Voll einstellbares Fahrwerk	Fully adjustable suspension
+Differenzial	Differential
+Halb einstellbares Differenzial	Semi-adjustable differential
+Einstellbares Differenzial	Adjustable differential
+Voll einstellbares Differenzial	Fully adjustable differential
+Halb einstellbare Bremsen	Semi-adjustable brakes
+Voll einstellbare Bremsen	Fully adjustable brakes
+Halb einstellbare Stabilisatoren	Semi-adjustable anti-roll bars
+Einstellbare Stabilisatoren	Adjustable anti-roll bars
+Voll einstellbare Stabilisatoren	Fully adjustable anti-roll bars
+Wohnhof Fontanelles · Einparken	Fontanelles yard · parking
+Wohnhof Fontanelles · Gute Fahrt	Fontanelles yard · have a good drive
+Fontanelles House verlassen	Leave Fontanelles House
+Ausgang belegt · Bereich freimachen	Exit blocked · clear the area
+Direktausfahrt unterbrochen	Direct exit interrupted
+Garagentor nicht verfügbar	Garage door not available
+~TAB: Garage verlassen  ·  	TAB: leave garage  ·  
+~ Heck  ·  	 Rear  ·  
+~ ¾  ·  Rechts drehen  ·  Mausrad Zoom  ·  Mitte verschieben	 ¾  ·  Right-drag rotate  ·  Mouse wheel zoom  ·  Middle-drag pan
+~Umschauen: rechte Maustaste  ·  Showroom: 	Look around: right mouse button  ·  Showroom: 
+Umschauen: rechte Maustaste halten	Look around: hold right mouse button
+Zeitfahren starten	Start time trial
+Online-Zeitfahren starten	Start online time trial
+~Freies Fahren [	Free driving [
+Fahrhilfen  ›	Driving assists  ›
+In drei Monaten	Three months later
+IN DREI MONATEN	THREE MONTHS LATER
+Drei Monate vorher	Three months earlier
+DREI MONATE VORHER	THREE MONTHS EARLIER
+Start in {}	Start in {}
+Hana Berg · Polizeifunk	Hana Berg · police radio
+Niko · Funk	Niko · radio
+Kassette · Seite A	Cassette · side A
+Jetzt hab ich euch beide.	Now I've got you both.
+Ich fahr vor. Versuch dranzubleiben.	I'll lead. Try to keep up.
+Erwischt. Kein Preisgeld heute. Adas Crew wartet wieder am Start.	Caught. No prize money today. Ada's crew is waiting at the start again.
+Die Innenstadt gehört dir.	The city centre is yours.
+Die Innenstadt gehört dir. Ab heute bist du Stammfahrer am Yard, beim Händler bekommst du jetzt mehr Autos. Selin vom Hafen hat schon nach dir gefragt, ihre Leute warten unten an der Kaistraße.	The city centre is yours. From today you're a regular at the Yard, and the dealer now offers you more cars. Selin from the harbour has already asked about you, her people are waiting down on Kaistraße.
+Donnerstag, kurz nach zwölf. Leyla wartet in Fontanelles, Martin macht hinten. Na dann. Alle wieder nach Hause.	Thursday, just after midnight. Leyla is waiting in Fontanelles, Martin is closing up. Well then. Everyone back home.
+Zum Start fahren	Drive to the start
+Position {}/{} · noch {}	Position {}/{} · {} to go
+Rafa vor dir · noch {}	Rafa ahead of you · {} to go
+Lenken	Steer
+Die Krone	The Crown
+Adas Crew	Ada's crew
+Adas Nachtrunde	Ada's night lap
+Selins Crew	Selin's crew
+Selins Hafenrunde	Selin's harbour lap
+Ostachsenlauf	East axis run
+Westbogenlinie	Westbogen line
+Radar Ostachse	Radar east axis
+Radar Westachse	Radar west axis
+Kontrolle Ost	Checkpoint east
+Nitro kurz antippen	Tap nitro briefly
+Kameraperspektive wechseln	Change camera view
+Fahrtraining {}/{}	Driving practice {}/{}
+Zum Zieltor am Westbogen	To the finish gate at Westbogen
+Bei Martin anhalten	Stop next to Martin
+~→  Rechts abbiegen	→  Turn right
+~←  Links abbiegen	←  Turn left
+{} District-Credits	{} District credits
+~ District-Credits	 District credits
+Nikos Einladung · Die vergessene Nachtfahrt	Niko's invitation · The forgotten night drive
+~Nikos Einladung · 	Niko's invitation · 
+KARTENFILTER	MAP FILTER
+LEGENDE	LEGEND
+{} km   ·   ≈ {} min	{} km   ·   ≈ {} min
+Stadtterrasse Fontanelles	Fontanelles city terrace
+Rennsport-Ost	Motorsport East
+Gebrauchtwagenmarkt	Used car market
+Südstadt	South Town
+Logistikzentrum	Logistics centre
+~↶  Wenden	↶  Turn around
+~Nikos Einladung · Die vergessene Nachtfahrt	Niko's invitation · The forgotten night drive
+~Hana Berg · Polizeifunk	Hana Berg · police radio
+Ziel: {}	Destination: {}
+Neuling	Rookie
+Stammfahrer	Regular
+Schichtleiter	Shift lead
+Legende am Midnight Yard	Legend of the Midnight Yard
+# Story 13.12.2026: Handy-Tipp vor dem Finale (career_milestones.json)
+Vor dem Finale gegen Rafa kannst du deinen Lieblingswagen in Ruhe vorbereiten. Wenn du ohnehin nach einer weiteren Garage suchst, frag Lea nach Sa Cala. Dort gibt es 25 % Teilerabatt und 20 % extra auf Eventprämien. Wir warten am Midnight Yard auch mit deinem jetzigen Wagen.	Before the final against Rafa you can prepare your favourite car in peace. If you're looking for another garage anyway, ask Lea about Sa Cala. There you get 25 % off parts and 20 % extra on event prizes. We'll wait at the Midnight Yard with your current car too.
+# Story 13.12.2026: Stadt-Story Kapitel 3 bis Epilog (city_story.json)
+Fahr nach Neon-West. Cems Testfahrer warten im Westen des Viertels.	Drive to Neon West. Cem's test drivers are waiting in the west of the district.
+Unbekannte Nummer	Unknown number
+Kein Funk, keine Streife. Ich komme heute Nacht zum Midnight Yard, allein. Wir müssen reden. H. Berg	No radio, no patrol car. I'm coming to the Midnight Yard tonight, alone. We need to talk. H. Berg
+Cems Testfahrer	Cem's test drivers
+Cem testet hier jedes neue Setup, Kurve für Kurve. Wir sind seine Testfahrer. Mal sehen, was dein Auto kann.	Cem tests every new setup here, corner by corner. We're his test drivers. Let's see what your car can do.
+Nicht schlecht. Cem hat alles mitgeschrieben, deine Zeiten und deine Bremspunkte. Er meldet sich.	Not bad. Cem wrote everything down, your times and your braking points. He'll be in touch.
+Zu langsam für Neon-West. Komm zurück zum Start, wenn du mehr drauf hast.	Too slow for Neon West. Come back to the start when you've got more in you.
+Streifen hinter dir! Raus aus Neon-West, ab zum Yard oder zum Wohnwagen.	Patrol cars behind you! Get out of Neon West, off to the Yard or the trailer.
+Weg sind sie. Du hast eine Nachricht bekommen, von einer Nummer, die ich nicht kenne.	They're gone. You got a message, from a number I don't know.
+Erwischt. Das Preisgeld ist weg. Jona und Nele warten wieder am Start.	Caught. The prize money is gone. Jona and Nele are waiting at the start again.
+Streife an der Allee! Die stehen da, als hätten sie auf euch gewartet.	Patrol car on the avenue! They're standing there like they were waiting for you.
+Fahr zum Midnight Yard. Hana Berg wartet dort, allein.	Drive to the Midnight Yard. Hana Berg is waiting there, alone.
+Leute, da steht ein Streifenwagen am Tor. Und sie steigt aus.	Guys, there's a patrol car at the gate. And she's getting out.
+Keine Sorge, ich bin allein hier. Heute Nacht will ich nur reden.	Don't worry, I'm here alone. Tonight I just want to talk.
+Ada, Selin, jetzt Cems Leute. Du fährst dich quer durch die Stadt, und am Ende wartet Rafa.	Ada, Selin, now Cem's people. You're racing your way across the city, and at the end Rafa is waiting.
+Ich will ihn seit Jahren. Er fährt nie, wenn ich in der Nähe bin. Aber gegen dich wird er fahren.	I've wanted him for years. He never races when I'm nearby. But he will race against you.
+Wenn ihr zwei gegeneinander fahrt, sagst du mir wann und wo. Dafür vergesse ich alles, was ich über dich und diesen Yard weiß.	When you two race each other, you tell me when and where. In return I forget everything I know about you and this Yard.
+Hier verpfeift keiner keinen. Auch nicht Rafa.	Nobody here rats anybody out. Not even Rafa.
+Du warst früher nicht so stolz, Martin.	You weren't this proud back then, Martin.
+Überleg es dir. Cem fährt morgen Nacht. Ich werde zuschauen.	Think about it. Cem races tomorrow night. I'll be watching.
+Sie kennt dich, Martin? Woher?	She knows you, Martin? From where?
+Nicht heute, Leyla. Wir haben ein Rennen vorzubereiten.	Not today, Leyla. We have a race to prepare.
+Hana war bei euch am Yard? Dann wird es morgen spannend. Mein Start ist am Anfang der Allee in Neon-West. Bring dein bestes Auto mit.	Hana was at your Yard? Then tomorrow gets exciting. My start is at the beginning of the avenue in Neon West. Bring your best car.
+Bossrennen gegen Cem: Fahr zum Start am Anfang der Allee	Boss race against Cem: drive to the start at the beginning of the avenue
+Neon-West gehört dir. Ab heute bist du Schichtleiter am Yard: Beim Händler stehen jetzt Porsche, Audi R8 und BMW M8 für dich bereit, in der Werkstatt gibt es Club-Teile.	Neon West is yours. From today you're shift lead at the Yard: the dealer now has Porsche, Audi R8 and BMW M8 ready for you, and the workshop has club parts.
+Cems Westschleife	Cem's West Loop
+Jedes schnelle Auto in Neon-West war irgendwann in meiner Halle. Ich weiß, was dein Wagen kann, bevor du es weißt.	Every fast car in Neon West has been in my garage at some point. I know what your car can do before you do.
+Hana hat gesagt, sie schaut zu. Ich glaube ihr das. Fahr sauber.	Hana said she'd be watching. I believe her. Drive clean.
+Gegen eins meiner eigenen Setups... Komm zum Yard. Es gibt etwas, das du über Rafa wissen musst.	Against one of my own setups... Come to the Yard. There's something you need to know about Rafa.
+Mein Auto war schneller. Fahr zurück zum Start, wenn du es noch mal wissen willst.	My car was faster. Drive back to the start if you want to find out again.
+Hana macht ernst! Weg aus Neon-West, zum Yard oder zum Wohnwagen!	Hana means business! Get out of Neon West, to the Yard or the trailer!
+Neon-West gehört dir. Das wird Hana nicht vergessen. Komm zum Yard, Cem ist schon unterwegs.	Neon West is yours. Hana won't forget that. Come to the Yard, Cem is already on his way.
+Hana hat dich. Das Preisgeld ist weg. Cem wartet am Start auf die Revanche.	Hana got you. The prize money is gone. Cem is waiting at the start for a rematch.
+Streifen an der langen Geraden im Süden! Die blitzen da. Bleib trotzdem an Cem dran.	Patrol cars on the long straight in the south! They've got speed cameras there. Stay on Cem anyway.
+Keine Antwort ist auch eine Antwort. Alle Wagen nach Neon-West.	No answer is an answer too. All units to Neon West.
+Fahr zum Midnight Yard. Cem will dir etwas über Rafa erzählen.	Drive to the Midnight Yard. Cem wants to tell you something about Rafa.
+Gegen eins meiner eigenen Setups hab ich noch nie verloren. Respekt.	I've never lost against one of my own setups. Respect.
+Ich erzähl dir was, das hier kaum einer weiß. Rafas erstes Auto kam aus meiner Halle. Damals fuhr er nicht allein.	I'll tell you something hardly anyone here knows. Rafa's first car came out of my garage. Back then he didn't drive alone.
+Mit wem denn?	With whom?
+Zwei Fahrer, ein Team. Keiner konnte sie schlagen. Bis zu der Nacht, in der einer von beiden verhaftet wurde. Rafa ist danach einfach weitergefahren.	Two drivers, one team. Nobody could beat them. Until the night one of them was arrested. Rafa just kept on racing after that.
+Und wer war der andere?	And who was the other one?
+Frag nicht mich.	Don't ask me.
+Schluss jetzt. Der Nächste ist David in Neon-Ost. Der fährt nur, wenn die Stadt schläft.	That's enough. Next up is David in Neon East. He only races when the city is asleep.
+Neon-West auch noch? Dann bist du jetzt bei mir dran. In Neon-Ost fährt man nachts ohne Zuschauer. Ich melde mich.	Neon West as well? Then it's my turn now. In Neon East we race at night without spectators. I'll be in touch.
+Kapitel 4 · Neon-Ost	Chapter 4 · Neon East
+Fahr nach Neon-Ost. David hat dir einen Treffpunkt im Süden des Viertels geschickt.	Drive to Neon East. David has sent you a meeting point in the south of the district.
+Grüß Martin von mir. Frag ihn, wo er die zwei Jahre war, bevor er den Yard aufgemacht hat.	Say hi to Martin for me. Ask him where he spent those two years before he opened the Yard.
+Rafas Grüße	Greetings from Rafa
+Überraschung. David kommt heute nicht. Rafa schickt Grüße.	Surprise. David isn't coming today. Rafa sends his regards.
+Selin hat den Hafen an dich verloren. Also fahren wir jetzt für Rafa. Nimm's nicht persönlich.	Selin lost the harbour to you. So now we drive for Rafa. Don't take it personally.
+Rafa wird das nicht gefallen. Er sagt, du sollst Martin mal fragen, warum er nicht mehr fährt.	Rafa won't like that. He says you should ask Martin why he doesn't race anymore.
+Rafas Autos sind eben schneller. Komm zurück zum Start, wenn du's nicht glaubst.	Rafa's cars are just faster. Come back to the start if you don't believe it.
+Sie haben dich! Raus aus Neon-Ost, ab zum Yard oder zum Wohnwagen.	They've spotted you! Get out of Neon East, off to the Yard or the trailer.
+Abgehängt. Und jetzt fragen wir Martin. Heute noch.	Lost them. And now we ask Martin. Tonight.
+Streifen in Neon-Ost! Die fahren heute ohne Blaulicht. Schau in die Spiegel.	Patrol cars in Neon East! They're driving without lights tonight. Check your mirrors.
+Fahr zum Midnight Yard. Martin schuldet euch eine Antwort.	Drive to the Midnight Yard. Martin owes you all an answer.
+Rafa schickt uns Nachrichten, Hana kennt dich, Cem weicht aus. Martin, wir wollen die Wahrheit.	Rafa sends us messages, Hana knows you, Cem dodges the question. Martin, we want the truth.
+Gut. Vor acht Jahren waren Rafa und ich ein Team. Cem hat unsere Autos gebaut. Keiner hat uns geschlagen.	Fine. Eight years ago Rafa and I were a team. Cem built our cars. Nobody beat us.
+Dann stand eines Nachts die Polizei vor unserer Halle. Ich war drin, Rafa nicht. Hana Berg hat mich selbst abgeführt.	Then one night the police were outside our garage. I was inside, Rafa wasn't. Hana Berg took me away herself.
+Und Rafa?	And Rafa?
+Ist am nächsten Abend weitergefahren, als wäre nichts gewesen. Ich hab zwei Jahre gesessen. Danach bin ich nie wieder ein Rennen gefahren.	Raced again the next evening as if nothing had happened. I did two years. After that I never raced again.
+Genau wie bei meiner Crew. Ein Anruf bei Hana, und Rafa ist seine Gegner los.	Just like with my crew. One call to Hana, and Rafa is rid of his rivals.
+Beweisen kann ich es nicht. Aber David war damals unser Mechaniker. Er hat gesehen, wer in der Nacht telefoniert hat.	I can't prove it. But David was our mechanic back then. He saw who made a call that night.
+David redet nur mit Leuten, die ihn schlagen. Also schlag ihn.	David only talks to people who beat him. So beat him.
+Martin hat es dir also erzählt. Morgen Nacht, Start an der langen Allee in Neon-Ost. Gewinnst du, sag ich dir, was ich damals gesehen hab.	So Martin told you. Tomorrow night, start on the long avenue in Neon East. If you win, I'll tell you what I saw back then.
+Bossrennen gegen David: Fahr zum Start an der Allee in Neon-Ost	Boss race against David: drive to the start on the avenue in Neon East
+Vier Viertel, vier Siege. Ab heute redet die ganze Stadt nur noch von dir und Rafa.	Four districts, four wins. From today the whole city talks only about you and Rafa.
+Davids Nachtfahrt	David's Night Run
+Ich fahre nachts, weil dann keiner zuschaut. Heute schaut die ganze Stadt. Das gefällt mir nicht.	I race at night because nobody's watching then. Tonight the whole city is watching. I don't like that.
+Lange Geraden, ein Kreisel und Hana irgendwo da draußen. Bleib dran, dann redet er.	Long straights, a roundabout and Hana somewhere out there. Stay on him, then he'll talk.
+Okay. Ich halte mein Wort. Komm zum Yard, ich erzähl es euch allen.	Okay. I keep my word. Come to the Yard, I'll tell all of you.
+Zu langsam. Dann bleibt mein Wissen bei mir. Fahr zurück zum Start, wenn du es noch willst.	Too slow. Then what I know stays with me. Drive back to the start if you still want it.
+Hana ist überall in Neon-Ost! Raus hier, zum Yard oder zum Wohnwagen!	Hana is all over Neon East! Get out of here, to the Yard or the trailer!
+Neon-Ost gehört dir. Jetzt fehlt nur noch einer. Komm zum Yard, David ist unterwegs.	Neon East is yours. Only one left now. Come to the Yard, David is on his way.
+Hana hat dich. Das Preisgeld ist weg. David wartet am Start.	Hana got you. The prize money is gone. David is waiting at the start.
+Streifen an der Südstraße! Die stehen da schon, seit es dunkel ist.	Patrol cars on the south road! They've been there since it got dark.
+Berg an alle. Den Golf lasst ihr fahren. Ich will nur den Wagen dahinter.	Berg to all units. Let the Golf go. I only want the car behind it.
+Fahr zum Midnight Yard. David erzählt, was er damals gesehen hat.	Drive to the Midnight Yard. David will tell you what he saw back then.
+In der Nacht, als Martin verhaftet wurde, war ich in der Halle. Rafa stand draußen und hat telefoniert.	The night Martin was arrested, I was in the garage. Rafa was standing outside on the phone.
+Zehn Minuten später war die Polizei da. Hana Berg ist als Erste ausgestiegen. Sie wusste genau, wo Martin war.	Ten minutes later the police were there. Hana Berg was the first one out. She knew exactly where Martin was.
+Rafa hat für Hana gearbeitet?	Rafa worked for Hana?
+Rafa gibt ihr Namen, und sie lässt ihn fahren. So war das damals. Vielleicht ist es immer noch so.	Rafa gives her names, and she lets him race. That's how it was back then. Maybe it still is.
+Und jetzt will Hana, dass wir ihr Rafa ausliefern? Warum?	And now Hana wants us to hand Rafa over to her? Why?
+Weil Rafa ihr nichts mehr bringt. Oder weil sie uns alle will und Rafa nur der Köder ist.	Because Rafa is no use to her anymore. Or because she wants all of us and Rafa is just the bait.
+Rafa will dich am Neon Ridge. Ein letztes Rennen um die ganze Stadt. Und Hana wird da sein, egal was wir tun.	Rafa wants you at Neon Ridge. One last race for the whole city. And Hana will be there, whatever we do.
+Vier Viertel. Nicht schlecht. Neon Ridge, morgen Nacht. Nur du und ich. Bring Martin mit, er soll zuschauen.	Four districts. Not bad. Neon Ridge, tomorrow night. Just you and me. Bring Martin, he should watch.
+Kapitel 5 · Neon Ridge	Chapter 5 · Neon Ridge
+Fahr hoch zum Neon Ridge. Rafa wartet am Ridge-Ring.	Drive up to Neon Ridge. Rafa is waiting at the Ridge Ring.
+Ich hab Rafa vorhin am Ridge telefonieren sehen. Genau wie damals vor der Halle. Komm zum Yard, schnell.	I just saw Rafa on the phone at the Ridge. Just like that night outside the garage. Come to the Yard, quick.
+Vier gegen dich	Four Against You
+Rafa · Funk	Rafa · radio
+Nur du und ich? Erst schlägst du alle vier noch mal. Gleichzeitig. So war die Regel schon immer.	Just you and me? First you beat all four again. At the same time. That's always been the rule.
+Regeln sind Regeln. Ich mag dich, aber ich schenk dir nichts.	Rules are rules. I like you, but I won't give you anything for free.
+Vier gegen eins, und trotzdem vorne. Jetzt darfst du Rafa fordern.	Four against one, and still in front. Now you get to challenge Rafa.
+Vier gegen eins ist hart. Fahr zurück zum Start, wir warten.	Four against one is tough. Drive back to the start, we'll wait.
+Die Streifen vom Ridge hängen an dir! Ab zum Yard oder zum Wohnwagen.	The Ridge patrol cars are on you! Off to the Yard or the trailer.
+Weg sind sie. Komm zum Yard, vor dem Finale müssen wir reden.	They're gone. Come to the Yard, we need to talk before the final.
+Erwischt. Das Preisgeld ist weg. Die vier warten wieder am Start.	Caught. The prize money is gone. The four are waiting at the start again.
+Streifen am Ridge-Ring! Die stehen da, als wüssten sie genau, was heute läuft.	Patrol cars at the Ridge Ring! They're standing there like they know exactly what's going on tonight.
+Fahr zum Midnight Yard. Alle warten vor dem Finale auf dich.	Drive to the Midnight Yard. Everyone is waiting for you before the final.
+Rafa stand am Ridge und hat telefoniert. Gleiche Haltung wie damals vor der Halle.	Rafa was standing at the Ridge on the phone. Same stance as that night outside the garage.
+Und im Polizeifunk reden sie von einer großen Sache morgen Nacht. Hana weiß, wann ihr fahrt.	And on the police radio they're talking about something big tomorrow night. Hana knows when you're racing.
+Rafa hat dich verkauft. Genau wie Martin damals.	Rafa sold you out. Just like Martin back then.
+Dann fahren wir trotzdem. Diesmal sitze ich nicht in einer Halle und warte. Diesmal fahren wir durch.	Then we race anyway. This time I'm not sitting in a garage waiting. This time we drive straight through.
+Rafa fährt vom Ridge über die Ost-Gerade und die Südstraße von Neon-Ost bis in die Innenstadt. Lange Geraden, und die ganze Stadt schaut zu.	Rafa races from the Ridge over the east straight and the south road of Neon East all the way into the city centre. Long straights, and the whole city is watching.
+Nimm dein schnellstes Auto. Rafa fährt einen R34 wie meiner, nur dass seiner aus Cems Halle kommt.	Take your fastest car. Rafa drives an R34 like mine, except his comes out of Cem's garage.
+Ich bleib am Funk. Egal was passiert: Bleib an Rafa dran.	I'll stay on the radio. Whatever happens: stay on Rafa.
+Morgen Nacht, Start oben am Ridge-Ring. Bring deine Freunde mit. Sie sollen sehen, wie du verlierst.	Tomorrow night, start up at the Ridge Ring. Bring your friends. They should see you lose.
+Das Finale gegen Rafa: Fahr zum Start am Ridge-Ring	The final against Rafa: drive to the start at the Ridge Ring
+Wilde Jagd vom Ridge bis in die Innenstadt: Hauptkommissarin Berg nimmt den Mann fest, den die Szene »König vom Ridge« nennt. Der zweite Fahrer entkommt.	Wild chase from the Ridge into the city centre: Chief Inspector Berg arrests the man the scene calls "King of the Ridge". The second driver escapes.
+Die Krone bleibt oben auf dem Ridge. Komm wieder, wenn du dich traust.	The crown stays up on the Ridge. Come back if you dare.
+Rafa hat Hana den Treffpunkt verraten, aber sie hat ihn gleich mit eingesackt! Fahr! Zum Yard oder zum Wohnwagen!	Rafa tipped Hana off about the meeting point, but she bagged him too! Drive! To the Yard or the trailer!
+Du bist ihr entkommen. Rafa nicht. Komm nach Hause zum Yard.	You got away from her. Rafa didn't. Come home to the Yard.
+Hana hat dich. Martin holt dich raus. Die Krone ist noch offen, Rafa wartet wieder am Start.	Hana got you. Martin will get you out. The crown is still up for grabs, Rafa is waiting at the start again.
+Alle Einheiten: zwei Wagen vom Ridge Richtung Innenstadt. Heute Nacht entkommt mir keiner.	All units: two cars from the Ridge heading for the city centre. Nobody escapes me tonight.
+Fahr nach Hause zum Midnight Yard. Die ganze Crew wartet auf dich.	Drive home to the Midnight Yard. The whole crew is waiting for you.
+Polizeifunk: Rafa sitzt hinten in Hanas Wagen. Sie hat ihn direkt am Ziel rausgezogen.	Police radio: Rafa is in the back of Hana's car. She pulled him out right at the finish.
+Und dich hat sie nicht gekriegt. Keiner war heute schneller als du.	And she didn't get you. Nobody was faster than you tonight.
+Rafa hat Hana verraten, wann und wo ihr fahrt. Genau wie bei mir damals. Nur hat sie ihn diesmal gleich mitgenommen.	Rafa told Hana when and where you'd race. Just like with me back then. Only this time she took him along too.
+Acht Jahre hab ich auf diese Nacht gewartet. Und jetzt ist es mir fast egal. Die Stadt gehört dir.	I waited eight years for this night. And now I almost don't care. The city is yours.
+Hafen, Innenstadt, Neon-West, Neon-Ost: Ab heute fahren alle für den Yard.	Harbour, city centre, Neon West, Neon East: from today everyone races for the Yard.
+Ab heute bist du Legende am Midnight Yard. Beim Händler steht alles für dich bereit.	From today you're the Legend of the Midnight Yard. Everything at the dealer is ready for you.
+Eins noch: Hana hat im Funk gesagt, sie hat Zeit. Die gibt nicht auf.	One more thing: Hana said on the radio she has time. She won't give up.
+Rafa sitzt. Du nicht. Noch nicht. Genieß deine Krone, ich hab Zeit.	Rafa is behind bars. You're not. Not yet. Enjoy your crown, I have time.
+Epilog · Die Stadt gehört dir	Epilogue · The city is yours
+Die Stadt gehört dir. Fahr Sprints, drifte am Hafen, kauf dir eine Villa. Und pass auf Hana auf.	The city is yours. Race sprints, drift at the harbour, buy yourself a villa. And watch out for Hana.

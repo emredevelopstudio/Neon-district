@@ -1,0 +1,913 @@
+401	Das Auto muss in der Garage stehen	GarageWorkshopInteractions.cs
+402	Hebebühne freihalten, dann 	GarageWorkshopInteractions.cs
+403	Auto auf der Hebebühne · Bühne fährt hoch	GarageWorkshopInteractions.cs
+404	Hebebühne fährt herunter	GarageWorkshopInteractions.cs
+405	Hebebühne angehalten · Bereich freimachen und 	GarageWorkshopInteractions.cs
+406	Hebebühne oben · 	GarageWorkshopInteractions.cs
+407	 zum Absenken	GarageWorkshopInteractions.cs
+408	Hebebühne abgesenkt	GarageWorkshopInteractions.cs
+409	 Türen  ·  	GarageWorkshopInteractions.cs
+410	kein seitlicher Karosseriekontakt erfasst	NeonChapterThreeRoadDriver.cs
+411	City40 waste bin insets	NeonCity40Landscape.cs
+412	Innenstadt local reflection	NeonCity50.cs
+413	Auffällig	NeonCityHeatSystem.cs
+414	Heat-Buchung wartet auf einen Speicherpunkt	NeonCityHeatSystem.cs
+415	Kontrolle · Risiko-Bonus verfallen · {} Cr Bußgeld	NeonCityHeatSystem.cs
+416	Abgekühlt · +{} Cr gesichert	NeonCityHeatSystem.cs
+417	Abgekühlt	NeonCityHeatSystem.cs
+418	Vor der Startlinie nach Fahrtrichtung ausrichten	NeonCitySprintController.cs
+419	Ergebnis wartet auf Speicherung	NeonCitySprintController.cs
+420	Sprint abgebrochen · Strecke oder Checkpoint verlassen	NeonCitySprintController.cs
+421	Start nicht erreichbar · bitte selbst zur Startlinie fahren	NeonCitySprintController.cs
+422	Zurück am Start · 	NeonCitySprintController.cs
+423	  Nochmal fahren      ·      Weiterfahren = zurück in die freie Fahrt	NeonCitySprintController.cs
+424	Über die Startlinie fahren	NeonCitySprintController.cs
+425	{} · Tor {}/{}	NeonCitySprintController.cs
+426	Voller Händlerbestand · Club-Teile · +10 % Eventprämien	NeonClubUnlocks.cs
+427	Sport- und High-End-Fahrzeuge · Club-Teile in der Werkstatt	NeonClubUnlocks.cs
+428	Basisbestand und zusätzliche Sportfahrzeuge	NeonClubUnlocks.cs
+429	Basisbestand und Werkstatt	NeonClubUnlocks.cs
+430	Wiesenböschung	NeonDayLandscape.cs
+431	Immobilienkauf im lokalen Fahrspiel verfügbar.	NeonDestinationDialog.cs
+432	Das neue Angebot steht in der Halle.	NeonDestinationDialog.cs
+433	Das nächste Angebot kommt nach {} km eigener Fahrt.	NeonDestinationDialog.cs
+434	Kauf im lokalen Fahrspiel verfügbar.	NeonDestinationDialog.cs
+435	Verkauf im lokalen Fahrspiel verfügbar.	NeonDestinationDialog.cs
+436	  ·  Dein Eigentum	NeonDestinationDialog.cs
+437	Zurück zum Angebot	NeonDestinationDialog.cs
+438	Besitz prüfen	NeonDestinationDialog.cs
+439	Kaufvertrag bestätigen	NeonDestinationDialog.cs
+440	Kaufen	NeonDestinationDialog.cs
+441	Gespräch beenden	NeonDestinationDialog.cs
+442	Neues Angebot prüfen	NeonDestinationDialog.cs
+443	Schließen	NeonDestinationDialog.cs
+444	Zurück zum Gespräch	NeonDestinationDialog.cs
+445	Zurück in die Halle	NeonDestinationDialog.cs
+446	Zurück zur Liste	NeonDestinationDialog.cs
+447	Gebrauchtwagen ansehen	NeonDestinationDialog.cs
+448	Kauf bestätigen	NeonDestinationDialog.cs
+449	Verkauf bestätigen	NeonDestinationDialog.cs
+450	Ein Zuhause für deine Sammlung	NeonDestinationDialog.cs
+451	Willkommen im Autohaus	NeonDestinationDialog.cs
+452	Hier kannst du die Villa ansehen. Welches Haus interessiert dich?	NeonDestinationDialog.cs
+453	{} Stellplätze   ·   Kaufpreis {} Credits	NeonDestinationDialog.cs
+454	Guten Tag. Welches Modell interessiert dich?	NeonDestinationDialog.cs
+455	Ein weiteres Angebot ab Kapitel {}.	NeonDestinationDialog.cs
+456	Wähle ein Fahrzeug.	NeonDestinationDialog.cs
+457	Eigener Wagen  ·  Bestand #	NeonDestinationDialog.cs
+458	Verkaufserlös {} Cr	NeonDestinationDialog.cs
+459	{} Cr · Guthaben {}	NeonDestinationDialog.cs
+460	↑ ↓  AUSWÄHLEN     ENTER  BESTÄTIGEN     ESC  SCHLIESSEN	NeonDestinationDialog.cs
+461	↑ ↓  Wählen  ·  Enter  OK  ·  Esc  Schließen	NeonDestinationDialog.cs
+462	L  Licht     R  Motor	NeonDestinationDialog.cs
+463	Südhafen basin water	NeonDestinations.Harbor.cs
+464	MIDNIGHT YARD   ·   SPÄTSCHICHT	NeonDestinations.OsttorVisuals.cs
+465	Driftkai Südhafen	NeonDestinations.cs
+466	SÜDHAFEN  /  DRIFTKAI	NeonDestinations.cs
+467	  Driftkai-Menü	NeonDriftZoneController.UI.cs
+468	TAB Auswahl    ENTER Start    ESC Zurück	NeonDriftZoneController.UI.cs
+469	Ziel {} · {}	NeonDriftZoneController.UI.cs
+470	Bodenkontakt verloren	NeonDriftZoneController.UI.cs
+471	Sauber ausleiten zum Sichern	NeonDriftZoneController.UI.cs
+472	Speichern ausstehend · ENTER erneut versuchen	NeonDriftZoneController.UI.cs
+473	Umgebung oder Spieler wird noch vorbereitet.	NeonDroneMode.cs
+474	Drohnenmodus ist in Online-Sitzungen gesperrt.	NeonDroneMode.cs
+475	RÜCKKEHR WIRD VORBEREITET	NeonDroneMode.cs
+476	H / F1  HUD     C  Kollision     ESC  Zurück	NeonDroneMode.cs
+477	WASD  Bewegen     Maus  Umschauen     Leertaste / Strg  Höhe     Shift  Turbo     Mausrad  Tempo	NeonDroneMode.cs
+496	A 7   {}\nInnenstadt · Werkstatt\nAusfahrt 200 m  ↗	NeonEastLink.cs
+497	A 7   {}\nNeon Ridge · Innenstadt-Ost\nAusfahrt 200 m  ↗	NeonEastLink.cs
+498	Innenstadt	NeonEastLink.cs
+499	Innenstadt  ↖  260 m\nA 7  ↑	NeonEastLink.cs
+500	{}\nA 7 · Innenstadt  ↗	NeonEastLink.cs
+501	Schildfläche	NeonEastLink.cs
+502	Innenstadt West	NeonFastTravelPoints.cs
+503	Innenstadt Ost	NeonFastTravelPoints.cs
+504	Firebase ist gerade nicht erreichbar. Prüfe deine Internetverbindung.	NeonFirebaseAuth.cs
+505	Zu viele Versuche. Warte kurz und versuche es erneut.	NeonFirebaseAuth.cs
+506	Nutzername oder Passwort ist falsch.	NeonFirebaseAuth.cs
+507	Dieser Nutzername ist bereits vergeben.	NeonFirebaseAuth.cs
+508	Prüfe die bisherigen Zugangsdaten des Kontos.	NeonFirebaseAuth.cs
+509	Das Passwort erfüllt die Anforderungen von Firebase nicht.	NeonFirebaseAuth.cs
+510	Dieses Konto ist gesperrt.	NeonFirebaseAuth.cs
+511	Firebase Authentication ist für dieses Spiel noch nicht eingerichtet.	NeonFirebaseAuth.cs
+512	Die Anfrage ist fehlgeschlagen. Bitte versuche es erneut.	NeonFirebaseAuth.cs
+513	Kapitel 1 · Erste Ausfahrt	NeonFirstDrive.cs
+514	In den BMW einsteigen und zur Garage fahren	NeonFirstDrive.cs
+515	GPS-Empfehlung  ·  Deine Garage in Fontanelles	NeonFirstDrive.cs
+516	Willkommen in Fontanelles. Hier oben hat Niko früher mit seinem Vater gesessen. Der BMW gehört dir. Dein Garagenschlüssel liegt im Handschuhfach.	NeonFirstDrive.cs
+517	Fontanelles  /  Dein Stellplatz	NeonFirstDrive.cs
+518	Das ist dein Platz. Willkommen zu Hause.	NeonFirstDrive.cs
+519	Fontanelles  /  Am Ende der Einfahrt rechts ins Tor	NeonFirstDrive.cs
+520	Wohnhof Fontanelles · Zu den Stellplätzen	NeonFontanellesHouse.cs
+521	Fontanelles-Garage · gerade auf das Tor zufahren	NeonFontanellesHouse.cs
+522	Interagieren · Haustür → Garage	NeonFontanellesHouse.cs
+523	Interagieren · Wohnung betreten	NeonFontanellesHouse.cs
+524	Interagieren · Garagentor öffnen / schließen	NeonFontanellesHouse.cs
+525	Interagieren · Haus verlassen	NeonFontanellesHouse.cs
+526	Stadtterrasse · Aussichtsplatz und Treppe	NeonFontanellesLookout.cs
+527	Geländerpfosten	NeonFontanellesLookout.cs
+528	Westbrüstung	NeonFontanellesLookout.cs
+529	Seilgeländer am Aussichtspunkt	NeonFontanellesLookout.cs
+530	Geländer am Halteplatz	NeonFontanellesLookout.cs
+531	Geländerpfosten am Halteplatz	NeonFontanellesLookout.cs
+532	Warmweiße Lichtfläche	NeonFontanellesLookout.cs
+533	Grafik	NeonGameSettings.Garage.cs
+534	Fahrgefühl	NeonGameSettings.Garage.cs
+535	Steuerung	NeonGameSettings.Garage.cs
+536	Wetter	NeonGameSettings.Garage.cs
+537	Aktion auswählen und neue Taste drücken	NeonGameSettings.Garage.cs
+538	Änderungen werden sofort übernommen und gespeichert.	NeonGameSettings.Garage.cs
+539	Übernehmen	NeonGameSettings.Garage.cs
+540	Einstellungen konnten nicht gespeichert werden.	NeonGameSettings.Garage.cs
+541	Taste drücken …	NeonGameSettings.Garage.cs
+542	Niedrig	NeonGameSettings.Graphics.cs
+543	Mittel	NeonGameSettings.Graphics.cs
+544	Leistung (fest)	NeonGameSettings.Graphics.cs
+545	Qualität	NeonGameSettings.Graphics.cs
+546	½ Auflösung	NeonGameSettings.Graphics.cs
+547	¼ Auflösung	NeonGameSettings.Graphics.cs
+548	Auto · 	NeonGameSettings.Graphics.cs
+549	Auto · MSAA 	NeonGameSettings.Graphics.cs
+550	Auto · Aus	NeonGameSettings.Graphics.cs
+551	SMAA (TAA nicht verfügbar)	NeonGameSettings.Graphics.cs
+552	Auflösung	NeonGameSettings.cs
+553	Gesamtlautstärke	NeonGameSettings.cs
+554	Sichtweite	NeonGameSettings.cs
+555	Eigenes Fahrzeug / Motor	NeonGameSettings.cs
+556	Bewegungsunschärfe	NeonGameSettings.cs
+557	Reifengeräusche	NeonGameSettings.cs
+558	Ton	NeonGameSettings.cs
+559	Verkehrs- und Fußgängerdichte	NeonGameSettings.cs
+560	Regen	NeonGameSettings.cs
+561	Regenstärke	NeonGameSettings.cs
+562	Nebel	NeonGameSettings.cs
+563	Tag / Nacht [F10]	NeonGameSettings.cs
+564	Verkehr	NeonGameSettings.cs
+565	Texturqualität	NeonGameSettings.cs
+566	Reflexionsqualität	NeonGameSettings.cs
+567	Kantenglättung (AA)	NeonGameSettings.cs
+568	Vegetationsqualität	NeonGameSettings.cs
+569	Renderauflösung / Upscaling	NeonGameSettings.cs
+570	Schattenqualität	NeonGameSettings.cs
+571	Bodenspiegelung (nasse Straße)	NeonGameSettings.cs
+572	Fenster	NeonGameSettings.cs
+573	Vollbild	NeonGameSettings.cs
+574	Nicht verfügbar	NeonGameSettings.cs
+575	Abend	NeonGameSettings.cs
+576	Nacht	NeonGameSettings.cs
+577	Steuerung [TAB]	NeonGameSettings.cs
+578	Testlauf: Audioausgabe stumm · Lautstärke bleibt gespeichert.	NeonGameSettings.cs
+579	Der Grafikmodus steuert auch Schatten und Details.	NeonGameSettings.cs
+580	Tastenänderung abgebrochen.	NeonGameSettings.cs
+581	Neue Taste drücken · ESC bricht ab	NeonGameSettings.cs
+582	Taste gespeichert.	NeonGameSettings.cs
+583	Tag / Abend / Nacht [F10]	NeonGameSettings.cs
+584	Abend → Nacht	NeonGameSettings.cs
+585	Nacht → Tag	NeonGameSettings.cs
+586	Tag → Abend	NeonGameSettings.cs
+587	Menüs: Pfeile / ENTER · Werkstattkamera: Bewegungstasten	NeonGameSettings.cs
+588	 gedrückt halten. Am meisten bringt es auf langen Geraden.	NeonGarageMenuTheme.cs
+589	Handbremse 	NeonGarageMenuTheme.cs
+590	 kurz ziehen, dann kommt der Wagen in engen Kurven quer.	NeonGarageMenuTheme.cs
+591	Karte 	NeonGarageMenuTheme.cs
+592	: Im stehenden Wagen kannst du zu entdeckten Orten schnellreisen.	NeonGarageMenuTheme.cs
+593	 setzt dein Auto zurück auf die Straße.	NeonGarageMenuTheme.cs
+594	Kamera 	NeonGarageMenuTheme.cs
+595	  ·  Licht 	NeonGarageMenuTheme.cs
+596	Alle Tasten kannst du in den Einstellungen neu belegen.	NeonGarageMenuTheme.cs
+597	Fünf Crews teilen sich die Stadt. Wer die vier Bosse schlägt, darf Rafa auf dem Neon Ridge fordern.	NeonGarageMenuTheme.cs
+598	Hauptkommissarin Hana Berg wird mit jedem Viertel, das du gewinnst, härter.	NeonGarageMenuTheme.cs
+599	  /  BESTENLISTE ÖFFNEN	NeonLeaderboardDeviceView.cs
+600	DEINE PERSÖNLICHEN ZEITEN	NeonLeaderboardDeviceView.cs
+601	Rennen · 	NeonLeaderboardPresentation.cs
+602	Runde	NeonLeaderboardPresentation.cs
+603	Runden	NeonLeaderboardPresentation.cs
+604	Alle Fahrzeuge & Fahrmodi	NeonLeaderboardPresentation.cs
+605	Frühere Wertungen	NeonLeaderboardPresentation.cs
+606	Runden, Rekorde und Platzierungen	NeonLeaderboardPresentation.cs
+607	VERBINDUNG PRÜFEN	NeonLeaderboardPresentation.cs
+608	Online-Zeiten werden geladen …	NeonLeaderboardPresentation.cs
+609	Nur deine eigenen, lokal gespeicherten Zeiten.	NeonLeaderboardPresentation.cs
+610	Runde & Mehr-Runden-Rennen	NeonLeaderboardPresentation.cs
+611	1 Runde	NeonLeaderboardPresentation.cs
+612	3 Runden	NeonLeaderboardPresentation.cs
+613	5 Runden	NeonLeaderboardPresentation.cs
+614	10 Runden	NeonLeaderboardPresentation.cs
+615	Übersicht · wähle Fahrzeug und Fahrmodus zum direkten Vergleich.	NeonLeaderboardPresentation.cs
+616	Noch keine Zeit	NeonLeaderboardPresentation.cs
+617	Online-Wertung gesperrt	NeonLeaderboardPresentation.cs
+618	Deine nächste Runde zählt	NeonLeaderboardPresentation.cs
+619	Zeiten werden geladen …	NeonLeaderboardPresentation.cs
+620	Hier beginnt die nächste Bestzeit.	NeonLeaderboardPresentation.cs
+621	Runden bleiben Training. Online-Bestzeiten benötigen unabhängige Serverphysik.	NeonLeaderboardPresentation.cs
+622	Schließe eine gültige Runde ab. Deine bestätigte Zeit erscheint automatisch.	NeonLeaderboardPresentation.cs
+623	Schließe eine gültige Runde ab. Deine Zeit bleibt in deinem lokalen Profil.	NeonLeaderboardPresentation.cs
+624	Frühere Bestzeit	NeonLeaderboardPresentation.cs
+625	Fahrzeug & Fahrmodus	NeonLeaderboardPresentation.cs
+626	Fahrzeug oder Fahrmodus suchen …	NeonLeaderboardPresentation.cs
+627	Jede Wertung trennt Fahrzeugmodell und Fahrmodus.	NeonLeaderboardPresentation.cs
+628	Deine Modell-, PI- und Fahrmoduswertungen.	NeonLeaderboardPresentation.cs
+629	Dein lokales Profil	NeonLeaderboardPresentation.cs
+630	So erscheint dein Name neben deinen gespeicherten Zeiten.	NeonLeaderboardPresentation.cs
+631	Speichern	NeonLeaderboardPresentation.cs
+632	Profilname übernommen.	NeonLeaderboardTablet.cs
+633	Bitte einen gültigen Namen mit höchstens 24 Zeichen eingeben.	NeonLeaderboardTablet.cs
+634	Fahrzeughändler	NeonMapMarkerConfig.cs
+635	Hafen / Driftkai	NeonMapMarkerConfig.cs
+636	Deine Position	NeonMapMarkerConfig.cs
+637	Sonnenhöhe	NeonMapUrbanLayout.Buildings.cs
+638	\b(?:(?<prep>am|ans|an das|zum|vom) Gleis(?: +7)?|Gleis[ -]+7)\b	NeonMeetingPresentation.cs
+639	vom 	NeonMeetingPresentation.cs
+640	an das	NeonMeetingPresentation.cs
+641	zum 	NeonMeetingPresentation.cs
+642	Umgebung wird vorbereitet …	NeonMenuPreloader.cs
+643	Texturen und Fahrzeuge werden geladen …	NeonMenuPreloader.cs
+644	Grafik wird vorbereitet …	NeonMenuPreloader.cs
+681	Bronze zählt als Abschluss bei Sprint und Drift.	NeonPauseMenu.Career.cs
+682	Kapitel {}/9	NeonPauseMenu.Career.cs
+683	{}/{} im Besitz	NeonPauseMenu.Career.cs
+684	Spiel starten	NeonPauseMenu.Garage.cs
+685	Rennen	NeonPauseMenu.Garage.cs
+686	Spiel neu starten	NeonPauseMenu.Garage.cs
+687	Einstellungen	NeonPauseMenu.Garage.cs
+688	Der Entwicklermodus konnte nicht geöffnet werden.	NeonPauseMenu.Garage.cs
+689	Spiel beenden	NeonPauseMenu.Garage.cs
+690	Vorbereitung läuft – das Spiel startet anschließend.	NeonPauseMenu.Garage.cs
+691	Spielstandsystem ist noch nicht bereit.	NeonPauseMenu.Garage.cs
+692	↑ ↓  Auswählen       ENTER  Bestätigen	NeonPauseMenu.Garage.cs
+693	ESC  Zurück	NeonPauseMenu.Garage.cs
+694	Hauskauf  ·  Stadtblick Immobilien auf der Weltkarte	NeonPauseMenu.Garage.cs
+695	Villa Stadtblick  ·  Garage verfügbar	NeonPauseMenu.Garage.cs
+696	Handy ({} neu)	NeonPauseMenu.Garage.cs
+697	↑ ↓  Auswählen       ENTER  Bestätigen       ESC  Fortsetzen	NeonPauseMenu.Garage.cs
+698	‹  Zurück	NeonPauseMenu.Garage.cs
+699	Dein Spielstand	NeonPauseMenu.Garage.cs
+700	Noch kein Spielstand	NeonPauseMenu.Garage.cs
+701	Entdecke die Stadt und schließe die Rennarten ab.	NeonPauseMenu.Garage.cs
+702	Fahrzeug	NeonPauseMenu.Garage.cs
+703	Starte dein erstes Spiel mit 0 % Fortschritt.	NeonPauseMenu.Garage.cs
+704	Neues Spiel starten	NeonPauseMenu.Garage.cs
+705	Letzte gültige Sicherung	NeonPauseMenu.Garage.cs
+706	Einstellungen gespeichert.	NeonPauseMenu.Garage.cs
+707	Einstellungen werden vorbereitet …	NeonPauseMenu.Garage.cs
+708	Spiel beenden?	NeonPauseMenu.Garage.cs
+709	Dein BMW wartet auf der Stadtterrasse in Fontanelles. Startguthaben: 6.000 Credits. Fuhrpark, Guthaben, Entdeckungen und Rennfortschritt werden durch die neue Karriere ersetzt. Der bisherige Spielstand wird gesichert.	NeonPauseMenu.Garage.cs
+710	Möchtest du Neon District verlassen und zum Desktop zurückkehren?	NeonPauseMenu.Garage.cs
+711	Neu beginnen	NeonPauseMenu.Garage.cs
+712	Beenden	NeonPauseMenu.Garage.cs
+713	Du kannst jetzt starten.	NeonPauseMenu.Garage.cs
+714	Nutzername: 3–24 Zeichen, Buchstaben, Zahlen und Unterstrich.	NeonPauseMenu.Multiplayer.cs
+715	Gib dein Passwort ein.	NeonPauseMenu.Multiplayer.cs
+716	Gib einen gültigen Fahrernamen ein (bis zu 24 Zeichen).	NeonPauseMenu.Multiplayer.cs
+717	Wähle ein Passwort mit mindestens 6 Zeichen.	NeonPauseMenu.Multiplayer.cs
+718	Die Passwörter stimmen nicht überein.	NeonPauseMenu.Multiplayer.cs
+719	Firebase ist noch nicht eingerichtet. Konten sind nach der Verbindung verfügbar.	NeonPauseMenu.Multiplayer.cs
+720	Nutzerkonto-Backend ist noch nicht freigeschaltet.	NeonPauseMenu.Multiplayer.cs
+721	Firebase hat keine gültige Anmeldung bestätigt. Bitte versuche es erneut.	NeonPauseMenu.Multiplayer.cs
+722	Bisherige E-Mail (nur Kontoverknüpfung)	NeonPauseMenu.Multiplayer.cs
+723	Firebase ist noch nicht verbunden.	NeonPauseMenu.Multiplayer.cs
+724	TAB  Eingabefeld wechseln    ENTER  Bestätigen    ESC  Zurück	NeonPauseMenu.Multiplayer.cs
+725	Spiel fortsetzen	NeonPauseMenu.MultiplayerVilla.cs
+726	Spiel speichern	NeonPauseMenu.MultiplayerVilla.cs
+727	Zum Hauptmenü	NeonPauseMenu.MultiplayerVilla.cs
+728	Verbindung zur gemeinsamen Villa wird aufgebaut …	NeonPauseMenu.MultiplayerVilla.cs
+729	Die Online-Villa konnte nicht geöffnet werden. Bitte versuche es erneut.	NeonPauseMenu.MultiplayerVilla.cs
+730	Handy	NeonPauseMenu.Phone.cs
+731	Spätschicht	NeonPauseMenu.Phone.cs
+732	Nachrichten	NeonPauseMenu.Phone.cs
+733	Nachrichten ({} neu)	NeonPauseMenu.Phone.cs
+734	TAB  Reiter wechseln     ESC  Zurück	NeonPauseMenu.Phone.cs
+735	Noch keine Nachrichten	NeonPauseMenu.Phone.cs
+736	Ab Kapitel 	NeonPauseMenu.Phone.cs
+737	○  Meldet sich ab Kapitel 	NeonPauseMenu.Phone.cs
+738	Weltkarte ist noch nicht bereit	NeonPauseMenu.Phone.cs
+739	Am Start anhalten und den Wagen in Fahrtrichtung ausrichten.	NeonPauseMenu.Phone.cs
+740	Handy · Pausenmenü	NeonPauseMenu.Phone.cs
+741	Funk · Handy	NeonPauseMenu.Phone.cs
+742	Rennen sind im Multiplayer gerade nicht verfügbar.	NeonPauseMenu.Racing.cs
+743	Das Fahrzeug wird noch vorbereitet.	NeonPauseMenu.Racing.cs
+744	Die Fahrzeugauswahl wird noch vorbereitet.	NeonPauseMenu.Racing.cs
+745	Kein verfügbares Fahrzeug in der Garage.	NeonPauseMenu.Racing.cs
+746	Fahrzeug ist nicht mehr verfügbar.	NeonPauseMenu.Racing.cs
+747	Rennstart gerade nicht möglich. Bitte prüfe die laufende Session.	NeonPauseMenu.Racing.cs
+748	Fahrzeug oder Ausfahrt ist blockiert. Bitte Bereich freimachen.	NeonPauseMenu.Racing.cs
+749	Rennstrecke auswählen	NeonPauseMenu.Racing.cs
+750	Spielmodus auswählen	NeonPauseMenu.Racing.cs
+751	Bereit zum Start	NeonPauseMenu.Racing.cs
+752	Der Start erfolgt erst nach deiner Bestätigung.	NeonPauseMenu.Racing.cs
+753	↑ ↓  Auswählen     ENTER  Bestätigen     ESC  Zurück	NeonPauseMenu.Racing.cs
+763	Karte ist gerade nicht verfügbar.	NeonPauseMenu.cs
+764	Geistermodus an · Du bist unsichtbar und ohne Spielerkollision.	NeonPauseMenu.cs
+765	Geistermodus aus · Du bist sichtbar und kannst mit anderen Spielern kollidieren.	NeonPauseMenu.cs
+766	Zuerst den laufenden Wettbewerb beenden.	NeonPauseMenu.cs
+767	Das Hauptmenü konnte nicht geöffnet werden.	NeonPauseMenu.cs
+768	Drohnenkamera oder Welt-Streaming ist noch nicht bereit.	NeonPauseMenu.cs
+769	Der Startplatz in Fontanelles ist noch nicht befahrbar.	NeonPauseMenu.cs
+770	Der Wohnhof konnte nicht bezogen werden.	NeonPauseMenu.cs
+771	Der Platz neben dem BMW ist noch nicht frei.	NeonPauseMenu.cs
+772	Speichern ist momentan nicht verfügbar.	NeonPauseMenu.cs
+773	Grafik suite dependencies missing	NeonPerformanceQa.Grafik.cs
+774	Bremse	NeonPerformanceQa.Projection.cs
+775	Ostzubringer Stadt	NeonPhase5A2RegionalRoads.cs
+776	{} % Teilerabatt · +{} % Cr bei Zeitrennen und Drift	NeonPlayerPropertyCatalog.cs
+777	{} % Rabatt auf Tuning-Teile · {} zusätzliche Stellplätze	NeonPlayerPropertyCatalog.cs
+778	Neon Ridge · Runde	NeonRaceLeaderboard.cs
+779	Neon Ridge · Rennen / 1 Runde	NeonRaceLeaderboard.cs
+780	Neon Ridge · Rennen / 3 Runden	NeonRaceLeaderboard.cs
+781	Neon Ridge · Rennen / 5 Runden	NeonRaceLeaderboard.cs
+782	Neon Ridge · Rennen / 10 Runden	NeonRaceLeaderboard.cs
+783	Neon Ring · Runde	NeonRaceLeaderboard.cs
+784	Suzuka · Runde	NeonRaceLeaderboard.cs
+785	Grand-Prix-Kurs und flüssige Waldpassagen	NeonRaceMenuUI.cs
+786	Technischer Rundkurs mit legendärer Acht	NeonRaceMenuUI.cs
+787	Abwechslungsreicher Kurs durch die Hügellandschaft	NeonRaceMenuUI.cs
+788	Gelb: Start / Ziel   ·   Streckenverlauf maßstabsgetreu	NeonRaceMenuUI.cs
+789	WAS MÖCHTEST DU TUN?	NeonRaceMenuUI.cs
+790	Fahre um deine beste gültige Runde.	NeonRaceMenuUI.cs
+791	Erkunde die Strecke ohne Zeitdruck.	NeonRaceMenuUI.cs
+792	Menü schließen und ohne Rennstart weiterfahren.	NeonRaceMenuUI.cs
+793	↑ / ↓ AUSWÄHLEN    ·    ENTER BESTÄTIGEN    ·    ESC SCHLIESSEN	NeonRaceMenuUI.cs
+794	{} Cr im Ziel · +{} Cr bei Bestzeit	NeonRaceMenuUI.cs
+795	Training · Online-Bestzeiten benötigen einen Serverphysik-Nachweis.	NeonRankedClient.cs
+796	Noch keine serverseitig bestätigte Zeit für diese Auswahl.	NeonRankedClient.cs
+797	Serverphysik bestätigt · automatische Aktualisierung	NeonRankedClient.cs
+798	Online-Liste gerade nicht erreichbar.	NeonRankedClient.cs
+799	Online bestätigt: 	NeonRankedClient.cs
+800	 · kein Online-Bestenlisteneintrag	NeonRankedClient.cs
+801	Hier ist keine befahrbare Straße. Bitte näher an die Fahrbahn klicken.	NeonRoadFastTravel.cs
+802	Dieser Ort liegt außerhalb der 7 × 7 km Spielwelt.	NeonRoadFastTravel.cs
+803	Hier liegen Straßen übereinander. Unten oder Oben wählen.	NeonRoadFastTravel.cs
+804	Autobahn	NeonRoadFastTravel.cs
+805	Auf- / Abfahrt	NeonRoadFastTravel.cs
+806	Der Entwickler-Spielstand konnte nicht gelesen werden.	NeonSaveSystem.Developer.cs
+807	Für eine neue Karriere zuerst ins Hauptmenü zurückkehren.	NeonSaveSystem.Menu.cs
+808	Neustart konnte nicht vorbereitet werden.	NeonSaveSystem.Menu.cs
+809	Neues Spiel vorbereitet	NeonSaveSystem.Menu.cs
+810	Zuerst Tuning bestätigen oder abbrechen	NeonSaveSystem.cs
+811	Zum Speichern sicher im Haus oder Fahrzeug stehen	NeonSaveSystem.cs
+812	Zum Speichern sicher anhalten	NeonSaveSystem.cs
+813	Zum Speichern Hebebühne absenken	NeonSaveSystem.cs
+814	Speichern in Testsitzung deaktiviert	NeonSaveSystem.cs
+815	Spiel gespeichert · Sicherer Standort	NeonSaveSystem.cs
+816	Spiel gespeichert	NeonSaveSystem.cs
+817	Speichern fehlgeschlagen: 	NeonSaveSystem.cs
+818	Im Drohnenmodus wird nicht gespeichert	NeonSaveSystem.cs
+819	Während eines Standortwechsels kann nicht gespeichert werden	NeonSaveSystem.cs
+820	Spielstand noch nicht bereit	NeonSaveSystem.cs
+821	Teilekauf im lokalen Fahrspiel verfügbar.	NeonSaveSystem.cs
+822	Teilekauf nur in der Werkstatt verfügbar.	NeonSaveSystem.cs
+823	Teilekauf für dieses Fahrzeug nicht verfügbar.	NeonSaveSystem.cs
+824	Teilekauf konnte nicht gespeichert werden.	NeonSaveSystem.cs
+825	Kauf nur am Ausstellungsfahrzeug oder beim Händler.	NeonSaveSystem.cs
+826	Dieses Fahrzeug ist zurzeit nicht lieferbar.	NeonSaveSystem.cs
+827	Schlüssel übernommen · In deiner Garage am Tablet verfügbar.	NeonSaveSystem.cs
+828	Der Verkauf ist nur am Fahrzeug in deiner Garage möglich.	NeonSaveSystem.cs
+829	Verkauf konnte nicht gespeichert werden.	NeonSaveSystem.cs
+830	Lea erwartet dich am Vorplatz der Villa Stadtblick.	NeonSaveSystem.cs
+831	Dieses Haus gehört dir bereits.	NeonSaveSystem.cs
+832	Der Kaufvertrag konnte nicht gespeichert werden.	NeonSaveSystem.cs
+833	Schlüssel übernommen · 	NeonSaveSystem.cs
+834	 gehört dir.	NeonSaveSystem.cs
+835	Laden in Testsitzung deaktiviert	NeonSaveSystem.cs
+836	Kein gültiger Spielstand verfügbar	NeonSaveSystem.cs
+837	Beende zuerst die laufende Probefahrt.	NeonSaveSystem.cs
+838	Ungültiger Spielstand	NeonSaveSystem.cs
+839	Laden fehlgeschlagen: 	NeonSaveSystem.cs
+840	Gespeicherter Standort wird geladen …	NeonSavedPositionRestore.cs
+841	Standort nicht sicher – Rückkehr wird geladen …	NeonSavedPositionRestore.cs
+891	Ein Platz in der Szene	NeonSceneAwakens.cs
+892	Spuren der Vergangenheit	NeonSceneAwakens.cs
+893	Kapitel 3 · 	NeonSceneAwakens.cs
+894	 zum nächsten Halt folgen	NeonSceneAwakens.cs
+895	Kapitel 4 · Seite B	NeonSceneAwakens.cs
+896	Zu Fuß Nikos Kassette abspielen	NeonSceneAwakens.cs
+897	Niko die Kassette zurückgeben oder Mira den Hinweis geben	NeonSceneAwakens.cs
+898	Kapitel 4 · Das Schichtbuch	NeonSceneAwakens.cs
+899	 zum Osttor folgen	NeonSceneAwakens.cs
+900	Über die Namen im Schichtbuch entscheiden	NeonSceneAwakens.cs
+901	Am Osttor das Schichtbuch öffnen	NeonSceneAwakens.cs
+902	 auf dem südlichen Parkplatz am Midnight Yard treffen	NeonSceneAwakens.cs
+903	Niko auf dem südlichen Parkplatz am Midnight Yard treffen	NeonSceneAwakens.cs
+904	Leyla hat den Platz neben dem R34 freigehalten. Heute Abend, Midnight Yard. Bring den BMW mit.   [	NeonSceneAwakens.cs
+905	Martin hat schon Kaffee im Fox. Heute Abend, Midnight Yard. Ich stell dich den anderen vor.   [	NeonSceneAwakens.cs
+906	Bleib kurz hier. Das Klacken vom Band – ich probier die alte Klappe.	NeonSceneAwakens.cs
+907	Die Wagen stehen bereit. Steig ein und gib von deinem Auto aus das Startzeichen.	NeonSceneAwakens.cs
+908	Deinen Namen auf die Mitfahrliste setzen	NeonSceneAwakens.cs
+909	Den Meldekasten mit Niko öffnen	NeonSceneAwakens.cs
+910	Die Ankunft bei Mira melden	NeonSceneAwakens.cs
+911	Mit Niko der Bandspur folgen	NeonSceneAwakens.cs
+912	Spätschicht-Aushang · Niko wartet	NeonSceneAwakens.cs
+913	Spätschicht-Aushang · Beim Yaris halten	NeonSceneAwakens.cs
+914	Schichtrunde · Bei der Zieltafel halten	NeonSceneAwakens.cs
+915	Niko geht um den Skyline · Den Meldekasten freihalten	NeonSceneAwakens.cs
+916	   ·   Zur Lichtprobe die Bremse lösen und kurz antippen	NeonSceneAwakens.cs
+917	Beide Rücklichter kommen sofort. Falls du die Bremsbalance abstimmst: immer nur einen Schritt. So merkst du, was sich ändert.	NeonSceneAwakens.cs
+918	Der Eintrag ließ sich gerade nicht speichern. Der letzte bestätigte Abschnitt ist gesichert.	NeonSceneAwakens.cs
+919	Mir fehlt gerade die Strecke im Navi. Ruf mich über das Fahrtenbuch noch einmal an.	NeonSceneAwakens.cs
+920	Der Yaris gehört eigentlich meiner Mutter. Mira meint, ich darf vorne fahren. Bleibst du hinter mir?	NeonSceneAwakens.cs
+921	Hör mal hinter den beiden Hupen. Das Klappern ist kein Motor. Papa hat das Fenster runtergekurbelt, um es aufzunehmen.	NeonSceneAwakens.cs
+922	Du hast mir den Platz am Start freigehalten. Heute hältst du meine Gruppe zusammen. An der Kontrolle unter fünfundzwanzig.	NeonSceneAwakens.cs
+923	Martin hat deinen Namen auf meine Liste gesetzt. Fahr hinter mir. Die Kontrolle nehmen wir gemeinsam, unter fünfundzwanzig.	NeonSceneAwakens.cs
+924	Ich halte dir den Platz am Midnight Yard frei.	NeonSceneAwakens.cs
+925	Ich halte den letzten Standort im Fahrtenbuch fest. Ruf durch, wenn du wieder mitfährst.	NeonSceneAwakens.cs
+926	Stempel sitzt. Genau so. Wer hinten fährt, sieht unsere Rücklichter noch.	NeonSceneAwakens.cs
+927	Zeitkontrolle · Bei Leyla auf unter 25 km/h abbremsen	NeonSceneAwakens.cs
+928	Da ist unser Posten. Komm in Sichtweite und nimm das Tempo raus.	NeonSceneAwakens.cs
+929	 wartet · Zum Konvoi zurückkehren	NeonSceneAwakens.cs
+930	Den Yaris bis zur Mitfahrliste begleiten	NeonSceneAwakens.cs
+931	Mit dem R34 zum alten Meldeposten	NeonSceneAwakens.cs
+932	Leylas BMW bis zur Zeitkontrolle begleiten	NeonSceneAwakens.cs
+933	Der Aushang hat mal die Schichten zusammengebracht. Jona, rück ein Stück. Unten ist noch Platz für einen Namen.	NeonSceneAwakens.cs
+934	Genau das Klackern. Schau mal im Kasten unter dem Emailledeckel. Ich zeichne es auf.	NeonSceneAwakens.cs
+935	Wir sind zusammen angekommen. Mira hat das Fahrtenbuch. Der letzte Eintrag gehört dir.	NeonSceneAwakens.cs
+936	Jona kommt direkt vom Paketdienst. Letztes Mal stand er draußen vor dem Zaun. Heute gehört die erste Reihe ihm.	NeonSceneAwakens.cs
+937	Danke, dass du hinter mir bleibst. Ich dachte, ich müsste erst ein schnelleres Auto haben.	NeonSceneAwakens.cs
+938	Im Stadtarchiv nennen sie das einen Meldeposten. Da hing der Schlüssel für den Nachtpförtner. Hör noch mal hin.	NeonSceneAwakens.cs
+939	Auf Seite B steht seine Handschrift. Ich dachte, das wäre unsere Hausnummer. Das ist eine Tornummer.	NeonSceneAwakens.cs
+940	Der Schlusswagen ist da. Wenn eure Bremslichter kurz aufblitzen, weiß ich, dass der Hintermann auch durch ist.	NeonSceneAwakens.cs
+941	Die Masse am Rücklicht vom Fox sitzt wieder. Vom Schlusswagen aus sehe ich, ob alle durch die Kurve sind.	NeonSceneAwakens.cs
+942	Die Liste hat früher nur Ankunftszeiten gezählt. Heute schreibe ich die Namen daneben.	NeonSceneAwakens.cs
+943	Neben deiner Unterschrift ist noch die alte Durchschrift. Da steht »Meldeposten 7«. Niko, war das nicht auf deinem Band?	NeonSceneAwakens.cs
+944	»Seite B, Tor Ost, Schlüssel beim Letzten.« Das ist Papas Schrift. Mira, nimm das mit auf. Die Rückseite hören wir zusammen.	NeonSceneAwakens.cs
+945	Leyla hat deinen Namen als Streckenpatin eingetragen. Die nächste Schicht vertraut uns den Schlüssel an. Die Kassette bleibt bei Niko.	NeonSceneAwakens.cs
+946	Martin überlässt dir das Fahrtenbuch vom Schlusswagen. Zum Schlüssel am Osttor hören wir erst Niko. Heute fahren alle nach Hause.	NeonSceneAwakens.cs
+947	Werkhof Stellflächen	NeonSceneMeeting.cs
+948	Stahlfuß	NeonSceneMeeting.cs
+949	SPÄTSCHICHT	NeonSceneMeeting.cs
+950	SEITE B\nPFÖRTNER · TOR OST	NeonSceneMeeting.cs
+951	Rekordergehäuse	NeonSceneMeeting.cs
+952	Street seating and waste bin	NeonShowcaseDistrict.cs
+953	Waste bin recess	NeonShowcaseDistrict.cs
+954	ENTER   Überspringen	NeonStartIntro.cs
+955	Beim ersten Start läuft das Intro einmal ganz. Danach kannst du es überspringen.	NeonStartIntro.cs
+956	ENTER DRÜCKEN	NeonStartIntro.cs
+957	Umgebung wird geladen …	NeonStartIntro.cs
+958	Vegetation wird vorbereitet …	NeonStartIntro.cs
+959	Der gespeicherte Garagentorzustand konnte nicht sicher hergestellt werden.	NeonStartMenu.cs
+960	Das Grundstück in Fontanelles konnte nicht sicher geladen werden.	NeonStartMenu.cs
+961	Das Haus konnte nicht sicher geöffnet werden.	NeonStartMenu.cs
+962	Der gespeicherte Villa- oder Garagenzustand konnte nicht sicher geladen werden.	NeonStartMenu.cs
+963	Die Entwicklergarage konnte nicht geöffnet werden.	NeonStartMenu.cs
+964	{} Runden · 	NeonThursdayData.cs
+965	Startplatz prüfen und den Wagen in Fahrtrichtung ausrichten.	NeonThursdayRuns.cs
+966	Lauf beendet · Ziel nicht erreicht	NeonThursdayRuns.cs
+967	Frontstoßstange / Frontlippe	NeonTuningProfile.cs
+968	Heckstoßstange / Diffusor	NeonTuningProfile.cs
+969	Spoiler / Heckflügel	NeonTuningProfile.cs
+970	Felgen	NeonTuningProfile.cs
+971	Felgengröße	NeonTuningProfile.cs
+972	Bremssättel	NeonTuningProfile.cs
+973	Lackoberfläche	NeonTuningProfile.cs
+974	Scheibentönung	NeonTuningProfile.cs
+975	Getriebe	NeonTuningProfile.cs
+976	Reifen	NeonTuningProfile.cs
+977	Ladeluftkühlung	NeonTuningProfile.cs
+978	Motorkühlung	NeonTuningProfile.cs
+979	Dämpfer	NeonTuningProfile.cs
+980	Zündung	NeonTuningProfile.cs
+981	Leicht getönt	NeonTuningProfile.cs
+982	Dunkel getönt	NeonTuningProfile.cs
+983	Grün	NeonTuningProfile.cs
+984	Kein kompatibles Teil oder keine unterstützte Funktion vorhanden	NeonTuningProfile.cs
+985	Motorabstimmung als Teil des Gesamt-Builds	NeonTuningProfile.cs
+986	Aufladung; bei Saugmotoren einschließlich Umbau	NeonTuningProfile.cs
+987	Riemengetriebene Aufladung mit mehr Drehmoment bei niedriger Drehzahl	NeonTuningProfile.cs
+988	Motorsteuerung und Abstimmung	NeonTuningProfile.cs
+989	Längere Übersetzung der höheren Gänge für mehr Vmax	NeonTuningProfile.cs
+990	Federhärte +15 % je Stufe	NeonTuningProfile.cs
+991	Mehr Zug- und Druckstufendämpfung bremst das Ein- und Ausfedern. Je Stufe steigt die Dämpfung um 15 %.	NeonTuningProfile.cs
+992	Steifere Stabilisatoren mindern die Seitenneigung in Kurven. Je Stufe steigt die Stabilisatorrate um 15 %.	NeonTuningProfile.cs
+993	Standard −8 cm · einstellbar von Serienhöhe bis −10 cm	NeonTuningProfile.cs
+994	Auspuffanlage für den gewählten Motor-Build	NeonTuningProfile.cs
+995	Ansaugung für höheren Luftdurchsatz	NeonTuningProfile.cs
+996	Kraftstoffversorgung für höhere Leistung	NeonTuningProfile.cs
+997	Kühlung der verdichteten Ansaugluft	NeonTuningProfile.cs
+998	Verstärkte Motorinnereien für hohe Leistung	NeonTuningProfile.cs
+999	Motorkühlung für den Gesamt-Build	NeonTuningProfile.cs
+1000	Beleuchtung unter dem Fahrzeug	NeonTuningProfile.cs
+1001	Live-Vorschau · erst beim Bestätigen gespeichert	NeonTuningProfile.cs
+1002	Motor nur im Stand schalten	NeonTwoCarCockpitControls.cs
+1003	Karte gerade nicht verfügbar	NeonTwoCarCockpitControls.cs
+1004	Cockpit schließen	NeonTwoCarCockpitControls.cs
+1005	Licht: an	NeonTwoCarCockpitControls.cs
+1006	Licht: aus	NeonTwoCarCockpitControls.cs
+1007	Weltkarte öffnen	NeonTwoCarCockpitControls.cs
+1008	Markierungen am Bildschirm und Schalter sind ebenfalls anklickbar.	NeonTwoCarCockpitControls.cs
+1009	Der Bildschirm ist ebenfalls anklickbar.	NeonTwoCarCockpitControls.cs
+1010	Licht	NeonTwoCarCockpitControls.cs
+1011	Gebrauchtwagen · Klasse 	NeonUsedCarMarket.cs
+1012	Die Grasgrafik konnte nicht vorbereitet werden: 	NeonVegetationWarmup.cs
+1013	 · Bereit	NeonVehicleClassRecommendation.cs
+1014	 · Dein Wagen: {} · Upgrade ratsam	NeonVehicleClassRecommendation.cs
+1015	 · Dein Wagen: {} · deutlich darunter	NeonVehicleClassRecommendation.cs
+1016	Fahrzeugangebot nicht mehr verfügbar.	NeonVehicleTrade.cs
+1017	Dein letztes Fahrzeug kannst du nicht verkaufen.	NeonVehicleTrade.cs
+1018	Wähle zuerst ein anderes eigenes Fahrzeug zum Fahren aus.	NeonVehicleTrade.cs
+1019	Für dieses Fahrzeug liegt kein Ankaufspreis vor.	NeonVehicleTrade.cs
+1020	Sammlung · am Tablet verfügbar	NeonVillaGarageStorage.cs
+1021	Türbereich belegt · bitte freihalten	NeonVillaPedestrianAccess.cs
+1022	Zuerst die Hebebühne absenken	NeonVillaPedestrianAccess.cs
+1023	Haustür nicht verfügbar	NeonVillaPedestrianAccess.cs
+1024	Übergang unterbrochen · Zielbereich freihalten	NeonVillaPedestrianAccess.cs
+1025	Fahrzeug bleibt am bisherigen Ort; Garagenauswahl bei getrenntem Standort gesperrt	NeonVillaPedestrianAccess.cs
+1026	Die Online-Villa ist noch nicht mit der Firebase-Datenbank verbunden.	NeonVillaPresence.cs
+1027	Villa Stadtblick konnte nicht geladen werden.	NeonVillaPresence.cs
+1028	Firebase verweigert den Zugriff auf die Online-Villa. Prüfe die Datenbankregeln.	NeonVillaPresence.cs
+1029	Die konfigurierte Firebase-Datenbank ist nicht verfügbar.	NeonVillaPresence.cs
+1030	Verbindung zur Online-Villa fehlgeschlagen. Bitte versuche es erneut.	NeonVillaPresence.cs
+1031	LaFerrari abgelehnt · Fahrzeug wechseln	NeonVillaPresence.cs
+1032	Online-Auto · 	NeonVillaRemotePlayer.cs
+1033	Fahrzeug nicht verfügbar	NeonVillaTablet.cs
+1034	Ausfahrt nicht möglich	NeonVillaTablet.cs
+1035	 – Fahrzeugsammlung öffnen	NeonVillaTablet.cs
+1036	Garagentor öffnet …	NeonVillaTablet.cs
+1037	Deine Fahrzeugsammlung wird vorbereitet	NeonVillaTabletPresentation.cs
+1038	Fahrzeuge der Multiplayer-Flotte  ·  Villa Stadtblick	NeonVillaTabletPresentation.cs
+1039	Fahrzeuge im Besitz  ·  	NeonVillaTabletPresentation.cs
+1040	ESC  Schließen	NeonVillaTabletPresentation.cs
+1041	Keine Fahrzeuge verfügbar.	NeonVillaTabletPresentation.cs
+1042	Dieses Fahrzeug fahren   ›	NeonVillaTabletPresentation.cs
+1043	ESC  Zurück / Schließen	NeonVillaTabletPresentation.cs
+1044	BEREIT FÜR DIE STRASSE	NeonVillaTabletPresentation.cs
+1045	Mit diesem Fahrzeug zur gemeinsamen Ausfahrt starten?	NeonVillaTabletPresentation.cs
+1046	Möchtest du dieses Fahrzeug wirklich fahren?	NeonVillaTabletPresentation.cs
+1047	Das Tor öffnet sich. Draußen siehst du die Autos der anderen Spieler.	NeonVillaTabletPresentation.cs
+1048	Nach der Bestätigung öffnet das Tor. Du startest draußen mit deinem Fahrzeug.	NeonVillaTabletPresentation.cs
+1049	Bestätigen & fahren	NeonVillaTabletPresentation.cs
+1050	Frontstoßstange	NeonVisualParts.cs
+1051	Felgen Vorderachse	NeonVisualParts.cs
+1052	Felgen Hinterachse	NeonVisualParts.cs
+1053	Kotflügel / Bodykit	NeonVisualParts.cs
+1054	Heckstoßstange	NeonVisualParts.cs
+1055	Rückleuchten	NeonVisualParts.cs
+1056	Felgen Vorderachse · beide Räder	NeonVisualParts.cs
+1057	Felgen Hinterachse · beide Räder	NeonVisualParts.cs
+1058	Kotflügel links / Bodykit	NeonVisualParts.cs
+1059	Kotflügel rechts / Bodykit	NeonVisualParts.cs
+1060	Originalteil des Fahrzeugs. Abbrechen stellt den eingebauten Zustand vollständig wieder her.	NeonVisualTuning.cs
+1061	Filter und Luftführung bestimmen den Durchsatz vor der Ansaugbrücke.	NeonWorkshopCatalog.cs
+1062	Kurze Ansaugführung	NeonWorkshopCatalog.cs
+1063	Kühlsystem	NeonWorkshopCatalog.cs
+1064	Der Ladeluftkühler schafft Reserven für verdichtete Ansaugluft.	NeonWorkshopCatalog.cs
+1065	Ladeluftkühler 26 × 6	NeonWorkshopCatalog.cs
+1066	Ladeluftkühler 31 × 8	NeonWorkshopCatalog.cs
+1067	Ladeluftkühler 31 × 10	NeonWorkshopCatalog.cs
+1068	Ladeluftkühler 34 × 10	NeonWorkshopCatalog.cs
+1069	Ansaugbrücke	NeonWorkshopCatalog.cs
+1070	Die Ansaugbrücke verteilt Luft auf die Zylinder. Größere Drosselklappen ändern den Durchsatz.	NeonWorkshopCatalog.cs
+1071	Nachrüst-Ansaugbrücke	NeonWorkshopCatalog.cs
+1072	Große Drosselklappe	NeonWorkshopCatalog.cs
+1073	Extragroße Drosselklappe	NeonWorkshopCatalog.cs
+1074	Pumpe, Einspritzung und Kraftstoffleiste versorgen den Motor bei höherer Last.	NeonWorkshopCatalog.cs
+1075	Nachrüst-Kraftstoffpumpe	NeonWorkshopCatalog.cs
+1076	Eigenständiges Kraftstoffsystem	NeonWorkshopCatalog.cs
+1077	Turbo und Kompressor sind alternative Einbauten. Die Auswahl verändert den Drehmomentaufbau.	NeonWorkshopCatalog.cs
+1078	Kabel und Masseverbindungen stabilisieren die elektrische Versorgung unter Last.	NeonWorkshopCatalog.cs
+1079	Nachrüst-Verkabelung	NeonWorkshopCatalog.cs
+1080	Mehrfachfunken ändern den Drehmomentaufbau, besonders bei niedriger Drehzahl.	NeonWorkshopCatalog.cs
+1081	Mehrfachfunken-Zündanlage	NeonWorkshopCatalog.cs
+1082	Hochleistungs-Mehrfachfunkenzündung	NeonWorkshopCatalog.cs
+1083	Renn-Mehrfachfunkenzündung	NeonWorkshopCatalog.cs
+1084	Die Motorsteuerung stimmt Einspritzung und Zündzeitpunkt auf die Einbauten ab.	NeonWorkshopCatalog.cs
+1085	Plug-and-Play-Steuergerät	NeonWorkshopCatalog.cs
+1086	Eigenständiges Steuergerät	NeonWorkshopCatalog.cs
+1087	Die Blockabstimmung erhöht das nutzbare Drehmoment über das Drehzahlband innerhalb der fahrzeugspezifischen Ausbaugrenze.	NeonWorkshopCatalog.cs
+1088	Block mit Laufbuchsen v3	NeonWorkshopCatalog.cs
+1089	Bearbeiteter Block mit Laufbuchsen v4	NeonWorkshopCatalog.cs
+1090	Ventilöffnungszeiten und Hub verändern den Verlauf der Leistung bei höheren Drehzahlen.	NeonWorkshopCatalog.cs
+1091	Elite.5 · 240 Ein / 211 Aus	NeonWorkshopCatalog.cs
+1092	Elite.4 · 243 Ein / 283 Aus	NeonWorkshopCatalog.cs
+1093	Elite.3 · 263 Ein / 310 Aus	NeonWorkshopCatalog.cs
+1094	Elite.2 · 308 Ein / 277 Aus	NeonWorkshopCatalog.cs
+1095	Elite.1 · 312 Ein / 283 Aus	NeonWorkshopCatalog.cs
+1096	Bearbeitete Kanäle verbessern den Gaswechsel und erweitern das nutzbare Drehmomentband.	NeonWorkshopCatalog.cs
+1097	Auspuffkrümmer	NeonWorkshopCatalog.cs
+1098	Rohrführung und Sammler verändern die Abgasströmung direkt am Motor.	NeonWorkshopCatalog.cs
+1099	Gleichlanger Krümmer · EL	NeonWorkshopCatalog.cs
+1100	Ungleichlanger Krümmer · UEL	NeonWorkshopCatalog.cs
+1101	Rennkrümmer	NeonWorkshopCatalog.cs
+1102	Titankrümmer	NeonWorkshopCatalog.cs
+1103	Die Abgasanlage hinter dem Krümmer verändert den Durchsatz bei hoher Last.	NeonWorkshopCatalog.cs
+1104	Rennabgasanlage mit Kat	NeonWorkshopCatalog.cs
+1105	Ohne Kat und Resonator	NeonWorkshopCatalog.cs
+1106	Kupplung	NeonWorkshopCatalog.cs
+1107	Die Kupplung bestimmt die Schaltpause. Die Getriebeabstimmung von Neon District ist separat einstellbar.	NeonWorkshopCatalog.cs
+1108	Kupplung · 0,40 s	NeonWorkshopCatalog.cs
+1109	Kupplung · 0,30 s	NeonWorkshopCatalog.cs
+1110	Kupplung · 0,20 s	NeonWorkshopCatalog.cs
+1111	Kupplung · 0,10 s	NeonWorkshopCatalog.cs
+1112	Kupplung · 0,05 s	NeonWorkshopCatalog.cs
+1113	Zeit-Nitro füllt sich mit der Zeit. Aktions-Nitro gewinnt Ladung durch Driften zurück.	NeonWorkshopCatalog.cs
+1114	Zeit-Nitro · 5 lb	NeonWorkshopCatalog.cs
+1115	Zeit-Nitro · 10 lb	NeonWorkshopCatalog.cs
+1116	Zeit-Nitro · 15 lb	NeonWorkshopCatalog.cs
+1117	Das verbaute Fahrwerk verändert Federung und Dämpfung. Die Feinabstimmung wirkt auf dem gewählten Kit.	NeonWorkshopCatalog.cs
+1118	Das Sperrdifferenzial verteilt Drehmoment zwischen den angetriebenen Rädern.	NeonWorkshopCatalog.cs
+1119	Grip-Reifen erhöhen die Seitenhaftung. Drift-Reifen lassen sich leichter quer stellen.	NeonWorkshopCatalog.cs
+1120	Scheiben und Beläge erhöhen die Bremskraft. Die Stärke lässt sich separat feinabstimmen.	NeonWorkshopCatalog.cs
+1121	Das Handbrems-Kit bestimmt das verfügbare Bremsmoment an der Hinterachse.	NeonWorkshopCatalog.cs
+1122	Halb einstellbare Handbremse	NeonWorkshopCatalog.cs
+1123	Voll einstellbare Handbremse	NeonWorkshopCatalog.cs
+1124	Ein steiferes Kit senkt die Wankneigung. Der vorhandene Regler bestimmt die Feinabstimmung.	NeonWorkshopCatalog.cs
+1125	Nachricht	NeonWorldAmbience.cs
+1126	Hügelpass	NeonWorldAmbience.cs
+1127	Welt wird vorbereitet …	NeonWorldLoading.cs
+1128	Bevölkerung wird vorbereitet …	NeonWorldLoading.cs
+1129	Verkehr wird vorbereitet …	NeonWorldLoading.cs
+1130	Darstellung wird vorbereitet …	NeonWorldLoading.cs
+1131	Stadt, Fahrzeuge und Wetter …	NeonWorldLoading.cs
+1132	Letzte Ansicht wird geprüft …	NeonWorldLoading.cs
+1133	Die Umgebung konnte nicht vollständig geladen werden. Bitte erneut versuchen.	NeonWorldLoading.cs
+1134	Spielstand wird geladen …	NeonWorldLoading.cs
+1135	Dein Spielerhaus mit direktem Zugang zur Garage.	NeonWorldMap.Presentation.cs
+1136	Zweites Spielerhaus mit Aquarium und eigener Garage.	NeonWorldMap.Presentation.cs
+1137	Besichtigung und Hauskauf bei Lea am Vorplatz der Villa.	NeonWorldMap.Presentation.cs
+1138	Apartment mit zwei Fahrzeugplätzen. Zufahrt über die westliche Wohnstraße.	NeonWorldMap.Presentation.cs
+1139	Aussichtspunkt zu Fuß. Das GPS führt zum Halteplatz am Boulevard.	NeonWorldMap.Presentation.cs
+1140	Deine Fahrzeuge und die Ausfahrt in die offene Welt.	NeonWorldMap.Presentation.cs
+1141	Werkstatt für die vorhandenen Fahrzeug-Upgrades und die Abstimmung deines Autos.	NeonWorldMap.Presentation.cs
+1142	Zufahrt zur Neon Ridge Raceway. Die Rennwahl bleibt am bestehenden Streckeneingang verfügbar.	NeonWorldMap.Presentation.cs
+1143	Grand-Prix-Rennstrecke mit eigener Zufahrt. Route zum vorhandenen Streckeneingang planen.	NeonWorldMap.Presentation.cs
+1144	Vorhandene Rennstrecke mit GPS-Zufahrt und Schnellreise zur Startaufstellung.	NeonWorldMap.Presentation.cs
+1145	Fahrzeughändler mit dem vorhandenen Fahrzeugangebot. Verkäufer: 	NeonWorldMap.Presentation.cs
+1146	90-Sekunden-Driftlauf und freies Üben. In der Driftfläche anhalten und das Menü per Interaktion öffnen.	NeonWorldMap.Presentation.cs
+1147	Treffpunkt am Midnight Yard für Fahrzeuge und freie Fahrt.	NeonWorldMap.Presentation.cs
+1148	Schnellreisepunkt. Neue Punkte werden beim Besuch entdeckt.	NeonWorldMap.Presentation.cs
+1149	{} {} km · Bronze {} s · Silber {} s · Gold {} s. Am Start anhalten und interagieren.	NeonWorldMap.Presentation.cs
+1150	Gesamte Karte	NeonWorldMap.Presentation.cs
+1151	Alle ein	NeonWorldMap.Presentation.cs
+1152	Deine Position / Fahrtrichtung	NeonWorldMap.Presentation.cs
+1153	Dein Wegpunkt	NeonWorldMap.Presentation.cs
+1154	A7 · Autobahn	NeonWorldMap.Presentation.cs
+1155	Hauptstraße	NeonWorldMap.Presentation.cs
+1156	Nebenstraße	NeonWorldMap.Presentation.cs
+1157	Wohn- / Servicestraße	NeonWorldMap.Presentation.cs
+1158	Hügel / Höhenlagen	NeonWorldMap.Presentation.cs
+1159	Küste / Wasser	NeonWorldMap.Presentation.cs
+1160	Innenstadt, Bebauung	NeonWorldMap.Presentation.cs
+1161	Hafen / Industrie	NeonWorldMap.Presentation.cs
+1162	Verbindungsstraßen	NeonWorldMap.Presentation.cs
+1163	{} · Abkühlung ×{}	NeonWorldMap.Presentation.cs
+1164	Vorhandener Zielpunkt auf dem Straßennetz. Die sichere Ankunft wird vor der Reise geprüft.	NeonWorldMap.Presentation.cs
+1165	Wähle einen Marker oder einen Ort aus der Liste. Plane deine Route oder reise zu einem entdeckten Schnellreisepunkt.	NeonWorldMap.Presentation.cs
+1166	Noch nicht entdeckt	NeonWorldMap.Presentation.cs
+1167	Ziel: 	NeonWorldMap.Presentation.cs
+1168	Route nicht verfügbar	NeonWorldMap.Presentation.cs
+1169	  ·  Nächster →	NeonWorldMap.Presentation.cs
+1170	Ort auf der Karte anzeigen	NeonWorldMap.Presentation.cs
+1171	Schnellreise auswählen	NeonWorldMap.Presentation.cs
+1172	Keine Ziele für die aktiven Filter.	NeonWorldMap.Presentation.cs
+1173	Auto	NeonWorldMap.Presentation.cs
+1174	Ziel entfernen	NeonWorldMap.Presentation.cs
+1175	Ziehen: Verschieben   ·   Mausrad: Zoom   ·   Klick: Auswahl / Wegpunkt   ·   Rechtsklick: Entfernen   ·   ESC: Zurück	NeonWorldMap.Presentation.cs
+1176	Schnellreise erst nach der Probefahrt.	NeonWorldMap.cs
+1177	Zuerst den Innenstadt-Sprint beenden.	NeonWorldMap.cs
+1178	Zuerst den Showdown beenden.	NeonWorldMap.cs
+1179	Zuerst die Donnerstagsfahrt beenden.	NeonWorldMap.cs
+1180	Schnellreise wird noch vorbereitet.	NeonWorldMap.cs
+1181	Schnellreise wird bereits geladen.	NeonWorldMap.cs
+1182	Zuerst den Drift-Zeitlauf beenden.	NeonWorldMap.cs
+1183	Zuerst das Rennen verlassen.	NeonWorldMap.cs
+1184	Schnellreise: In der Garage ins Auto steigen und ausfahren.	NeonWorldMap.cs
+1185	Schnellreise: Zuerst mit dem Auto die Garage verlassen.	NeonWorldMap.cs
+1186	Schnellreise: Ein- oder Ausfahrt abwarten.	NeonWorldMap.cs
+1187	Schnellreise: Zuerst draußen ins Auto einsteigen.	NeonWorldMap.cs
+1188	Zuerst das Fahrzeugmenü schließen.	NeonWorldMap.cs
+1189	Zuerst die Werkstatt schließen.	NeonWorldMap.cs
+1190	Zuerst die Hebebühne absenken.	NeonWorldMap.cs
+1191	Das Fahrzeug ist gerade nicht fahrbereit.	NeonWorldMap.cs
+1192	Schnellreise benötigt sicheren Bodenkontakt.	NeonWorldMap.cs
+1193	Zuerst das geöffnete Menü schließen.	NeonWorldMap.cs
+1194	Schnellreise momentan nicht verfügbar.	NeonWorldMap.cs
+1195	Ziel wird geladen …	NeonWorldMap.cs
+1196	Umgebung am Ziel wird vorbereitet …	NeonWorldMap.cs
+1197	Ziel nicht sicher – Rückkehr wird geladen …	NeonWorldMap.cs
+1198	Rückkehr wartet auf Welt-Streaming.	NeonWorldMap.cs
+1199	Schnellreise abgebrochen: Ziel nicht sicher.	NeonWorldMap.cs
+1200	Schnellreise unterbrochen – Rückkehr wird geladen …	NeonWorldMap.cs
+1201	Die Welt konnte bisher nicht geladen werden. Du kannst weiter warten.	NeonWorldMap.cs
+1202	Ohne Speichern zum Hauptmenü	NeonWorldMap.cs
+1203	Ungespeicherter Fortschritt geht verloren. Wirklich zum Hauptmenü?	NeonWorldMap.cs
+1204	Weiter warten	NeonWorldMap.cs
+1205	Ohne Speichern verlassen	NeonWorldMap.cs
+1206	Tankstelle Hafen-West	OpenWorldLandscape.Frontages.cs
+1207	Hofladen Küstenweg	OpenWorldLandscape.Frontages.cs
+1208	Wohnhof Süd	OpenWorldLandscape.Frontages.cs
+1209	Gewerbehof Südhafen	OpenWorldLandscape.Frontages.cs
+1210	Hofladen Höhenweg	OpenWorldLandscape.Frontages.cs
+1211	Rastplatz Südost	OpenWorldLandscape.Frontages.cs
+1212	Spedition Hafen-West	OpenWorldLandscape.Frontages.cs
+1213	Hafen-West Werkhöfe	OpenWorldLandscape.Frontages.cs
+1214	Verteilerhalle Hafen-West	OpenWorldLandscape.Frontages.cs
+1215	Lagerhöfe Südhafen	OpenWorldLandscape.Frontages.cs
+1216	Kühlhaus Südhafen	OpenWorldLandscape.Frontages.cs
+1217	Wohnzeile Küstenbogen	OpenWorldLandscape.Frontages.cs
+1218	Wohnhäuser Dünenweg	OpenWorldLandscape.Frontages.cs
+1219	Wohnzeile Südallee	OpenWorldLandscape.Frontages.cs
+1220	Wohnhöfe am Südpark	OpenWorldLandscape.Frontages.cs
+1221	Wohnhäuser Westbogen	OpenWorldLandscape.Frontages.cs
+1222	Wohnzeile Westgärten	OpenWorldLandscape.Frontages.cs
+1223	Flugfeld Geräteservice	OpenWorldLandscape.Frontages.cs
+1224	Wohnhäuser Osthang	OpenWorldLandscape.Frontages.cs
+1225	Picknickwiese Südost	OpenWorldLandscape.Frontages.cs
+1226	Tankstellensträucher	OpenWorldLandscape.Frontages.cs
+1227	SÜDHAFEN LOGISTIK	OpenWorldLandscape.Frontages.cs
+1228	Wohnstraße Gehweg	OpenWorldLandscape.RegionalCorridors.cs
+1229	Weidezäune am Feldrand	OpenWorldLandscape.RegionalCorridors.cs
+1230	Mira · Siehst du die Garage hinter dem Pool? Der BMW gehört dir.	VillaGarageTransition.Fontanelles.cs
+1231	Wohnhof Fontanelles · Dein Stellplatz	VillaGarageTransition.Fontanelles.cs
+1232	Willkommen zu Hause · Fontanelles House · Die Wohnungstür führt direkt in die Garage	VillaGarageTransition.Fontanelles.cs
+1233	Fontanelles-Garage · Zu einem Fahrzeug gehen und TAB drücken · Tür hinten links zur Wohnung	VillaGarageTransition.Fontanelles.cs
+1234	Fontanelles House · Zwei Stellplätze · Wohnungstür direkt zur Garage	VillaGarageTransition.Fontanelles.cs
+1235	Einfahrt blockiert · Bereich vor dem Garagentor freimachen	VillaGarageTransition.Fontanelles.cs
+1236	Fontanelles House · Einfahrt in die Garage	VillaGarageTransition.Fontanelles.cs
+1237	Kein freier Platz am Garagenzugang	VillaGarageTransition.Fontanelles.cs
+1238	Fontanelles · Wohnung	VillaGarageTransition.Fontanelles.cs
+1239	Ausfahrt ist belegt · Bereich freimachen	VillaGarageTransition.Fontanelles.cs
+1240	Garagentor öffnet nicht	VillaGarageTransition.Fontanelles.cs
+1241	Fontanelles House verlassen · Fahrzeug in der Einfahrt	VillaGarageTransition.Fontanelles.cs
+1242	Villa Stadtblick · Besichtigung bei Lea auf dem Vorplatz	VillaGarageTransition.Meditation.cs
+1243	Villa Stadtblick · Freischaltung bei {} verdienten District-Credits	VillaGarageTransition.Meditation.cs
+1244	Kein Stellplatz für das ausgewählte Fahrzeug verfügbar	VillaGarageTransition.Meditation.cs
+1245	Kein freier Platz zum Aussteigen	VillaGarageTransition.Meditation.cs
+1246	Aquarium-Villa · Fahrzeugwahl am FAHRZEUGE-Tablet im Wohnzimmer	VillaGarageTransition.Meditation.cs
+1247	Garage · Zu einem Fahrzeug gehen und TAB drücken	VillaGarageTransition.Meditation.cs
+1248	Ausfahrt ist belegt	VillaGarageTransition.Meditation.cs
+1249	Villa verlassen · Dein Fahrzeug steht draußen	VillaGarageTransition.Meditation.cs
+1250	Zuerst die Hebebühne vollständig absenken	VillaGarageTransition.Meditation.cs
+1251	Direktausfahrt ist gerade nicht verfügbar	VillaGarageTransition.cs
+1252	Zuerst das geöffnete Menü schließen	VillaGarageTransition.cs
+1253	Fahrzeug nicht verfügbar oder nicht im Besitz	VillaGarageTransition.cs
+1254	Zum ausgewählten Fahrzeug gehen	VillaGarageTransition.cs
+1255	Fahrzeug am Tablet bestätigen	VillaGarageTransition.cs
+1256	Fahrzeug konnte nicht ausgewählt werden	VillaGarageTransition.cs
+1257	Einsteigen nicht möglich · bitte erneut versuchen	VillaGarageTransition.cs
+1258	Ausfahrt ist gerade nicht verfügbar	VillaGarageTransition.cs
+1259	Zum Ausfahren zuerst Gas und Rückwärtsgang loslassen	VillaGarageTransition.cs
+1260	Direktausfahrt · Garagentor öffnet	VillaGarageTransition.cs
+1261	Direktausfahrt konnte nicht gestartet werden	VillaGarageTransition.cs
+1262	Garagentor öffnet nicht · bitte erneut versuchen	VillaGarageTransition.cs
+1263	Ausfahrt nicht möglich · Bereich prüfen	VillaGarageTransition.cs
+1264	Einfahrt unterbrochen · Bereich freihalten	VillaGarageTransition.cs
+1265	Haus konnte nicht geladen werden	VillaGarageTransition.cs
+1266	Willkommen zu Hause · Fahrzeugwahl am FAHRZEUGE-Tablet im Wohnzimmer	VillaGarageTransition.cs
+1267	Direktausfahrt wird vorbereitet	VillaGarageTransition.cs
+1268	Zum Ausfahren zuerst die Hebebühne absenken	VillaGarageTransition.cs
+1269	Ausfahrt belegt · warte auf einen freien Platz	VillaGarageTransition.cs
+1270	: Motor im Stand hochdrehen	VillaGarageTransition.cs
+1271	Langsam in die Villa-Garage fahren	VillaGarageTransition.cs
+1272	 · TAB für Fahrzeugaktionen	VillaVehicleSelection.cs
+1273	)} · {lapTime:F1} s · Gas {gas:P0} · Bremse {(brakeHeld?	Scripts/Suzuka/NeonSuzukaLapDrive.cs
+1274	Rennstrecke wird geladen	Scripts/Suzuka/NeonSuzukaLapTimer.cs
+1275	 · Runde ungültig	Scripts/Suzuka/NeonSuzukaLapTimer.cs
+1276	Gesperrt · wird beim ersten Besuch freigeschaltet	Scripts/Weltkarte/NeonWorldMap.Look.cs
+1277	Freigeschaltet · Klick wählt das Reiseziel	Scripts/Weltkarte/NeonWorldMap.Look.cs
+1278	Schnellreise freigeschaltet	Scripts/Weltkarte/NeonWorldMap.Look.cs
+1279	Kein Schnellreiseziel · nur zur Orientierung	Scripts/Weltkarte/NeonWorldMap.Look.cs
+1280	 hier · erneut klicken zum Wechseln	Scripts/Weltkarte/NeonWorldMap.Look.cs
+1281	Schnellreise: leuchtendes Ziel anklicken oder eine Straße auf der Karte wählen.	Scripts/Weltkarte/NeonWorldMap.Look.cs
+1282	Mehrere Ebenen: Ebene wählen	Scripts/Weltkarte/NeonWorldMap.Look.cs
+1283	Hafen	Scripts/Weltkarte/NeonWorldMapStyleConfig.cs
+1284	Wenn du am Midnight Yard etwas Zeit hast, schau in der Tuningwerkstatt vorbei. Ein erstes Straßen-Teil reicht, um einen Unterschied zu spüren. Dein Wagen ist auch ohne Umbau bereit für Nikos Fahrt.	StoryData/career_milestones.json
+1285	Am Neon Ridge Raceway gibt es Credits für gültige Zeitrennen und neue Bestzeiten. Eine Runde reicht für den Anfang. Such dir deinen Bremspunkt an der Kuppe, bevor du auf die Uhr schaust.	StoryData/career_milestones.json
+1286	Ich bin am Vorplatz der Villa Stadtblick. Falls deine Sammlung wächst, kannst du dir dort die zusätzlichen Stellplätze ansehen. Mit dem Schlüssel bekommst du 15 % Rabatt auf Tuning-Teile.	StoryData/career_milestones.json
+1287	Am Driftkai Südhafen kannst du frei üben oder einen 90-Sekunden-Lauf fahren. Die Innenstadt-Sprints sind auf der Karte markiert. Beim Start schaltet die Stadt auf Nacht um. Pass auf die Blitzer auf. Der Heat-Bonus gehört dir erst, wenn du abgekühlt bist.	StoryData/career_milestones.json
+1288	Vor der großen Nachtfahrt kannst du deinen Lieblingswagen in Ruhe vorbereiten. Wenn du ohnehin nach einer weiteren Garage suchst, frag Lea nach Sa Cala. Dort gibt es 25 % Teilerabatt und 20 % extra auf Eventprämien. Wir warten am Midnight Yard auch mit deinem jetzigen Wagen.	StoryData/career_milestones.json
+1289	Von der Ostachse nordwärts, dann links über den Nordboulevard.	StoryData/city_sprints.json
+1290	Aus der Südstadt nach Norden und am Querriegel rechts nach Osten.	StoryData/city_sprints.json
+1291	Auf der Westachse nach Süden, dann links durch die Innenstadt.	StoryData/city_sprints.json
+1292	Radar Südstadt	StoryData/city_sprints.json
+1293	Kontrolle Südwest	StoryData/city_sprints.json
+1294	Am Start anhalten und kurz stehen bleiben. Gleich geht es los.	StoryData/city_story.json
+1295	Die Polizei sucht dich noch. Erst abhängen, dann starten.	StoryData/city_story.json
+1296	Der Startplatz ist gerade belegt. Kurz warten.	StoryData/city_story.json
+1297	Straßenrennen	StoryData/city_story.json
+1298	Position {0}/{1} · noch {2}	StoryData/city_story.json
+1299	Polizei abhängen	StoryData/city_story.json
+1300	Häng die Polizei ab, erst dann gibt es das Preisgeld. Verstecke: Wohnwagen oder Midnight Yard	StoryData/city_story.json
+1301	Der Stand konnte gerade nicht gesichert werden. Gleich nochmal.	StoryData/city_story.json
+1302	Das hat gekracht! Jemand hat die Polizei gerufen.	StoryData/city_story.json
+1303	Du bist geblitzt worden! Die Polizei ist unterwegs.	StoryData/city_story.json
+1304	Die letzte Nacht um die Krone von Neon District	StoryData/city_story.json
+1305	Bleib an Rafa dran. Hanas Polizei ist hinter euch.	StoryData/city_story.json
+1306	Das letzte Rennen	StoryData/city_story.json
+1307	Rafa vor dir · noch {0}	StoryData/city_story.json
+1308	Enter halten: überspringen	StoryData/city_story.json
+1309	Dein erster Tag in Neon District. Kein Auto, kein Name, nur dein Erspartes.	StoryData/city_story.json
+1310	Gas und Bremse	StoryData/city_story.json
+1311	Alle Einheiten: zwei Wagen Richtung Süden. Heute Nacht entkommt mir keiner.	StoryData/city_story.json
+1312	Zwei Streifen direkt hinter dir! Nicht bremsen, bleib an Rafa!	StoryData/city_story.json
+1313	Nicht schlecht für jemanden, der vor drei Monaten noch zu Fuß unterwegs war.	StoryData/city_story.json
+1314	Die ganze Stadt schaut zu. Hol dir die Krone!	StoryData/city_story.json
+1315	Du willst meine Krone? Dann hol sie dir.	StoryData/city_story.json
+1316	Hana hat die halbe Stadt abgesperrt. Egal was passiert: Bleib an Rafa dran!	StoryData/city_story.json
+1317	Prolog · Neu in der Stadt	StoryData/city_story.json
+1318	Fahr zum Midnight Yard. Heute Nacht ist offenes Rennen.	StoryData/city_story.json
+1319	Da ist ja der Wagen, den ich dir heute verkauft hab. Willkommen am Midnight Yard. Hier treffen sich alle, die nachts fahren.	StoryData/city_story.json
+1320	Offenes Rennen heißt: Wer neu ist, fährt gegen mich. Vom Yard bis runter in die Südstadt. Traust du dich?	StoryData/city_story.json
+1321	Ich bin Leyla. Ich hör den Polizeifunk mit. Wenn es eng wird, sag ich dir, wo du hinfahren musst.	StoryData/city_story.json
+1322	Fahr raus zum Start, Niko stellt sich vor dich. Wer zuerst unten ist, gewinnt.	StoryData/city_story.json
+1323	Rennen gegen Niko: Fahr zum Start vor dem Yard	StoryData/city_story.json
+1324	Rennen gegen Niko	StoryData/city_story.json
+1325	Streife an der Kreuzung! Die haben euch gesehen. Gib Gas!	StoryData/city_story.json
+1326	Okay … du kannst fahren. Wir sehen uns am Yard.	StoryData/city_story.json
+1327	Knapp daneben. Fahr zurück zum Start, wir fahren nochmal.	StoryData/city_story.json
+1328	Die Streife hängt an dir! Fahr zum Wohnwagen nach Fontanelles oder zum Yard. Bleib aus ihrem Blickfeld.	StoryData/city_story.json
+1329	Sauber, die haben dich verloren. Komm zum Yard, Martin will mit dir reden.	StoryData/city_story.json
+1330	Sie haben dich. Das Preisgeld ist weg, und die Strafe tut weh. Fahr zurück zum Start, Niko wartet.	StoryData/city_story.json
+1331	Zurück zum Midnight Yard	StoryData/city_story.json
+1332	Niko geschlagen und der Polizei entkommen. In deiner ersten Nacht. Du kannst bleiben.	StoryData/city_story.json
+1333	Aber du musst wissen, wem die Stadt gehört. Fünf Viertel, fünf Crews. Ada hat die Innenstadt, Selin den Hafen, Cem Neon-West, David Neon-Ost.	StoryData/city_story.json
+1334	Und oben auf dem Ridge sitzt Rafa. Er nennt sich König und kassiert bei jedem Rennen in der Stadt mit.	StoryData/city_story.json
+1335	Wer die vier Bosse schlägt, darf Rafa fordern. Das hat seit Jahren keiner geschafft.	StoryData/city_story.json
+1336	Und bei der Polizei gibt es eine Neue. Hana Berg. Schau gleich mal aufs Handy.	StoryData/city_story.json
+1337	Fang mit der Innenstadt an. Adas Leute fahren heute Nacht in der Südstadt.	StoryData/city_story.json
+1338	Neon District Nachrichten	StoryData/city_story.json
+1339	Neue Hauptkommissarin Hana Berg: »Diesen Sommer hören die Straßenrennen in Neon District auf. Jede Crew, jedes Viertel.«	StoryData/city_story.json
+1340	Kapitel 1 · Innenstadt	StoryData/city_story.json
+1341	Fahr in die Südstadt. Adas Crew wartet am Start.	StoryData/city_story.json
+1342	Zwei Streifen auf der Nord-Süd-Achse! Die warten schon auf euch.	StoryData/city_story.json
+1343	Du bist also Martins Neuer. Schlag uns zwei, dann redet Ada mit dir.	StoryData/city_story.json
+1344	Nicht schlecht. Ada wird das gar nicht gefallen.	StoryData/city_story.json
+1345	Zu langsam für die Innenstadt. Komm wieder an den Start, wenn du dich traust.	StoryData/city_story.json
+1346	Die Polizei ist an dir dran! Raus aus der Innenstadt, ab zum Yard oder zum Wohnwagen.	StoryData/city_story.json
+1347	Weg sind sie. Ada hat schon angerufen, sie will dich sehen.	StoryData/city_story.json
+1348	Du hast meine Leute geschlagen. Mutig. Ostachse, meine Nachtrunde. Du gegen mich.	StoryData/city_story.json
+1349	Bossrennen gegen Ada: Fahr zum Start an der Ostachse	StoryData/city_story.json
+1350	Hana hat Streifen am Nordboulevard! Die wissen, dass ihr kommt.	StoryData/city_story.json
+1351	Meine Runde, meine Regeln. Gewinnst du, gehört die Innenstadt dir. Verlierst du, fährst du hier nie wieder.	StoryData/city_story.json
+1352	Das gibt's nicht. Na gut. Die Innenstadt gehört dir.	StoryData/city_story.json
+1353	Das war's schon? Fahr zurück zum Start, wenn du noch Mut hast.	StoryData/city_story.json
+1354	Jetzt sind sie richtig sauer! Häng sie ab, sonst war alles umsonst.	StoryData/city_story.json
+1355	Die Innenstadt gehört dir. Das spricht sich rum. Auch bei Hana Berg.	StoryData/city_story.json
+1356	Sie haben dich geschnappt. Das Preisgeld ist weg. Ada wartet am Start auf die Revanche.	StoryData/city_story.json
+1357	Die Innenstadt gehört dir. Selin vom Hafen hat schon nach dir gefragt. Ihre Leute warten unten an der Kaistraße.	StoryData/city_story.json
+1358	Kapitel 2 · Hafen	StoryData/city_story.json
+1359	Fahr zum Hafen. Selins Crew wartet an der Kaistraße.	StoryData/city_story.json
+1360	Hafenpolizei an den Kränen! Bleib auf der Straße und fahr nicht zwischen die Container!	StoryData/city_story.json
+1361	Die Innenstadt war leicht. Hier am Hafen gibt es enge Kurven und nassen Asphalt. Mal sehen, ob du bremsen kannst.	StoryData/city_story.json
+1362	Okay, du bist schnell. Selin hat zugeschaut. Sie meldet sich bei dir.	StoryData/city_story.json
+1363	Zu spät gebremst. Komm wieder zum Start, der Hafen läuft nicht weg.	StoryData/city_story.json
+1364	Die Hafenpolizei hängt an dir! Raus aus dem Hafen, ab zum Yard oder zum Wohnwagen.	StoryData/city_story.json
+1365	Sauber, die haben dich verloren. Selin hat dir geschrieben. Schau aufs Handy.	StoryData/city_story.json
+1366	Erwischt. Das Preisgeld ist weg. Mira und Leon warten wieder am Start.	StoryData/city_story.json
+1367	Erst Ada, jetzt meine Leute. Heute Nacht fahren wir zwei, einmal um den ganzen Hafen. Ohne Tricks.	StoryData/city_story.json
+1368	Bossrennen gegen Selin: Fahr zum Start oben am Hafen	StoryData/city_story.json
+1369	Zwei Streifen unten an der Kaistraße! Die wussten genau, wo ihr fahrt.	StoryData/city_story.json
+1370	Hier spricht Berg. Ich übernehme selbst. Sperrt den Hafen ab, heute kommt hier keiner raus.	StoryData/city_story.json
+1371	Weißt du, warum ich noch hier fahre? Weil mich keiner aus dem Hafen vertreibt. Auch Rafa nicht.	StoryData/city_story.json
+1372	Die Polizei redet heute anders im Funk. Ich glaube, Hana ist selbst unterwegs. Pass auf dich auf.	StoryData/city_story.json
+1373	So ist mir lange keiner davongefahren. Komm zum Yard, ich muss dir etwas erzählen.	StoryData/city_story.json
+1374	Der Hafen gehört noch mir. Fahr zurück zum Start, wenn du mehr willst.	StoryData/city_story.json
+1375	Hana ist selbst da draußen! Weg vom Hafen, so schnell du kannst. Zum Yard oder zum Wohnwagen!	StoryData/city_story.json
+1376	Du bist Hana Berg entkommen. In einer Stunde weiß das die ganze Stadt. Selin wartet am Yard auf dich.	StoryData/city_story.json
+1377	Hana hat dich. Das Preisgeld ist weg. Selin wartet am Start auf die Revanche.	StoryData/city_story.json
+1378	Wilde Verfolgung am Hafen: Hauptkommissarin Hana Berg kündigt Straßensperren in allen Vierteln an. »Wir wissen, wer da fährt.«	StoryData/city_story.json
+1379	Fahr zum Midnight Yard. Selin will mit dir reden.	StoryData/city_story.json
+1380	Der Hafen gehört jetzt dir. Ich halte mein Wort. Aber du sollst wissen, gegen wen du da eigentlich fährst.	StoryData/city_story.json
+1381	Vor zwei Jahren hatte ich die größte Crew der Stadt. Eine Woche vor meinem Rennen gegen Rafa stand die Polizei bei uns in der Halle.	StoryData/city_story.json
+1382	Jemand hat ihnen verraten, wo wir sind. Danach ist die Hälfte meiner Leute zu Rafa gegangen.	StoryData/city_story.json
+1383	Du meinst, Rafa hat euch bei der Polizei verpfiffen?	StoryData/city_story.json
+1384	Beweisen kann ich es nicht. Aber seitdem hat ihn keiner mehr gefordert. Frag Martin, der kennt Rafa länger als wir alle.	StoryData/city_story.json
+1385	Das ist lange her. Und es ändert nichts.	StoryData/city_story.json
+1386	Doch. Wenn Rafa damals mit der Polizei geredet hat, dann redet er vielleicht auch mit Hana.	StoryData/city_story.json
+1387	Dann fahren wir ab jetzt vorsichtiger. Der Nächste ist Cem in Neon-West. Er baut die schnellsten Autos der Stadt.	StoryData/city_story.json
+1388	Hab gehört, du hast Selin geschlagen. Respekt. Aber gegen meine Autos hast du keine Chance. Wir sehen uns in Neon-West.	StoryData/city_story.json
+1389	Kapitel 3 · Neon-West	StoryData/city_story.json
+1390	Fortsetzung folgt: Cem wartet in Neon-West. Der Hafen gehört dir schon.	StoryData/city_story.json
+1469	Schnellreise erst nach Ende der Fahndung.	StoryData/police_pursuit.json
+1470	Verhaftet · {0:N0} Cr Bußgeld	StoryData/police_pursuit.json
+1471	Überführung · Leihwagen	StoryData/prologue_start.json
+1472	Kunden-SVJ zum Westbogen bringen	StoryData/prologue_start.json
+1473	Martin am Sammelpunkt an der Südachse treffen	StoryData/prologue_start.json
+1474	Bei Martin anhalten oder [{0}] drücken, um zu sprechen	StoryData/prologue_start.json
+1475	Am Westbogen anhalten und den Schlüssel übergeben	StoryData/prologue_start.json
+1476	Such dir bei Martin deinen ersten eigenen Wagen aus	StoryData/prologue_start.json
+1477	Geh in die Halle · Tab am Wagen für Inspektion und Probefahrt	StoryData/prologue_start.json
+1478	Fahr zu deinem Wohnwagen in Fontanelles	StoryData/prologue_start.json
+1479	In deinen Wagen einsteigen und nach Fontanelles fahren	StoryData/prologue_start.json
+1480	Der Stand konnte gerade nicht gesichert werden. Versuch es noch einmal.	StoryData/prologue_start.json
+1481	Schnellreise gibt es nach dem ersten eigenen Auto.	StoryData/prologue_start.json
+1482	Wähle zuerst hier bei Martin einen Gebrauchtwagen aus.	StoryData/prologue_start.json
+1483	Der Prolog-Standort konnte nicht sicher geladen werden. Lade den Spielstand erneut.	StoryData/prologue_start.json
+1484	Bring den Kunden-SVJ sauber zu Martin am Westbogen. Lass dir Zeit. Der Lohn reicht für deinen ersten eigenen Wagen.	StoryData/prologue_start.json
+1485	Neu in der Stadt? Dann brauchst du zuerst ein eigenes Auto. Dein Erspartes reicht für einen ehrlichen Gebrauchten. Schau dich in der Halle um, ich bin Martin.	StoryData/prologue_start.json
+1486	Da bist du. Der SVJ muss nach Westbogen. Niko hat mir den Skyline geliehen. Wir fahren bis zum Tor und sehen, wie sich der Wagen anfühlt. Deinen Lohn gibt’s so oder so.	StoryData/prologue_start.json
+1487	Du warst zuerst am Tor. Gut so. Vorne fahr ich sonst nie, ich bin eher der Letzte. Stell den SVJ auf dem Vorplatz ab. Ich nehme den Schlüssel und sag Niko Bescheid.	StoryData/prologue_start.json
+1488	Ich war heute zuerst am Tor. Passiert mir selten, sonst fahr ich immer hinten. Du hast den SVJ hierhergebracht, das zählt. Stell ihn auf dem Vorplatz ab, Niko holt dich gleich ab.	StoryData/prologue_start.json
+1489	Beschleunigen und bremsen	StoryData/prologue_start.json
+1490	Links und rechts lenken	StoryData/prologue_start.json
+1491	Mit der Handbremse das Heck lösen	StoryData/prologue_start.json
+1492	Martin steigt ein	StoryData/prologue_start.json
+1493	Danke, den Schlüssel nehme ich. Der Besitzer ist auch neu in der Stadt und kennt hier noch keine Straße. Deine {fee} Credits sind da. Niko ist schon unterwegs.	StoryData/prologue_start.json
+1494	Leertaste / Esc · Mitfahrt überspringen	StoryData/prologue_start.json
+1495	Sauber abgeliefert. Mit 30.000 Credits reicht es hier noch nicht für einen Neuwagen. Steig ein. Ich fahr dich zum Gebrauchtwagenmarkt.	StoryData/prologue_start.json
+1496	Das war Seite A. Das Band lag in Papas Handschuhfach, er hat jeden Donnerstag mitlaufen lassen. Hier findest du was Solides für dein Budget. Schau in Ruhe hin und such dir deinen ersten Wagen aus.	StoryData/prologue_start.json
+1497	Gute Wahl. Fahr erst mal zu deinem Stellplatz in Fontanelles. Und heute Nacht komm zum Midnight Yard, da läuft ein offenes Rennen.	StoryData/prologue_start.json
+1498	Dein Wohnwagen. Klein, aber hier sucht dich keiner. Heute Nacht wartet der Midnight Yard.	StoryData/prologue_start.json
+1499	Am Midnight Yard ist ein Platz neben dem R34 frei. Bring deinen Wagen mit.	StoryData/prologue_start.json
+1500	Du bist mit deinem eigenen Wagen gekommen. Diesmal kennen alle den Fahrer.	StoryData/prologue_start.json
+1501	Weißt du noch, wie du deinen ersten Wagen auf dem Markt ausgesucht hast?	StoryData/prologue_start.json
+1502	Von hier aus kann man die Straße sehen, auf der du damals mit dem Kundenwagen losgefahren bist.	StoryData/prologue_start.json
+1564	Gebrauchtwagen in der alten Werkhalle an der Straße nach Fontanelles. Parke vor der Halle und geh zu Fuß zu den Wagen.	StoryData/used_cars.json

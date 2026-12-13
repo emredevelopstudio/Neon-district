@@ -1,0 +1,1564 @@
+Bremsen / Rückwärts	Scripts/NeonInputBindings.cs
+Handbremse	Scripts/NeonInputBindings.cs
+Hupe	Scripts/NeonInputBindings.cs
+Blinker links	Scripts/NeonInputBindings.cs
+Blinker rechts	Scripts/NeonInputBindings.cs
+Weltkarte	Scripts/NeonInputBindings.cs
+Kamera	Scripts/NeonInputBindings.cs
+Fahrhilfen	Scripts/NeonInputBindings.cs
+Fahrzeug zurücksetzen	Scripts/NeonInputBindings.cs
+Fahrzeugtüren	Scripts/NeonInputBindings.cs
+Hebebühne	Scripts/NeonInputBindings.cs
+Fahrzeug auswählen	Scripts/NeonInputBindings.cs
+Prüfstand	Scripts/NeonInputBindings.cs
+Fahrtenbuch / Ansprechen	Scripts/NeonInputBindings.cs
+RÜCKTASTE	Scripts/NeonInputBindings.cs
+Diese Taste ist für Menüs reserviert oder nicht unterstützt.	Scripts/NeonInputBindings.cs
+Taste bereits belegt: 	Scripts/NeonInputBindings.cs
+Spielgeschwindigkeit verändert	Scripts/NeonLapRules.cs
+Bewegung oder Zeitabstand unplausibel	Scripts/NeonLapRules.cs
+Streckenabschnitt übersprungen	Scripts/NeonLapRules.cs
+Bewusstes Abkürzen außerhalb der Strecke	Scripts/NeonLapRules.cs
+Strecke verlassen: +	Scripts/NeonLapRules.cs
+Straße – 	Scripts/PrototypeCarController.Venue.cs
+Fahrhilfe aktiv	Scripts/PrototypeDrivingHUD.cs
+Schließen  ×	Scripts/PrototypeDrivingHUD.cs
+Zurücksetzen	Scripts/PrototypeDrivingHUD.cs
+Fahrhilfen [	Scripts/PrototypeDrivingHUD.cs
+Handbremse [	Scripts/PrototypeDrivingHUD.cs
+Showroom schließen  ·  	Scripts/PrototypeFollowCamera.cs
+Motorhaube	Scripts/PrototypeFollowCamera.cs
+Außen nah	Scripts/PrototypeFollowCamera.cs
+Außen weit	Scripts/PrototypeFollowCamera.cs
+Am GPS-Ziel anhalten und in Richtung der Strecke ausrichten.	Scripts/PrototypeTimeTrial.cs
+GPS zum Zeitfahren	Scripts/PrototypeTimeTrial.cs
+Versuch ungültig	Scripts/PrototypeTimeTrial.cs
+Ziel erreicht!	Scripts/PrototypeTimeTrial.cs
+Zeitfahren: Tor 	Scripts/PrototypeTimeTrial.cs
+Zeit: 	Scripts/PrototypeTimeTrial.cs
+Backspace oder Zurücksetzen für Neustart	Scripts/PrototypeTimeTrial.cs
+Fahre durch das leuchtende Tor	Scripts/PrototypeTimeTrial.cs
+Türen 	Scripts/VehicleTuning.PresentationControls.cs
+Kofferraum 	Scripts/VehicleTuning.PresentationControls.cs
+Licht 	Scripts/VehicleTuning.PresentationControls.cs
+Für diesen Bereich ist noch kein passendes 3D-Teil freigegeben	Scripts/VehicleTuning.VisualWorkshop.cs
+Optik eingebaut und gespeichert	Scripts/VehicleTuning.VisualWorkshop.cs
+OPTIK · FAHRZEUGBEREICH AUSWÄHLEN	Scripts/VehicleTuning.VisualWorkshop.cs
+Fahrzeuggeometrie wird vorbereitet	Scripts/VehicleTuning.VisualWorkshop.cs
+ · Klick auf Markierung	Scripts/VehicleTuning.VisualWorkshop.cs
+Vorschau · noch nicht gespeichert	Scripts/VehicleTuning.VisualWorkshop.cs
+Beide Felgen der 	Scripts/VehicleTuning.VisualWorkshop.cs
+ gemeinsam.\nAndere Achse bleibt unverändert.\nReifen und Bremsen bleiben erhalten.	Scripts/VehicleTuning.VisualWorkshop.cs
+Abbrechen	Scripts/VehicleTuning.VisualWorkshop.cs
+Ein	Scripts/VehicleTuning.VisualWorkshop.cs
+Aus	Scripts/VehicleTuning.VisualWorkshop.cs
+Rechte Maustaste · Kamera drehen     Mausrad · Zoom	Scripts/VehicleTuning.VisualWorkshop.cs
+Auswählen	Scripts/VehicleTuning.VisualWorkshop.cs
+Zurück	Scripts/VehicleTuning.VisualWorkshop.cs
+Leistung [PS]	Scripts/VehicleTuning.WorkshopPresentation.cs
+Leistung	Scripts/VehicleTuning.WorkshopUI.cs
+Bremsen & Reifen	Scripts/VehicleTuning.WorkshopUI.cs
+Werkstatt verlassen	Scripts/VehicleTuning.WorkshopUI.cs
+Einstellungen gespeichert	Scripts/VehicleTuning.WorkshopUI.cs
+Eingebaut und gespeichert	Scripts/VehicleTuning.WorkshopUI.cs
+Fahrwerkshöhe	Scripts/VehicleTuning.WorkshopUI.cs
+Steuergerät	Scripts/VehicleTuning.WorkshopUI.cs
+Getriebe (Neon District)	Scripts/VehicleTuning.WorkshopUI.cs
+Federhärte	Scripts/VehicleTuning.WorkshopUI.cs
+Kühlung	Scripts/VehicleTuning.WorkshopUI.cs
+Anzahl Gänge	Scripts/VehicleTuning.WorkshopUI.cs
+ Gänge	Scripts/VehicleTuning.WorkshopUI.cs
+Ganz links Drift-Setup: 52° Lenkwinkel, Driftreifen hinten, gesperrtes Differenzial. Zum Driften Fahrhilfen aus (V). 	Scripts/VehicleTuning.WorkshopUI.cs
+Ganz rechts Grip-Setup: griffigere Reifen, direktere Lenkung, steifere Stabilisatoren. Mitte: Serie.	Scripts/VehicleTuning.WorkshopUI.cs
+Bestimmt die Sperrwirkung des eingebauten Differenzials.	Scripts/VehicleTuning.WorkshopUI.cs
+Stimmt das Bremsmoment der eingebauten Handbremse ab.	Scripts/VehicleTuning.WorkshopUI.cs
+Die Höhe ändert sich in 2-cm-Schritten. Tiefer bedeutet weniger Federweg.	Scripts/VehicleTuning.WorkshopUI.cs
+Je Stufe 15 % härtere Federn gegen Nick- und Wankbewegungen.	Scripts/VehicleTuning.WorkshopUI.cs
+Je Stufe 15 % mehr Dämpfung beim Ein- und Ausfedern.	Scripts/VehicleTuning.WorkshopUI.cs
+Je Stufe 15 % mehr Bremsmoment. Die Reifen begrenzen die Verzögerung.	Scripts/VehicleTuning.WorkshopUI.cs
+Griffigere Reifen übertragen mehr Seiten- und Längskraft.	Scripts/VehicleTuning.WorkshopUI.cs
+Der Motorblock hebt Leistung und Drehmoment an. Höhere Stufen können passende Nebenbauteile mit einbauen.	Scripts/VehicleTuning.WorkshopUI.cs
+Bearbeitete Kanäle verbessern den Gaswechsel. Das erweitert das nutzbare Drehmomentband.	Scripts/VehicleTuning.WorkshopUI.cs
+Andere Ventilsteuerzeiten verschieben die Leistungsentfaltung in Richtung höherer Drehzahlen.	Scripts/VehicleTuning.WorkshopUI.cs
+Die Zündabstimmung verbessert das Drehmoment bei niedriger Drehzahl und hebt die verfügbare Leistung an.	Scripts/VehicleTuning.WorkshopUI.cs
+Der Abgasturbo baut seinen Ladedruck mit steigender Drehzahl auf. Er ersetzt einen eingebauten Kompressor.	Scripts/VehicleTuning.WorkshopUI.cs
+Der Riemenantrieb liefert Ladedruck früh im Drehzahlband. Der Kompressor ersetzt einen eingebauten Nachrüstturbo.	Scripts/VehicleTuning.WorkshopUI.cs
+Engere mittlere Gänge und kürzere Schaltpausen halten den Motor im Leistungsband. Der höchste Gang folgt der Fahrzeugkalibrierung.	Scripts/VehicleTuning.WorkshopUI.cs
+Die Motorsteuerung stimmt Zündung und Einspritzung auf die eingebauten Bauteile ab.	Scripts/VehicleTuning.WorkshopUI.cs
+Die abgestimmte Abgasanlage unterstützt den Gaswechsel und erhöht das Leistungspotenzial des Motorpakets.	Scripts/VehicleTuning.WorkshopUI.cs
+Die Ansaugung führt dem Motor mehr Luft zu. Der Leistungszuwachs hängt vom restlichen Motorpaket ab.	Scripts/VehicleTuning.WorkshopUI.cs
+Das Kraftstoffsystem stellt die nötige Versorgung für höhere Last und stärkere Motorstufen bereit.	Scripts/VehicleTuning.WorkshopUI.cs
+Die Ladeluftkühlung senkt die Temperatur der verdichteten Ansaugluft.	Scripts/VehicleTuning.WorkshopUI.cs
+Verstärkte Motorinnereien schaffen Reserven für höhere Drehmomentstufen.	Scripts/VehicleTuning.WorkshopUI.cs
+Die Motorkühlung schafft thermische Reserven für höhere Motorstufen. Kühlung und Ladeluftkühlung lassen sich getrennt abstimmen.	Scripts/VehicleTuning.WorkshopUI.cs
+Diese Lackierung verändert die Karosseriefarbe. Die Werkstattvorschau zeigt sie direkt am Fahrzeug unter der Beleuchtung der Kabine.	Scripts/VehicleTuning.WorkshopUI.cs
+Die Lackoberfläche beeinflusst Glanz und Reflexionen der Karosserie.	Scripts/VehicleTuning.WorkshopUI.cs
+Die gewählte Oberfläche färbt die Felgen des eingebauten Radsatzes.	Scripts/VehicleTuning.WorkshopUI.cs
+Die Beschichtung ändert die sichtbare Farbe der Bremssättel.	Scripts/VehicleTuning.WorkshopUI.cs
+Die Tönung verändert die Lichtdurchlässigkeit der vorhandenen Scheiben.	Scripts/VehicleTuning.WorkshopUI.cs
+Nitro liefert mit {} zusätzlichen Schub beim Beschleunigen. Die gewählte Füllung reicht für {} Sekunden am Stück.	Scripts/VehicleTuning.WorkshopUI.cs
+Verteilt die vorhandene Übersetzung auf die gewählte Gangzahl. Mehr Gänge ändern die Gangabstufung.	Scripts/VehicleTuning.WorkshopUI.cs
+Schaltet das hörbare Ablassgeräusch der Aufladung ein oder aus.	Scripts/VehicleTuning.WorkshopUI.cs
+Guthaben {}	Scripts/VehicleTuning.WorkshopUI.cs
+ · {} −{} % auf Teile	Scripts/VehicleTuning.WorkshopUI.cs
+{} · {} % Teilerabatt · {} Stellplätze	Scripts/VehicleTuning.WorkshopUI.cs
+Vorschau gegenüber Einbau: 	Scripts/VehicleTuning.WorkshopUI.cs
+Reifen-Seitenhaftung: {} → {}	Scripts/VehicleTuning.WorkshopUI.cs
+Zusätzliche Sperrwirkung: {} → {} Punkte	Scripts/VehicleTuning.WorkshopUI.cs
+Nitro-Vorschau: Beschleunigung mit voller Flasche · Motorwerte ohne Nitro	Scripts/VehicleTuning.WorkshopUI.cs
+Leistungsprüfstand	Scripts/VehicleTuning.WorkshopUI.cs
+Verfügbar	Scripts/VehicleTuning.WorkshopUI.cs
+Hoch	Scripts/VehicleTuning.WorkshopUI.cs
+VERFÜGBAR	Scripts/VehicleTuning.WorkshopUI.cs
+Kaufen & einbauen · {} Cr	Scripts/VehicleTuning.WorkshopUI.cs
+Änderungen zum Einbau	Scripts/VehicleTuning.WorkshopUI.cs
+Motor auf Serie zurückbauen	Scripts/VehicleTuning.WorkshopUI.cs
+Serienmotor als Vorschau · mit Einbauen bestätigen	Scripts/VehicleTuning.WorkshopUI.cs
+Höchstgeschwindigkeit [km/h]	Scripts/VehicleTuning.WorkshopUI.cs
+Drehmoment bei 1.700/min [Nm]	Scripts/VehicleTuning.WorkshopUI.cs
+Zusätzliche Sperrwirkung [Pkt.]	Scripts/VehicleTuning.WorkshopUI.cs
+Beschleunigungsprognose mit voller Nitroflasche · Vmax im Dauerbetrieb	Scripts/VehicleTuning.WorkshopUI.cs
+Prognose aus Motorkurve, Gangstufen und Fahrwiderstand · Begrenzer {} km/h	Scripts/VehicleTuning.WorkshopUI.cs
+Die Übersetzung begrenzt die Vmax. Längere Gänge sind unter Antrieb verfügbar.	Scripts/VehicleTuning.WorkshopUI.cs
+Ebene Strecke · geschätzte Traktion · {} s Schaltpause	Scripts/VehicleTuning.WorkshopUI.cs
+←→ Karte wechseln	Scripts/VehicleTuning.WorkshopUI.cs
+Bestätigen	Scripts/VehicleTuning.WorkshopUI.cs
+Prüfstand: Fahrzeugräder nicht verfügbar	Scripts/VehicleTuning.cs
+Motor und Antrieb zuerst übernehmen oder abbrechen	Scripts/VehicleTuning.cs
+Antrieb wird übernommen · bitte kurz warten	Scripts/VehicleTuning.cs
+Tuning wird übernommen · Prüfstand startet	Scripts/VehicleTuning.cs
+Prüfstand läuft aus · zurück zum Showroom	Scripts/VehicleTuning.cs
+Antrieb noch nicht bereit · bitte erneut starten	Scripts/VehicleTuning.cs
+Keine Fahrzeugkamera verfügbar	Scripts/VehicleTuning.cs
+Fahrzeug wird bereitgestellt	Scripts/VehicleTuning.cs
+Tuning übernommen	Scripts/VehicleTuning.cs
+Fahrzeug wird zum Prüfstand gebracht	Scripts/VehicleTuning.cs
+Lackierkabine wird vorbereitet	Scripts/VehicleTuning.cs
+Zurück zum Showroom	Scripts/VehicleTuning.cs
+Ausfahrt belegt · bitte freihalten	Scripts/VehicleTuning.cs
+LEISTUNGSPRÜFSTAND\n	Scripts/VehicleTuning.cs
+Bauteile wirken gemeinsam auf den Build.	Scripts/VehicleTuning.cs
+Vorschau · erst übernehmen oder abbrechen	Scripts/VehicleTuning.cs
+Übernahme läuft …	Scripts/VehicleTuning.cs
+Übernommene Motorleistung	Scripts/VehicleTuning.cs
+ÜBERNEHMEN & PRÜFEN	Scripts/VehicleTuning.cs
+LEISTUNGSPRÜFUNG STARTEN	Scripts/VehicleTuning.cs
+LEISTUNGSPRÜFSTAND	Scripts/VehicleTuning.cs
+ÜBERNEHMEN	Scripts/VehicleTuning.cs
+PS bei 	Scripts/VehicleTuning.cs
+ · Nm bei 	Scripts/VehicleTuning.cs
+Bereit	Scripts/VehicleTuning.cs
+TUNING ÖFFNEN	Scripts/VehicleTuning.cs
+TUNING-SHOP ÖFFNEN  ·  	Scripts/VehicleTuning.cs
+: Spender fehlt oder wird noch geladen (	Scripts/Fahrzeuginnenraum/NeonCabinLighting.cs
+ (nur Innenmaterialien)	Scripts/Fahrzeuginnenraum/NeonCabinLighting.cs
+Fahrzeugdaten nicht verfügbar	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+Höchstgeschw.	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+Innenbelüftete Scheiben	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+ g Verzögerung	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+Max. Leistung	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+Vergleich nicht verfügbar	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+Gewicht	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+Hauptmenü	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+Übersicht	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+Außenansicht	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+Türen schließen	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+Türen öffnen	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+Motorhaube schließen	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+Motorhaube öffnen	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+Kofferraum schließen	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+Kofferraum öffnen	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+Fahrzeug verkaufen	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+ bei 	Scripts/FahrzeugUI/NeonGarageShowroom.View.cs
+Direktausfahrt nicht verfügbar	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+Hebebühne zuerst mit 	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+Keine Innenraumkamera verfügbar	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+Hebebühne zuerst absenken	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+Für dieses Modell gibt es keine Innenraumkamera	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+Wählt dieses Fahrzeug als aktives Fahrzeug aus	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+Türen, Haube und Kofferraum nur am aktiven Fahrzeug	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+Tuning und Anpassung gibt es in der Tuning-Werkstatt	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+Nur am aktiven Fahrzeug (Innenraum ansehen wählt es aus)	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+Türen lassen sich hier nicht öffnen	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+Keine bewegliche Motorhaube	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+Kein beweglicher Kofferraum	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+Mindestens zwei eigene Fahrzeuge nötig	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+Im Mehrspieler-Besuch nicht verfügbar	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+Aktion gerade nicht verfügbar	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+Fahrzeugauswahl nicht möglich · Fahrzeugbereich prüfen	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+ ist jetzt dein aktives Fahrzeug	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+Türen lassen sich gerade nicht bewegen	Scripts/FahrzeugUI/NeonGarageShowroom.cs
+GT 63 S 4-Türer Coupé	Scripts/FahrzeugUI/NeonVehicleSpecSheet.cs
+Nachtschicht · tiefgrünes Email	Scripts/Nachtfahrt/NeonDestinations.NightRun.cs
+Gebürstetes Messing	Scripts/Nachtfahrt/NeonDestinations.NightRun.cs
+ARCHIV DER SPÄTSCHICHT	Scripts/Nachtfahrt/NeonDestinations.NightRun.cs
+Kapitel 7.2 · Die Probefahrt	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Kapitel 	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Kapitel 9 · Deine Stadt	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Am Midnight Yard steht jemand Neues an der Einfahrt	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Bei Lea die Villa Stadtblick ansehen	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Am Midnight Yard zur freiwilligen Nachtfahrt aufbrechen	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Der Eintrag ist noch offen. Versuch es nach dem Anhalten erneut.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Heute ist es so weit. Wir warten am Midnight Yard.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Die erste Antwort ist da. Komm noch mal zur Schichtablage.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Niko hat die Liste zugelassen. Jona kennt jemanden, der reden möchte. Wir treffen uns am Osttor.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Steig in deinen Wagen · 	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Zu Jona für den offenen Aufruf oder zu Mira für persönliche Einladungen gehen.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+   Mira die persönlichen Einladungen geben	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+   Mit Jona die heutige Szene einladen	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Ich rufe die Schicht einzeln an. Jeder entscheidet selbst.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Keine Namen am Brett. Ich gebe jedem seine Karte selbst.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Ich hänge die Uhrzeit aus. Wer von früher mitfahren will, bringt jemanden mit.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Nur Uhrzeit und Treffpunkt. Kein Name von der Kassette. Versprochen.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+   Im eigenen Wagen die gezeitete Runde starten	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Fahr auf den Vorplatz und halte kurz an.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+ bestätigen	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Steig in deinen Wagen. Du kannst ihn vorher in deiner Garage wechseln.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Der BMW von der Terrasse. Diesmal kennen alle den Fahrer.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Gute Wahl. Wenn ich im Spiegel dieses Auto sehe, weiß ich jetzt, wer hinter mir fährt.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Im eigenen Wagen am Südplatz anhalten · Funkprobe	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Steig in deinen Wagen und hupe zweimal kurz · 	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Im eigenen Auto zweimal kurz hupen · 	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+   Mit dem Konvoi aufbrechen	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Geh zum Rekorder am westlichen Geländer.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Zu Fuß zu 	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Steig in deinen Wagen und bestätige die Abfahrt.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Der Nachtpförtner hat geantwortet. Seine Schwester hat damals die Tourenzettel am Midnight Yard geschrieben.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Die Liste bleibt zu. Jona erkennt die Handschrift seiner Mutter auch ohne Namen. Wir fragen ihn am Midnight Yard.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Mein Kaffee geht auf mich. Die letzte Kurve hast du sauberer erwischt als ich.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Du hast die Runde zu Ende gefahren. Weißt du, was ich gesehen hab? Du hast am Ausgang noch Platz gelassen.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+ Martin hätte jetzt gesagt, hinten war alles gut. Als ob er das wüsste.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Jona hat die Uhrzeit herumgeschickt. Da drüben parkt sein Yaris. Er fährt heute mit.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+ Wir nehmen den Bogen am Ridge.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+ Wir kommen am Westbogen vorbei.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Danke, Leyla. Sie heißt Emma. Sie ist zwölf.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Ich hab das Fenster einen Spalt offen. Für den Fall, dass die alte Hupe vom Fox wieder nur flüstert.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Siehst du das Haus Richtung Innenstadt? Da wohnt er jetzt. Er weiß meistens nicht mehr, wer ich bin. Steig ein und hup zweimal. Wie früher.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Er hat gewunken. Ich weiß nicht, ob er uns erkannt hat. Aber er hat gewunken.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Alle zu Hause.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Den ersten BMW hast du noch.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Ich erinnere mich an deinen BMW oben auf der Terrasse.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+ Man hört, dass du daran gearbeitet hast.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+ Wagen, 	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+ Zuhause. Dein Favorit hat 	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+ km auf der Uhr.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Wenn keiner mehr am Tor steht, nimm den Schlüssel. Martins Kleine kommt heute Nacht, ich hab ihn heimgeschickt. 	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Und Niko, falls du das irgendwann hörst: Heute war ich der Letzte. Das war so abgemacht.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Fenster von Nikos Vater	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+   Den Neuen rüberwinken	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Ich bin mit dem SVJ da. Den hast du mir damals zu Martin gebracht, oder? Ich kenn hier noch niemanden.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Dann kennst du jetzt uns. Ich hol noch einen Stuhl.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Donnerstags ab zehn. Der Kaffee ist umsonst, die Rundenzeiten nicht.	Scripts/Nachtfahrt/NeonSceneAwakens.Journey.cs
+Nach der letzten Schicht fragen	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Mit der alten Schicht zum Midnight Yard fahren	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Den Fahrer vom Paketdienst treffen	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Auf euren Fotos ist meine Mutter. Nachts hat sie hier die Tourenzettel geholt. Auf einen hat sie eure Treffzeit geschrieben.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Den Zettel erkenne ich. Mein Fox durfte nie vorne stehen. Komm morgen am Westbogen vorbei, dann zeige ich dir, warum.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Im Spiegel hab ich immer die leere Straße gesucht. Solange ich noch ein Licht sah, war jemand hinter mir.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Martin und Jona bis Fontanelles begleiten	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Bei Jonas Wagen nachsehen	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Beim Abbiegen war ich kurz allein. Dann hab ich den Fox gesehen. Jetzt verstehe ich, wozu der letzte Wagen da ist.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Persönlich einladen oder Jona die Einladung weitergeben	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Die ersten Ankömmlinge begrüßen	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Hör mal, drei Motoren, alle verschieden unrund. Wie früher. Weißt du was? Wir sind alle mit der Schicht aufgewachsen. Du bist der Erste, der einfach so gekommen ist.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Eine saubere Runde, dein eigenes Auto. Unter drei Minuten schuld ich dir einen Kaffee. Wenn es länger dauert, trinken wir ihn trotzdem.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Eine gezeitete Runde auf Neon Ridge fahren	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Zurück im Fahrerlager mit Leyla sprechen	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Jona vor dem Fahrerlager treffen	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Mein Telefon lädt nicht. Wenn wir uns verlieren, hab ich nur den Zettel mit Martins Adresse. Fährst du mit?	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Mit Jona zu Martins Stellplatz fahren	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Zu Fuß am Yaris den Anschluss prüfen	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Da ist die Sicherung. Halt mal die Lampe. Ja, das Ladesymbol ist zurück!	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Martin den Wagenschlüssel zurückgeben	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Du bist geblieben, obwohl deine Runde längst zu Ende war. Ich war in der letzten Nacht nicht hinten. Leyla hat mir das nie verziehen, und ich hab ihr nie gesagt, warum.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+6.3 · Dein eigener Weg	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+In der eigenen Garage den Lieblingswagen vormerken	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Ich habe den alten Plan mitgebracht. Niko hat die Kurven eingezeichnet. Rate mal, wer vergessen hat, einen Endpunkt zu setzen.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Hinweg und Rückweg auf der Streckenkarte prüfen	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Oben ist Platz. Diesmal schreiben wir auch die Rückfahrt hin. Ich weiß noch, wie das allein im Dunkeln war.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Die Reihenfolge für die Probe absprechen	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Mira hält Funkkontakt, Niko kennt den Weg. Ganz hinten bin ich. Steig ein und prüf kurz, ob du mich hörst.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Im eigenen Wagen am Südplatz die Funkprobe bestätigen	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Zwölf Jahre hab ich gedacht, er hat uns in der letzten Nacht sitzen lassen. Und er war im Kreißsaal. Gib mir bis morgen.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+8.1 · Der große Abend	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Am Midnight Yard den Abend eröffnen	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Die zurückgekehrten Fahrer begrüßen	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Der Fox hat heute frisch geputzte Spiegel. Der Rest durfte so bleiben.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Im eigenen Wagen die Fahrzeugwahl bestätigen	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Vor dem Start zu Leyla gehen	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Martin. Ich hab Seite B gehört. Hinten ist dein Platz. War er immer.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Im eigenen Wagen zweimal kurz hupen	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Hinten ist vollständig. Fahr los, Niko.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+8.4 · Die große gemeinsame Ausfahrt	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Dem Konvoi die Abfahrt bestätigen	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Alle hören dich.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Die Nachtfahrt gemeinsam zu Ende fahren	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Zu Fuß am Abspieler Seite C anhören	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Die Schranke ist unten. Leyla? Da. Martin? Da. Gut. Niko, wenn du das mal hörst: Das war unser Donnerstag. Ich wollte wissen, wie er klingt.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Im eigenen Wagen unter seinem Fenster zweimal kurz hupen	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Da. Das Licht.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Den nächsten gemeinsamen Abend vereinbaren	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Donnerstag wieder? Diesmal schreibst du die Einladung. Ich halte dir deinen Platz frei.	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+9 · Deine Stadt	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyBook.cs
+Südplatz · Midnight Yard	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyRoads.cs
+Midnight Yard · Spätschicht-Aushang	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyRoads.cs
+Einfahrt Fontanelles	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyRoads.cs
+Deine Garage	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyRoads.cs
+Messingfassung und Stahlfüße	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyRoads.cs
+Höhenlinien und Emailmarken	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyRoads.cs
+Opalglas der Wegleuchten	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyRoads.cs
+Lautsprecherring und Laufwerkstasten	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyRoads.cs
+Sichtfenster und Bandwickel	Scripts/Nachtfahrt/NeonSceneAwakens.JourneyRoads.cs
+Alle bereit? Martin meldet sich von hinten. Wir lassen am Ausgang eine Lücke.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Der Fox bleibt hinter mir. Ich kann seine Lampen im Spiegel sehen.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Ich fahr voraus. Du siehst mich im Spiegel, wenn du kurz raus musst.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Da bist du wieder. Ich bin noch da, Jona. Jetzt können wir weiter.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Der Streckenposten hat uns gesehen. Die Schranke bleibt oben, bis Martins Fox durch ist.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Hab den Kollegen an der Schranke Bescheid gesagt. Gute Fahrt, Jona.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Tempo herausnehmen · Beim Fox auf Jonas Rückmeldung warten	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Verkehr durchlassen · Bei der Gruppe bleiben	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Deine Gruppe wartet · Zum Konvoi zurückkehren	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+In der Haltebucht anhalten · Auf Martin warten	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Warte auf Martin im letzten Wagen	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Angehalten bleiben · Martins Rückmeldung abwarten	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Der Fox steht. Jetzt sind alle da. Macht ruhig die Motoren aus.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Jetzt geht das Telefon ganz aus. Kommst du kurz zu meiner Fahrertür?	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Hier ist der Schlusswagen. Alle da. Ihr könnt die Motoren ausmachen.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Der Pförtner hat sogar die Schichtnummer gewusst.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Keine einzige Telefonnummer aufgeschrieben. Das gefällt mir.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+In der Frühschicht hielten sie uns für einen Rennclub. Dabei war oft nur noch ein Kaffee im Automaten.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Da drüben ist schon der Midnight Yard. Jona hat Feierabend.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Früher habe ich im Fox die Heizung voll aufgedreht. In der letzten Reihe merkt keiner die beschlagenen Scheiben.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+An der letzten Ecke war ich mir nicht sicher. Könnt ihr kurz langsamer machen?	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Zwei Lichter im Spiegel. Gut. Fahr ruhig weiter.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Ein Prozent Akku. Gut, dass du da bist.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Martin ist noch am Westbogen. Er hat die kleinen Sicherungen im Fach unter der Kasse.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Das Display ist aus. Ich bleib bei euch.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Die Einfahrt fühlt sich enger an als damals vom Rücksitz.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Papa hat hier immer das Radio leiser gemacht. Ich verstehe jetzt, weshalb.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Die alten Kennzeichen sind alle noch da. Schlusswagen meldet vollständig.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Der Yaris ist durch. Ich bleib noch hinter Jona.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Weißt du noch? Hier oben stand dein BMW. Ich wusste damals nicht mal, wie du deinen Kaffee trinkst.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Ich war heute bei Papa. Er hat gefragt, ob Donnerstag ist. Diesmal konnte ich ja sagen.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Martin hat mir ein Foto von Emma gezeigt. Zwölf Jahre. Donnerstag lass ich die Uhr zu Hause.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Die Spiegel sind sauber. Wenn ihr wieder fahrt, weiß ich, wo ich hingehöre.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Auf meinem Tourenzettel steht jetzt auch Donnerstag.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Den nächsten Abend kannst du aussuchen. Ich komme mit.	Scripts/Nachtfahrt/NeonSceneAwakens.Procession.cs
+Fahrzeugmodell nicht verfügbar	Scripts/NeonRidge/NeonRidgeSession.cs
+Rennstrecke konnte nicht geladen werden	Scripts/NeonRidge/NeonRidgeSession.cs
+Rennstrecken-Vegetation konnte nicht vollständig geladen werden	Scripts/NeonRidge/NeonRidgeSession.cs
+Neuer Versuch – Zeit und Strafen zurückgesetzt	Scripts/NeonRidge/NeonRidgeSession.cs
+Ursprüngliches Fahrzeug konnte nicht wiederhergestellt werden	Scripts/NeonRidge/NeonRidgeSession.cs
+Ungültiges Rennen · keine Credits	Scripts/NeonRidge/NeonRidgeSession.cs
+Ergebnis konnte nicht gespeichert werden	Scripts/NeonRidge/NeonRidgeSession.cs
+nicht verfügbar	Scripts/NeonRidge/NeonRidgeSession.cs
+ zum Betreten (anhalten)	Scripts/NeonRidge/NeonRidgeSession.cs
+Startlinie überfahren	Scripts/NeonRidge/NeonRidgeSession.cs
+  ·  Rennen 	Scripts/NeonRidge/NeonRidgeSession.cs
+Runde 	Scripts/NeonRidge/NeonRidgeSession.cs
+UNGÜLTIG	Scripts/NeonRidge/NeonRidgeSession.cs
+\nZeit 	Scripts/NeonRidge/NeonRidgeSession.cs
+ s\nSession-Bestzeit 	Scripts/NeonRidge/NeonRidgeSession.cs
+: Rennmenü	Scripts/NeonRidge/NeonRidgeSession.cs
+Streckeneingang wird vorbereitet – bitte kurz warten	Scripts/NeonRing/NeonRingSession.cs
+Startplatz wird geladen – bitte kurz warten	Scripts/NeonRing/NeonRingSession.cs
+Streckenumgebung konnte nicht geladen werden	Scripts/NeonRing/NeonRingSession.cs
+Boxengasse und Ausfahrt offen	Scripts/NeonRing/NeonRingSession.cs
+Gültig	Scripts/NeonRing/NeonRingSession.cs
+Ungültig – nächste Runde zählt	Scripts/NeonRing/NeonRingSession.cs
+Auf Grün warten	Scripts/NeonRing/NeonRingSession.cs
+Start-Ziel-Linie in Fahrtrichtung überqueren	Scripts/NeonRing/NeonRingSession.cs
+Neon Ring Circuit · Einfahrt zum Startplatz	Scripts/NeonRing/NeonRingSession.cs
+TAB – Fahrzeug auswählen · 	Scripts/OpenWorld/GarageFirstPerson.cs
+  Haustür schließen	Scripts/OpenWorld/GarageFirstPerson.cs
+  Haustür öffnen	Scripts/OpenWorld/GarageFirstPerson.cs
+  Tuning · zum Einsteigen vom Tisch weggehen	Scripts/OpenWorld/GarageFirstPerson.cs
+Kein Platz zum Aussteigen – Auto umparken	Scripts/OpenWorld/GarageFirstPerson.cs
+  Mit Lea über Immobilien sprechen	Scripts/OpenWorld/GarageFirstPerson.cs
+Tab  Gebrauchtwagen ansehen	Scripts/OpenWorld/GarageFirstPerson.cs
+Hebebühne mit 	Scripts/OpenWorld/GarageFirstPerson.cs
+ absenken, bevor du 	Scripts/OpenWorld/GarageFirstPerson.cs
+  ·  Klicken zum Umsehen	Scripts/OpenWorld/GarageFirstPerson.cs
+Einsteigen nicht möglich · Fahrzeugbereich prüfen	Scripts/OpenWorld/GarageVehicleUI.cs
+Verkaufsdialog für dieses Fahrzeug nicht verfügbar	Scripts/OpenWorld/GarageVehicleUI.cs
+* Basiswerte je Rad. Übersetzung und Tempo-Limit variieren je Modell.	Scripts/OpenWorld/GarageVehicleUI.cs
+Fahrzeugdaten werden beim Einsteigen oder bei der Direktausfahrt geladen.	Scripts/OpenWorld/GarageVehicleUI.cs
+TÜREN ZU	Scripts/OpenWorld/GarageVehicleUI.cs
+TÜREN AUF	Scripts/OpenWorld/GarageVehicleUI.cs
+TÜREN –	Scripts/OpenWorld/GarageVehicleUI.cs
+ZURÜCK	Scripts/OpenWorld/GarageVehicleUI.cs
+PFEILE  AUSWÄHLEN    ENTER  BESTÄTIGEN    ESC  ZURÜCK	Scripts/OpenWorld/GarageVehicleUI.cs
+HEBEBÜHNE ZUERST MIT 	Scripts/OpenWorld/GarageVehicleUI.cs
+Motor mit 	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+Prüfstand: Motor 	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+ U/min · Leistungsprüfung noch nicht simuliert	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+Für dieses Modell sind keine beweglichen Türen vorhanden	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+Tuning zuerst schließen	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+Bitte warten, bis die Hebebühne steht	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+Zum Benutzen der Hebebühne zuerst anhalten	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+Zum ausgewählten Auto gehen, dann 	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+ drücken	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+Das Auto muss in der Garage stehen	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+Hebebühne freihalten, dann 	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+Auto auf der Hebebühne · Bühne fährt hoch	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+Hebebühne fährt herunter	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+Hebebühne angehalten · Bereich freimachen und 	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+Hebebühne oben · 	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+ zum Absenken	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+Hebebühne abgesenkt	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+ Türen  ·  	Scripts/OpenWorld/GarageWorkshopInteractions.cs
+kein seitlicher Karosseriekontakt erfasst	Scripts/OpenWorld/NeonChapterThreeRoadDriver.cs
+City40 waste bin insets	Scripts/OpenWorld/NeonCity40Landscape.cs
+Innenstadt local reflection	Scripts/OpenWorld/NeonCity50.cs
+Auffällig	Scripts/OpenWorld/NeonCityHeatSystem.cs
+Heat-Buchung wartet auf einen Speicherpunkt	Scripts/OpenWorld/NeonCityHeatSystem.cs
+Kontrolle · Risiko-Bonus verfallen · {} Cr Bußgeld	Scripts/OpenWorld/NeonCityHeatSystem.cs
+Abgekühlt · +{} Cr gesichert	Scripts/OpenWorld/NeonCityHeatSystem.cs
+Abgekühlt	Scripts/OpenWorld/NeonCityHeatSystem.cs
+Vor der Startlinie nach Fahrtrichtung ausrichten	Scripts/OpenWorld/NeonCitySprintController.cs
+Ergebnis wartet auf Speicherung	Scripts/OpenWorld/NeonCitySprintController.cs
+Sprint abgebrochen · Strecke oder Checkpoint verlassen	Scripts/OpenWorld/NeonCitySprintController.cs
+Start nicht erreichbar · bitte selbst zur Startlinie fahren	Scripts/OpenWorld/NeonCitySprintController.cs
+Zurück am Start · 	Scripts/OpenWorld/NeonCitySprintController.cs
+  Nochmal fahren      ·      Weiterfahren = zurück in die freie Fahrt	Scripts/OpenWorld/NeonCitySprintController.cs
+Über die Startlinie fahren	Scripts/OpenWorld/NeonCitySprintController.cs
+{} · Tor {}/{}	Scripts/OpenWorld/NeonCitySprintController.cs
+Voller Händlerbestand · Club-Teile · +10 % Eventprämien	Scripts/OpenWorld/NeonClubUnlocks.cs
+Sport- und High-End-Fahrzeuge · Club-Teile in der Werkstatt	Scripts/OpenWorld/NeonClubUnlocks.cs
+Basisbestand und zusätzliche Sportfahrzeuge	Scripts/OpenWorld/NeonClubUnlocks.cs
+Basisbestand und Werkstatt	Scripts/OpenWorld/NeonClubUnlocks.cs
+Wiesenböschung	Scripts/OpenWorld/NeonDayLandscape.cs
+Immobilienkauf im lokalen Fahrspiel verfügbar.	Scripts/OpenWorld/NeonDestinationDialog.cs
+Das neue Angebot steht in der Halle.	Scripts/OpenWorld/NeonDestinationDialog.cs
+Das nächste Angebot kommt nach {} km eigener Fahrt.	Scripts/OpenWorld/NeonDestinationDialog.cs
+Kauf im lokalen Fahrspiel verfügbar.	Scripts/OpenWorld/NeonDestinationDialog.cs
+Verkauf im lokalen Fahrspiel verfügbar.	Scripts/OpenWorld/NeonDestinationDialog.cs
+  ·  Dein Eigentum	Scripts/OpenWorld/NeonDestinationDialog.cs
+Zurück zum Angebot	Scripts/OpenWorld/NeonDestinationDialog.cs
+Besitz prüfen	Scripts/OpenWorld/NeonDestinationDialog.cs
+Kaufvertrag bestätigen	Scripts/OpenWorld/NeonDestinationDialog.cs
+Kaufen	Scripts/OpenWorld/NeonDestinationDialog.cs
+Gespräch beenden	Scripts/OpenWorld/NeonDestinationDialog.cs
+Neues Angebot prüfen	Scripts/OpenWorld/NeonDestinationDialog.cs
+Schließen	Scripts/OpenWorld/NeonDestinationDialog.cs
+Zurück zum Gespräch	Scripts/OpenWorld/NeonDestinationDialog.cs
+Zurück in die Halle	Scripts/OpenWorld/NeonDestinationDialog.cs
+Zurück zur Liste	Scripts/OpenWorld/NeonDestinationDialog.cs
+Gebrauchtwagen ansehen	Scripts/OpenWorld/NeonDestinationDialog.cs
+Kauf bestätigen	Scripts/OpenWorld/NeonDestinationDialog.cs
+Verkauf bestätigen	Scripts/OpenWorld/NeonDestinationDialog.cs
+Ein Zuhause für deine Sammlung	Scripts/OpenWorld/NeonDestinationDialog.cs
+Willkommen im Autohaus	Scripts/OpenWorld/NeonDestinationDialog.cs
+Hier kannst du die Villa ansehen. Welches Haus interessiert dich?	Scripts/OpenWorld/NeonDestinationDialog.cs
+{} Stellplätze   ·   Kaufpreis {} Credits	Scripts/OpenWorld/NeonDestinationDialog.cs
+Guten Tag. Welches Modell interessiert dich?	Scripts/OpenWorld/NeonDestinationDialog.cs
+Ein weiteres Angebot ab Kapitel {}.	Scripts/OpenWorld/NeonDestinationDialog.cs
+Wähle ein Fahrzeug.	Scripts/OpenWorld/NeonDestinationDialog.cs
+Eigener Wagen  ·  Bestand #	Scripts/OpenWorld/NeonDestinationDialog.cs
+Verkaufserlös {} Cr	Scripts/OpenWorld/NeonDestinationDialog.cs
+{} Cr · Guthaben {}	Scripts/OpenWorld/NeonDestinationDialog.cs
+↑ ↓  AUSWÄHLEN     ENTER  BESTÄTIGEN     ESC  SCHLIESSEN	Scripts/OpenWorld/NeonDestinationDialog.cs
+↑ ↓  Wählen  ·  Enter  OK  ·  Esc  Schließen	Scripts/OpenWorld/NeonDestinationDialog.cs
+L  Licht     R  Motor	Scripts/OpenWorld/NeonDestinationDialog.cs
+Südhafen basin water	Scripts/OpenWorld/NeonDestinations.Harbor.cs
+MIDNIGHT YARD   ·   SPÄTSCHICHT	Scripts/OpenWorld/NeonDestinations.OsttorVisuals.cs
+Driftkai Südhafen	Scripts/OpenWorld/NeonDestinations.cs
+SÜDHAFEN  /  DRIFTKAI	Scripts/OpenWorld/NeonDestinations.cs
+  Driftkai-Menü	Scripts/OpenWorld/NeonDriftZoneController.UI.cs
+TAB Auswahl    ENTER Start    ESC Zurück	Scripts/OpenWorld/NeonDriftZoneController.UI.cs
+Ziel {} · {}	Scripts/OpenWorld/NeonDriftZoneController.UI.cs
+Bodenkontakt verloren	Scripts/OpenWorld/NeonDriftZoneController.UI.cs
+Sauber ausleiten zum Sichern	Scripts/OpenWorld/NeonDriftZoneController.UI.cs
+Speichern ausstehend · ENTER erneut versuchen	Scripts/OpenWorld/NeonDriftZoneController.UI.cs
+Umgebung oder Spieler wird noch vorbereitet.	Scripts/OpenWorld/NeonDroneMode.cs
+Drohnenmodus ist in Online-Sitzungen gesperrt.	Scripts/OpenWorld/NeonDroneMode.cs
+RÜCKKEHR WIRD VORBEREITET	Scripts/OpenWorld/NeonDroneMode.cs
+H / F1  HUD     C  Kollision     ESC  Zurück	Scripts/OpenWorld/NeonDroneMode.cs
+WASD  Bewegen     Maus  Umschauen     Leertaste / Strg  Höhe     Shift  Turbo     Mausrad  Tempo	Scripts/OpenWorld/NeonDroneMode.cs
+Isoliertes Hauptmenü für Seite C	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+Seite-C-Vorbereitung lädt gültigen Seite-B-Stand	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+Entscheidung aus Seite B steht regulär offen	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+Seite B über reguläre Interaktion entschieden	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+Abschluss von Seite B vor der Probefahrt regulär laden	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+Seite B legt den Begleiter fest · 	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+Route über den vorhandenen, gerichteten Straßenweg zum Osttor · 	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+Fahrzeugmodell des Begleiters · 	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+Seite C vollständig gefahren · BMW {} m · {} {} m · {} s im Bild	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+Spieler am echten Händler-Vorplatz angekommen	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+Zu Fuß zur Schichtablage	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+Osttor · Um die Sitzbank herum	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+Südlich um den Polo	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+Osttor · Mira bei der Ablage	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+Seite C mit Wahl für den weiteren Osttor-Kontakt abgeschlossen	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+Osttor-Spielstand regulär geladen · 	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+Seite B und beide Entscheidungen nach dem Laden im Fahrtenbuch erhalten	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+Spielkamera und Tag/Nacht-Beleuchtung · 	Scripts/OpenWorld/NeonEastGateProbe.SideC.cs
+A 7   {}\nInnenstadt · Werkstatt\nAusfahrt 200 m  ↗	Scripts/OpenWorld/NeonEastLink.cs
+A 7   {}\nNeon Ridge · Innenstadt-Ost\nAusfahrt 200 m  ↗	Scripts/OpenWorld/NeonEastLink.cs
+Innenstadt	Scripts/OpenWorld/NeonEastLink.cs
+Innenstadt  ↖  260 m\nA 7  ↑	Scripts/OpenWorld/NeonEastLink.cs
+{}\nA 7 · Innenstadt  ↗	Scripts/OpenWorld/NeonEastLink.cs
+Schildfläche	Scripts/OpenWorld/NeonEastLink.cs
+Innenstadt West	Scripts/OpenWorld/NeonFastTravelPoints.cs
+Innenstadt Ost	Scripts/OpenWorld/NeonFastTravelPoints.cs
+Firebase ist gerade nicht erreichbar. Prüfe deine Internetverbindung.	Scripts/OpenWorld/NeonFirebaseAuth.cs
+Zu viele Versuche. Warte kurz und versuche es erneut.	Scripts/OpenWorld/NeonFirebaseAuth.cs
+Nutzername oder Passwort ist falsch.	Scripts/OpenWorld/NeonFirebaseAuth.cs
+Dieser Nutzername ist bereits vergeben.	Scripts/OpenWorld/NeonFirebaseAuth.cs
+Prüfe die bisherigen Zugangsdaten des Kontos.	Scripts/OpenWorld/NeonFirebaseAuth.cs
+Das Passwort erfüllt die Anforderungen von Firebase nicht.	Scripts/OpenWorld/NeonFirebaseAuth.cs
+Dieses Konto ist gesperrt.	Scripts/OpenWorld/NeonFirebaseAuth.cs
+Firebase Authentication ist für dieses Spiel noch nicht eingerichtet.	Scripts/OpenWorld/NeonFirebaseAuth.cs
+Die Anfrage ist fehlgeschlagen. Bitte versuche es erneut.	Scripts/OpenWorld/NeonFirebaseAuth.cs
+Kapitel 1 · Erste Ausfahrt	Scripts/OpenWorld/NeonFirstDrive.cs
+In den BMW einsteigen und zur Garage fahren	Scripts/OpenWorld/NeonFirstDrive.cs
+GPS-Empfehlung  ·  Deine Garage in Fontanelles	Scripts/OpenWorld/NeonFirstDrive.cs
+Willkommen in Fontanelles. Hier oben hat Niko früher mit seinem Vater gesessen. Der BMW gehört dir. Dein Garagenschlüssel liegt im Handschuhfach.	Scripts/OpenWorld/NeonFirstDrive.cs
+Fontanelles  /  Dein Stellplatz	Scripts/OpenWorld/NeonFirstDrive.cs
+Das ist dein Platz. Willkommen zu Hause.	Scripts/OpenWorld/NeonFirstDrive.cs
+Fontanelles  /  Am Ende der Einfahrt rechts ins Tor	Scripts/OpenWorld/NeonFirstDrive.cs
+Wohnhof Fontanelles · Zu den Stellplätzen	Scripts/OpenWorld/NeonFontanellesHouse.cs
+Fontanelles-Garage · gerade auf das Tor zufahren	Scripts/OpenWorld/NeonFontanellesHouse.cs
+Interagieren · Haustür → Garage	Scripts/OpenWorld/NeonFontanellesHouse.cs
+Interagieren · Wohnung betreten	Scripts/OpenWorld/NeonFontanellesHouse.cs
+Interagieren · Garagentor öffnen / schließen	Scripts/OpenWorld/NeonFontanellesHouse.cs
+Interagieren · Haus verlassen	Scripts/OpenWorld/NeonFontanellesHouse.cs
+Stadtterrasse · Aussichtsplatz und Treppe	Scripts/OpenWorld/NeonFontanellesLookout.cs
+Geländerpfosten	Scripts/OpenWorld/NeonFontanellesLookout.cs
+Westbrüstung	Scripts/OpenWorld/NeonFontanellesLookout.cs
+Seilgeländer am Aussichtspunkt	Scripts/OpenWorld/NeonFontanellesLookout.cs
+Geländer am Halteplatz	Scripts/OpenWorld/NeonFontanellesLookout.cs
+Geländerpfosten am Halteplatz	Scripts/OpenWorld/NeonFontanellesLookout.cs
+Warmweiße Lichtfläche	Scripts/OpenWorld/NeonFontanellesLookout.cs
+Grafik	Scripts/OpenWorld/NeonGameSettings.Garage.cs
+Fahrgefühl	Scripts/OpenWorld/NeonGameSettings.Garage.cs
+Steuerung	Scripts/OpenWorld/NeonGameSettings.Garage.cs
+Wetter	Scripts/OpenWorld/NeonGameSettings.Garage.cs
+Aktion auswählen und neue Taste drücken	Scripts/OpenWorld/NeonGameSettings.Garage.cs
+Änderungen werden sofort übernommen und gespeichert.	Scripts/OpenWorld/NeonGameSettings.Garage.cs
+Übernehmen	Scripts/OpenWorld/NeonGameSettings.Garage.cs
+Einstellungen konnten nicht gespeichert werden.	Scripts/OpenWorld/NeonGameSettings.Garage.cs
+Taste drücken …	Scripts/OpenWorld/NeonGameSettings.Garage.cs
+Niedrig	Scripts/OpenWorld/NeonGameSettings.Graphics.cs
+Mittel	Scripts/OpenWorld/NeonGameSettings.Graphics.cs
+Leistung (fest)	Scripts/OpenWorld/NeonGameSettings.Graphics.cs
+Qualität	Scripts/OpenWorld/NeonGameSettings.Graphics.cs
+½ Auflösung	Scripts/OpenWorld/NeonGameSettings.Graphics.cs
+¼ Auflösung	Scripts/OpenWorld/NeonGameSettings.Graphics.cs
+Auto · 	Scripts/OpenWorld/NeonGameSettings.Graphics.cs
+Auto · MSAA 	Scripts/OpenWorld/NeonGameSettings.Graphics.cs
+Auto · Aus	Scripts/OpenWorld/NeonGameSettings.Graphics.cs
+SMAA (TAA nicht verfügbar)	Scripts/OpenWorld/NeonGameSettings.Graphics.cs
+Auflösung	Scripts/OpenWorld/NeonGameSettings.cs
+Gesamtlautstärke	Scripts/OpenWorld/NeonGameSettings.cs
+Sichtweite	Scripts/OpenWorld/NeonGameSettings.cs
+Eigenes Fahrzeug / Motor	Scripts/OpenWorld/NeonGameSettings.cs
+Bewegungsunschärfe	Scripts/OpenWorld/NeonGameSettings.cs
+Reifengeräusche	Scripts/OpenWorld/NeonGameSettings.cs
+Ton	Scripts/OpenWorld/NeonGameSettings.cs
+Verkehrs- und Fußgängerdichte	Scripts/OpenWorld/NeonGameSettings.cs
+Regen	Scripts/OpenWorld/NeonGameSettings.cs
+Regenstärke	Scripts/OpenWorld/NeonGameSettings.cs
+Nebel	Scripts/OpenWorld/NeonGameSettings.cs
+Tag / Nacht [F10]	Scripts/OpenWorld/NeonGameSettings.cs
+Verkehr	Scripts/OpenWorld/NeonGameSettings.cs
+Texturqualität	Scripts/OpenWorld/NeonGameSettings.cs
+Reflexionsqualität	Scripts/OpenWorld/NeonGameSettings.cs
+Kantenglättung (AA)	Scripts/OpenWorld/NeonGameSettings.cs
+Vegetationsqualität	Scripts/OpenWorld/NeonGameSettings.cs
+Renderauflösung / Upscaling	Scripts/OpenWorld/NeonGameSettings.cs
+Schattenqualität	Scripts/OpenWorld/NeonGameSettings.cs
+Bodenspiegelung (nasse Straße)	Scripts/OpenWorld/NeonGameSettings.cs
+Fenster	Scripts/OpenWorld/NeonGameSettings.cs
+Vollbild	Scripts/OpenWorld/NeonGameSettings.cs
+Nicht verfügbar	Scripts/OpenWorld/NeonGameSettings.cs
+Abend	Scripts/OpenWorld/NeonGameSettings.cs
+Nacht	Scripts/OpenWorld/NeonGameSettings.cs
+Steuerung [TAB]	Scripts/OpenWorld/NeonGameSettings.cs
+Testlauf: Audioausgabe stumm · Lautstärke bleibt gespeichert.	Scripts/OpenWorld/NeonGameSettings.cs
+Der Grafikmodus steuert auch Schatten und Details.	Scripts/OpenWorld/NeonGameSettings.cs
+Tastenänderung abgebrochen.	Scripts/OpenWorld/NeonGameSettings.cs
+Neue Taste drücken · ESC bricht ab	Scripts/OpenWorld/NeonGameSettings.cs
+Taste gespeichert.	Scripts/OpenWorld/NeonGameSettings.cs
+Tag / Abend / Nacht [F10]	Scripts/OpenWorld/NeonGameSettings.cs
+Abend → Nacht	Scripts/OpenWorld/NeonGameSettings.cs
+Nacht → Tag	Scripts/OpenWorld/NeonGameSettings.cs
+Tag → Abend	Scripts/OpenWorld/NeonGameSettings.cs
+Menüs: Pfeile / ENTER · Werkstattkamera: Bewegungstasten	Scripts/OpenWorld/NeonGameSettings.cs
+ gedrückt halten. Am meisten bringt es auf langen Geraden.	Scripts/OpenWorld/NeonGarageMenuTheme.cs
+Handbremse 	Scripts/OpenWorld/NeonGarageMenuTheme.cs
+ kurz ziehen, dann kommt der Wagen in engen Kurven quer.	Scripts/OpenWorld/NeonGarageMenuTheme.cs
+Karte 	Scripts/OpenWorld/NeonGarageMenuTheme.cs
+: Im stehenden Wagen kannst du zu entdeckten Orten schnellreisen.	Scripts/OpenWorld/NeonGarageMenuTheme.cs
+ setzt dein Auto zurück auf die Straße.	Scripts/OpenWorld/NeonGarageMenuTheme.cs
+Kamera 	Scripts/OpenWorld/NeonGarageMenuTheme.cs
+  ·  Licht 	Scripts/OpenWorld/NeonGarageMenuTheme.cs
+Alle Tasten kannst du in den Einstellungen neu belegen.	Scripts/OpenWorld/NeonGarageMenuTheme.cs
+Fünf Crews teilen sich die Stadt. Wer die vier Bosse schlägt, darf Rafa auf dem Neon Ridge fordern.	Scripts/OpenWorld/NeonGarageMenuTheme.cs
+Hauptkommissarin Hana Berg wird mit jedem Viertel, das du gewinnst, härter.	Scripts/OpenWorld/NeonGarageMenuTheme.cs
+  /  BESTENLISTE ÖFFNEN	Scripts/OpenWorld/NeonLeaderboardDeviceView.cs
+DEINE PERSÖNLICHEN ZEITEN	Scripts/OpenWorld/NeonLeaderboardDeviceView.cs
+Rennen · 	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Runde	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Runden	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Alle Fahrzeuge & Fahrmodi	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Frühere Wertungen	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Runden, Rekorde und Platzierungen	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+VERBINDUNG PRÜFEN	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Online-Zeiten werden geladen …	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Nur deine eigenen, lokal gespeicherten Zeiten.	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Runde & Mehr-Runden-Rennen	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+1 Runde	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+3 Runden	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+5 Runden	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+10 Runden	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Übersicht · wähle Fahrzeug und Fahrmodus zum direkten Vergleich.	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Noch keine Zeit	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Online-Wertung gesperrt	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Deine nächste Runde zählt	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Zeiten werden geladen …	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Hier beginnt die nächste Bestzeit.	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Runden bleiben Training. Online-Bestzeiten benötigen unabhängige Serverphysik.	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Schließe eine gültige Runde ab. Deine bestätigte Zeit erscheint automatisch.	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Schließe eine gültige Runde ab. Deine Zeit bleibt in deinem lokalen Profil.	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Frühere Bestzeit	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Fahrzeug & Fahrmodus	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Fahrzeug oder Fahrmodus suchen …	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Jede Wertung trennt Fahrzeugmodell und Fahrmodus.	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Deine Modell-, PI- und Fahrmoduswertungen.	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Dein lokales Profil	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+So erscheint dein Name neben deinen gespeicherten Zeiten.	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Speichern	Scripts/OpenWorld/NeonLeaderboardPresentation.cs
+Profilname übernommen.	Scripts/OpenWorld/NeonLeaderboardTablet.cs
+Bitte einen gültigen Namen mit höchstens 24 Zeichen eingeben.	Scripts/OpenWorld/NeonLeaderboardTablet.cs
+Fahrzeughändler	Scripts/OpenWorld/NeonMapMarkerConfig.cs
+Hafen / Driftkai	Scripts/OpenWorld/NeonMapMarkerConfig.cs
+Deine Position	Scripts/OpenWorld/NeonMapMarkerConfig.cs
+Sonnenhöhe	Scripts/OpenWorld/NeonMapUrbanLayout.Buildings.cs
+\b(?:(?<prep>am|ans|an das|zum|vom) Gleis(?: +7)?|Gleis[ -]+7)\b	Scripts/OpenWorld/NeonMeetingPresentation.cs
+vom 	Scripts/OpenWorld/NeonMeetingPresentation.cs
+an das	Scripts/OpenWorld/NeonMeetingPresentation.cs
+zum 	Scripts/OpenWorld/NeonMeetingPresentation.cs
+Umgebung wird vorbereitet …	Scripts/OpenWorld/NeonMenuPreloader.cs
+Texturen und Fahrzeuge werden geladen …	Scripts/OpenWorld/NeonMenuPreloader.cs
+Grafik wird vorbereitet …	Scripts/OpenWorld/NeonMenuPreloader.cs
+Nachtfahrt · Leyla ist am Midnight Yard dabei	Scripts/OpenWorld/NeonNightRun.cs
+Nachtfahrt · Martin bringt den Schlusswagen zum Midnight Yard	Scripts/OpenWorld/NeonNightRun.cs
+   Nikos Fahrtenbuch · Fahrt fortsetzen	Scripts/OpenWorld/NeonNightRun.cs
+Kapitel 2 · Die vergessene Nachtfahrt	Scripts/OpenWorld/NeonNightRun.cs
+Zum R34 zurückkehren	Scripts/OpenWorld/NeonNightRun.cs
+Niko zum Neon Ridge Raceway folgen	Scripts/OpenWorld/NeonNightRun.cs
+Am Tor Leyla einladen oder Martins Spur wählen	Scripts/OpenWorld/NeonNightRun.cs
+Niko zum Westbogen folgen	Scripts/OpenWorld/NeonNightRun.cs
+Beim R34 anhalten und zweimal kurz hupen	Scripts/OpenWorld/NeonNightRun.cs
+   Am Treff zuhören	Scripts/OpenWorld/NeonNightRun.cs
+Den BMW hast du erkannt. Ich bin diesmal vor Schichtende hier. Haltet mir am Start den Platz neben dem R34 frei.	Scripts/OpenWorld/NeonNightRun.cs
+Hab Werkzeug und eine Thermoskanne im Fox. Ihr vorne, ich hinten. Heute bleibt keiner liegen.	Scripts/OpenWorld/NeonNightRun.cs
+Nikos Fahrt ist vorgemerkt · 	Scripts/OpenWorld/NeonNightRun.cs
+ zurückstellen	Scripts/OpenWorld/NeonNightRun.cs
+Am Treff zuhören	Scripts/OpenWorld/NeonNightRun.cs
+Ich bin dabei. Für die Spätschicht lassen wir am Start einen Platz frei.	Scripts/OpenWorld/NeonNightRun.cs
+Der Schlusswagen ist gepackt. Ihr fahrt voraus.	Scripts/OpenWorld/NeonNightRun.cs
+Der letzte bestätigte Abschnitt ist gesichert. Eintrag konnte gerade nicht gespeichert werden.	Scripts/OpenWorld/NeonNightRun.cs
+Hörst du das Klacken? Papas Kassettendeck. Auf dem Etikett steht nur »nach der letzten Schicht«. Fahr hinter mir, ich zeig dir das Tor.	Scripts/OpenWorld/NeonNightRun.cs
+Das Navi hat gerade keine Verbindung. Ruf mich über das Fahrtenbuch noch mal an.	Scripts/OpenWorld/NeonNightRun.cs
+Mach in Ruhe. Ich warte hier. Meld dich über das Fahrtenbuch.	Scripts/OpenWorld/NeonNightRun.cs
+Niko wartet · Zum R34 zurückkehren	Scripts/OpenWorld/NeonNightRun.cs
+Alle erzählen von der schnellen Runde. Auf dem Band hör ich vor allem Leute, die warten. Wieso hat er das aufgehoben?	Scripts/OpenWorld/NeonNightRun.cs
+Leyla hat an der Box Reifen gezählt, bis die Spätschicht Schluss hatte. Mein Vater stand dann vor ihren Fenstern in Fontanelles.	Scripts/OpenWorld/NeonNightRun.cs
+Martin hat immer gesagt, sein Fox sei zu langsam gewesen. Vielleicht ist er aus einem anderen Grund als Letzter gefahren.	Scripts/OpenWorld/NeonNightRun.cs
+Das war unsere Schichtrunde. Dein Vater hat uns in Fontanelles eingesammelt, Martin hat hinten aufgepasst. Bis auf die letzte Nacht. Frag ihn mal, wo er da war. Wessen Spur wollt ihr aufnehmen?	Scripts/OpenWorld/NeonNightRun.cs
+Hier, vor den Fenstern. Zwei kurze Hupzeichen, dann kam Leyla runter. Probier es mal.	Scripts/OpenWorld/NeonNightRun.cs
+Eine Hupe fürs Losfahren? Nee. Zweimal kurz hieß: Der Letzte ist da. Gib dem R34 das Zeichen.	Scripts/OpenWorld/NeonNightRun.cs
+Wiedersehen am Tor der Neon Ridge Raceway	Scripts/OpenWorld/NeonNightRun.cs
+Am Tor halten · Leylas BMW oder Nikos R34 aufsuchen	Scripts/OpenWorld/NeonNightRun.cs
+   Leyla zur Nachtfahrt einladen · nach Fontanelles	Scripts/OpenWorld/NeonNightRun.cs
+   Martins Schlusswagen suchen · zum Westbogen	Scripts/OpenWorld/NeonNightRun.cs
+Ich bring den BMW zum Midnight Yard. Fahrt schon mal zu den Wohnungen. Am Ende der Einfahrt hat er immer gewartet.	Scripts/OpenWorld/NeonNightRun.cs
+Dann fahren wir zu Martin. Wenn jemand weiß, was ganz am Ende auf dem Band fehlt, dann der im letzten Wagen.	Scripts/OpenWorld/NeonNightRun.cs
+Da ist die Antwort. Er hat die Runde für die Spätschicht gefahren. Leylas Name kommt als Erster ins neue Heft. Wir sehen uns am Midnight Yard.	Scripts/OpenWorld/NeonNightRun.cs
+Jetzt versteh ich, warum das Band so lange weiterläuft. Er wollte alle wieder zu Hause wissen. Martin fährt bei uns den Schlusswagen.	Scripts/OpenWorld/NeonNightRun.cs
+Bronze zählt als Abschluss bei Sprint und Drift.	Scripts/OpenWorld/NeonPauseMenu.Career.cs
+Kapitel {}/9	Scripts/OpenWorld/NeonPauseMenu.Career.cs
+{}/{} im Besitz	Scripts/OpenWorld/NeonPauseMenu.Career.cs
+Spiel starten	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Rennen	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Spiel neu starten	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Einstellungen	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Der Entwicklermodus konnte nicht geöffnet werden.	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Spiel beenden	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Vorbereitung läuft – das Spiel startet anschließend.	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Spielstandsystem ist noch nicht bereit.	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+↑ ↓  Auswählen       ENTER  Bestätigen	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+ESC  Zurück	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Hauskauf  ·  Stadtblick Immobilien auf der Weltkarte	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Villa Stadtblick  ·  Garage verfügbar	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Handy ({} neu)	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+↑ ↓  Auswählen       ENTER  Bestätigen       ESC  Fortsetzen	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+‹  Zurück	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Dein Spielstand	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Noch kein Spielstand	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Entdecke die Stadt und schließe die Rennarten ab.	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Fahrzeug	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Starte dein erstes Spiel mit 0 % Fortschritt.	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Neues Spiel starten	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Letzte gültige Sicherung	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Einstellungen gespeichert.	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Einstellungen werden vorbereitet …	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Spiel beenden?	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Dein BMW wartet auf der Stadtterrasse in Fontanelles. Startguthaben: 6.000 Credits. Fuhrpark, Guthaben, Entdeckungen und Rennfortschritt werden durch die neue Karriere ersetzt. Der bisherige Spielstand wird gesichert.	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Möchtest du Neon District verlassen und zum Desktop zurückkehren?	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Neu beginnen	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Beenden	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Du kannst jetzt starten.	Scripts/OpenWorld/NeonPauseMenu.Garage.cs
+Nutzername: 3–24 Zeichen, Buchstaben, Zahlen und Unterstrich.	Scripts/OpenWorld/NeonPauseMenu.Multiplayer.cs
+Gib dein Passwort ein.	Scripts/OpenWorld/NeonPauseMenu.Multiplayer.cs
+Gib einen gültigen Fahrernamen ein (bis zu 24 Zeichen).	Scripts/OpenWorld/NeonPauseMenu.Multiplayer.cs
+Wähle ein Passwort mit mindestens 6 Zeichen.	Scripts/OpenWorld/NeonPauseMenu.Multiplayer.cs
+Die Passwörter stimmen nicht überein.	Scripts/OpenWorld/NeonPauseMenu.Multiplayer.cs
+Firebase ist noch nicht eingerichtet. Konten sind nach der Verbindung verfügbar.	Scripts/OpenWorld/NeonPauseMenu.Multiplayer.cs
+Nutzerkonto-Backend ist noch nicht freigeschaltet.	Scripts/OpenWorld/NeonPauseMenu.Multiplayer.cs
+Firebase hat keine gültige Anmeldung bestätigt. Bitte versuche es erneut.	Scripts/OpenWorld/NeonPauseMenu.Multiplayer.cs
+Bisherige E-Mail (nur Kontoverknüpfung)	Scripts/OpenWorld/NeonPauseMenu.Multiplayer.cs
+Firebase ist noch nicht verbunden.	Scripts/OpenWorld/NeonPauseMenu.Multiplayer.cs
+TAB  Eingabefeld wechseln    ENTER  Bestätigen    ESC  Zurück	Scripts/OpenWorld/NeonPauseMenu.Multiplayer.cs
+Spiel fortsetzen	Scripts/OpenWorld/NeonPauseMenu.MultiplayerVilla.cs
+Spiel speichern	Scripts/OpenWorld/NeonPauseMenu.MultiplayerVilla.cs
+Zum Hauptmenü	Scripts/OpenWorld/NeonPauseMenu.MultiplayerVilla.cs
+Verbindung zur gemeinsamen Villa wird aufgebaut …	Scripts/OpenWorld/NeonPauseMenu.MultiplayerVilla.cs
+Die Online-Villa konnte nicht geöffnet werden. Bitte versuche es erneut.	Scripts/OpenWorld/NeonPauseMenu.MultiplayerVilla.cs
+Handy	Scripts/OpenWorld/NeonPauseMenu.Phone.cs
+Spätschicht	Scripts/OpenWorld/NeonPauseMenu.Phone.cs
+Nachrichten	Scripts/OpenWorld/NeonPauseMenu.Phone.cs
+Nachrichten ({} neu)	Scripts/OpenWorld/NeonPauseMenu.Phone.cs
+TAB  Reiter wechseln     ESC  Zurück	Scripts/OpenWorld/NeonPauseMenu.Phone.cs
+Noch keine Nachrichten	Scripts/OpenWorld/NeonPauseMenu.Phone.cs
+Ab Kapitel 	Scripts/OpenWorld/NeonPauseMenu.Phone.cs
+○  Meldet sich ab Kapitel 	Scripts/OpenWorld/NeonPauseMenu.Phone.cs
+Weltkarte ist noch nicht bereit	Scripts/OpenWorld/NeonPauseMenu.Phone.cs
+Am Start anhalten und den Wagen in Fahrtrichtung ausrichten.	Scripts/OpenWorld/NeonPauseMenu.Phone.cs
+Handy · Pausenmenü	Scripts/OpenWorld/NeonPauseMenu.Phone.cs
+Funk · Handy	Scripts/OpenWorld/NeonPauseMenu.Phone.cs
+Rennen sind im Multiplayer gerade nicht verfügbar.	Scripts/OpenWorld/NeonPauseMenu.Racing.cs
+Das Fahrzeug wird noch vorbereitet.	Scripts/OpenWorld/NeonPauseMenu.Racing.cs
+Die Fahrzeugauswahl wird noch vorbereitet.	Scripts/OpenWorld/NeonPauseMenu.Racing.cs
+Kein verfügbares Fahrzeug in der Garage.	Scripts/OpenWorld/NeonPauseMenu.Racing.cs
+Fahrzeug ist nicht mehr verfügbar.	Scripts/OpenWorld/NeonPauseMenu.Racing.cs
+Rennstart gerade nicht möglich. Bitte prüfe die laufende Session.	Scripts/OpenWorld/NeonPauseMenu.Racing.cs
+Fahrzeug oder Ausfahrt ist blockiert. Bitte Bereich freimachen.	Scripts/OpenWorld/NeonPauseMenu.Racing.cs
+Rennstrecke auswählen	Scripts/OpenWorld/NeonPauseMenu.Racing.cs
+Spielmodus auswählen	Scripts/OpenWorld/NeonPauseMenu.Racing.cs
+Bereit zum Start	Scripts/OpenWorld/NeonPauseMenu.Racing.cs
+Der Start erfolgt erst nach deiner Bestätigung.	Scripts/OpenWorld/NeonPauseMenu.Racing.cs
+↑ ↓  Auswählen     ENTER  Bestätigen     ESC  Zurück	Scripts/OpenWorld/NeonPauseMenu.Racing.cs
+Donnerstagsfahrten · ab dem Epilog	Scripts/OpenWorld/NeonPauseMenu.Thursday.cs
+Läuft	Scripts/OpenWorld/NeonPauseMenu.Thursday.cs
+{} Abschlüsse	Scripts/OpenWorld/NeonPauseMenu.Thursday.cs
+{} Cr Club-Prämie	Scripts/OpenWorld/NeonPauseMenu.Thursday.cs
+Abschlüsse {} · Bestwert {}	Scripts/OpenWorld/NeonPauseMenu.Thursday.cs
+Ergebnis wird gespeichert	Scripts/OpenWorld/NeonPauseMenu.Thursday.cs
+Ein Wettbewerb läuft bereits.	Scripts/OpenWorld/NeonPauseMenu.Thursday.cs
+Zum Startpunkt fahren und dort anhalten.	Scripts/OpenWorld/NeonPauseMenu.Thursday.cs
+Startpunkt prüfen	Scripts/OpenWorld/NeonPauseMenu.Thursday.cs
+Karte ist gerade nicht verfügbar.	Scripts/OpenWorld/NeonPauseMenu.cs
+Geistermodus an · Du bist unsichtbar und ohne Spielerkollision.	Scripts/OpenWorld/NeonPauseMenu.cs
+Geistermodus aus · Du bist sichtbar und kannst mit anderen Spielern kollidieren.	Scripts/OpenWorld/NeonPauseMenu.cs
+Zuerst den laufenden Wettbewerb beenden.	Scripts/OpenWorld/NeonPauseMenu.cs
+Das Hauptmenü konnte nicht geöffnet werden.	Scripts/OpenWorld/NeonPauseMenu.cs
+Drohnenkamera oder Welt-Streaming ist noch nicht bereit.	Scripts/OpenWorld/NeonPauseMenu.cs
+Der Startplatz in Fontanelles ist noch nicht befahrbar.	Scripts/OpenWorld/NeonPauseMenu.cs
+Der Wohnhof konnte nicht bezogen werden.	Scripts/OpenWorld/NeonPauseMenu.cs
+Der Platz neben dem BMW ist noch nicht frei.	Scripts/OpenWorld/NeonPauseMenu.cs
+Speichern ist momentan nicht verfügbar.	Scripts/OpenWorld/NeonPauseMenu.cs
+Grafik suite dependencies missing	Scripts/OpenWorld/NeonPerformanceQa.Grafik.cs
+Bremse	Scripts/OpenWorld/NeonPerformanceQa.Projection.cs
+Ostzubringer Stadt	Scripts/OpenWorld/NeonPhase5A2RegionalRoads.cs
+{} % Teilerabatt · +{} % Cr bei Zeitrennen und Drift	Scripts/OpenWorld/NeonPlayerPropertyCatalog.cs
+{} % Rabatt auf Tuning-Teile · {} zusätzliche Stellplätze	Scripts/OpenWorld/NeonPlayerPropertyCatalog.cs
+Neon Ridge · Runde	Scripts/OpenWorld/NeonRaceLeaderboard.cs
+Neon Ridge · Rennen / 1 Runde	Scripts/OpenWorld/NeonRaceLeaderboard.cs
+Neon Ridge · Rennen / 3 Runden	Scripts/OpenWorld/NeonRaceLeaderboard.cs
+Neon Ridge · Rennen / 5 Runden	Scripts/OpenWorld/NeonRaceLeaderboard.cs
+Neon Ridge · Rennen / 10 Runden	Scripts/OpenWorld/NeonRaceLeaderboard.cs
+Neon Ring · Runde	Scripts/OpenWorld/NeonRaceLeaderboard.cs
+Suzuka · Runde	Scripts/OpenWorld/NeonRaceLeaderboard.cs
+Grand-Prix-Kurs und flüssige Waldpassagen	Scripts/OpenWorld/NeonRaceMenuUI.cs
+Technischer Rundkurs mit legendärer Acht	Scripts/OpenWorld/NeonRaceMenuUI.cs
+Abwechslungsreicher Kurs durch die Hügellandschaft	Scripts/OpenWorld/NeonRaceMenuUI.cs
+Gelb: Start / Ziel   ·   Streckenverlauf maßstabsgetreu	Scripts/OpenWorld/NeonRaceMenuUI.cs
+WAS MÖCHTEST DU TUN?	Scripts/OpenWorld/NeonRaceMenuUI.cs
+Fahre um deine beste gültige Runde.	Scripts/OpenWorld/NeonRaceMenuUI.cs
+Erkunde die Strecke ohne Zeitdruck.	Scripts/OpenWorld/NeonRaceMenuUI.cs
+Menü schließen und ohne Rennstart weiterfahren.	Scripts/OpenWorld/NeonRaceMenuUI.cs
+↑ / ↓ AUSWÄHLEN    ·    ENTER BESTÄTIGEN    ·    ESC SCHLIESSEN	Scripts/OpenWorld/NeonRaceMenuUI.cs
+{} Cr im Ziel · +{} Cr bei Bestzeit	Scripts/OpenWorld/NeonRaceMenuUI.cs
+Training · Online-Bestzeiten benötigen einen Serverphysik-Nachweis.	Scripts/OpenWorld/NeonRankedClient.cs
+Noch keine serverseitig bestätigte Zeit für diese Auswahl.	Scripts/OpenWorld/NeonRankedClient.cs
+Serverphysik bestätigt · automatische Aktualisierung	Scripts/OpenWorld/NeonRankedClient.cs
+Online-Liste gerade nicht erreichbar.	Scripts/OpenWorld/NeonRankedClient.cs
+Online bestätigt: 	Scripts/OpenWorld/NeonRankedClient.cs
+ · kein Online-Bestenlisteneintrag	Scripts/OpenWorld/NeonRankedClient.cs
+Hier ist keine befahrbare Straße. Bitte näher an die Fahrbahn klicken.	Scripts/OpenWorld/NeonRoadFastTravel.cs
+Dieser Ort liegt außerhalb der 7 × 7 km Spielwelt.	Scripts/OpenWorld/NeonRoadFastTravel.cs
+Hier liegen Straßen übereinander. Unten oder Oben wählen.	Scripts/OpenWorld/NeonRoadFastTravel.cs
+Autobahn	Scripts/OpenWorld/NeonRoadFastTravel.cs
+Auf- / Abfahrt	Scripts/OpenWorld/NeonRoadFastTravel.cs
+Der Entwickler-Spielstand konnte nicht gelesen werden.	Scripts/OpenWorld/NeonSaveSystem.Developer.cs
+Für eine neue Karriere zuerst ins Hauptmenü zurückkehren.	Scripts/OpenWorld/NeonSaveSystem.Menu.cs
+Neustart konnte nicht vorbereitet werden.	Scripts/OpenWorld/NeonSaveSystem.Menu.cs
+Neues Spiel vorbereitet	Scripts/OpenWorld/NeonSaveSystem.Menu.cs
+Zuerst Tuning bestätigen oder abbrechen	Scripts/OpenWorld/NeonSaveSystem.cs
+Zum Speichern sicher im Haus oder Fahrzeug stehen	Scripts/OpenWorld/NeonSaveSystem.cs
+Zum Speichern sicher anhalten	Scripts/OpenWorld/NeonSaveSystem.cs
+Zum Speichern Hebebühne absenken	Scripts/OpenWorld/NeonSaveSystem.cs
+Speichern in Testsitzung deaktiviert	Scripts/OpenWorld/NeonSaveSystem.cs
+Spiel gespeichert · Sicherer Standort	Scripts/OpenWorld/NeonSaveSystem.cs
+Spiel gespeichert	Scripts/OpenWorld/NeonSaveSystem.cs
+Speichern fehlgeschlagen: 	Scripts/OpenWorld/NeonSaveSystem.cs
+Im Drohnenmodus wird nicht gespeichert	Scripts/OpenWorld/NeonSaveSystem.cs
+Während eines Standortwechsels kann nicht gespeichert werden	Scripts/OpenWorld/NeonSaveSystem.cs
+Spielstand noch nicht bereit	Scripts/OpenWorld/NeonSaveSystem.cs
+Teilekauf im lokalen Fahrspiel verfügbar.	Scripts/OpenWorld/NeonSaveSystem.cs
+Teilekauf nur in der Werkstatt verfügbar.	Scripts/OpenWorld/NeonSaveSystem.cs
+Teilekauf für dieses Fahrzeug nicht verfügbar.	Scripts/OpenWorld/NeonSaveSystem.cs
+Teilekauf konnte nicht gespeichert werden.	Scripts/OpenWorld/NeonSaveSystem.cs
+Kauf nur am Ausstellungsfahrzeug oder beim Händler.	Scripts/OpenWorld/NeonSaveSystem.cs
+Dieses Fahrzeug ist zurzeit nicht lieferbar.	Scripts/OpenWorld/NeonSaveSystem.cs
+Schlüssel übernommen · In deiner Garage am Tablet verfügbar.	Scripts/OpenWorld/NeonSaveSystem.cs
+Der Verkauf ist nur am Fahrzeug in deiner Garage möglich.	Scripts/OpenWorld/NeonSaveSystem.cs
+Verkauf konnte nicht gespeichert werden.	Scripts/OpenWorld/NeonSaveSystem.cs
+Lea erwartet dich am Vorplatz der Villa Stadtblick.	Scripts/OpenWorld/NeonSaveSystem.cs
+Dieses Haus gehört dir bereits.	Scripts/OpenWorld/NeonSaveSystem.cs
+Der Kaufvertrag konnte nicht gespeichert werden.	Scripts/OpenWorld/NeonSaveSystem.cs
+Schlüssel übernommen · 	Scripts/OpenWorld/NeonSaveSystem.cs
+ gehört dir.	Scripts/OpenWorld/NeonSaveSystem.cs
+Laden in Testsitzung deaktiviert	Scripts/OpenWorld/NeonSaveSystem.cs
+Kein gültiger Spielstand verfügbar	Scripts/OpenWorld/NeonSaveSystem.cs
+Beende zuerst die laufende Probefahrt.	Scripts/OpenWorld/NeonSaveSystem.cs
+Ungültiger Spielstand	Scripts/OpenWorld/NeonSaveSystem.cs
+Laden fehlgeschlagen: 	Scripts/OpenWorld/NeonSaveSystem.cs
+Gespeicherter Standort wird geladen …	Scripts/OpenWorld/NeonSavedPositionRestore.cs
+Standort nicht sicher – Rückkehr wird geladen …	Scripts/OpenWorld/NeonSavedPositionRestore.cs
+Osttor · Die alte Schicht hat einen Namen	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+Tor Ost · Mira hat die Streckenhinweise	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+Tor Ost · Niko meldet sich wegen der Kassette	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+   Kapitel 4 · Seite B am Midnight Yard	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+Niko hat einen Abspieler aufgetrieben. Wir sind noch auf dem Südplatz am Midnight Yard. Er wartet mit Seite B auf dich.   [	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+   Seite B · Südlicher Parkplatz am Midnight Yard	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+   Mit Niko über Seite B sprechen	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+Das ist die Rückseite von Seite A. Ich hab das Band so oft umgedreht und nie auf Wiedergabe gedrückt. Komm, hör mit mir hin.	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+Steig aus und geh zu Nikos Kassettenrekorder.	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+Geh zum Kassettenrekorder bei der Zieltafel.	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+Martin war in der letzten Nacht bei seiner Frau im Krankenhaus? Leyla erzählt seit Jahren was anderes.	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+Ich besuch Papa sonntags im Heim. Er weiß meistens nicht mehr, wer ich bin. Aber er fragt jedes Mal, ob Donnerstag ist.	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+Am Osttor hat er auf seine Kollegen gewartet. Für die Gruppe reicht der Streckenhinweis. Den Rest kann Niko behalten.	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+   Niko die Kassette zurückgeben	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+   Mira den Streckenhinweis mitgeben	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+Gib Niko die Kassette zurück oder gib Mira den Streckenhinweis für die Gruppe.	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+Ich gebe nur die Tornummer und die Zeit weiter. Wenn der alte Pförtner antwortet, melde ich mich zuerst bei dir.	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+Danke. Das Band bleibt bei mir. Zum Osttor fahr ich beim nächsten Mal selbst. Ich sag dir vorher Bescheid.	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+Der Eintrag ließ sich gerade nicht speichern. Versuche es gleich noch einmal.	Scripts/OpenWorld/NeonSceneAwakens.EastGate.cs
+   Die Spur zum Osttor vertagen	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+ zum Osttor fahren	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Steig in deinen Wagen und gib 	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+ das Startzeichen.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+ wartet auf dem südlichen Parkplatz am Midnight Yard	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Mein Polo hat noch die Kleber von der Spätschicht. Ich kenn die Einfahrt. Komm, ich zeig sie dir.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Seit Papa nicht mehr fährt, liegt das Band im Handschuhfach vom R34. Ich hab es nie rausgenommen.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+ wartet · Zum Begleitwagen zurückkehren	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+ · In Sichtweite bleiben	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Da vorne ist die alte Schichtablage. Park hier und komm rüber.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Ich hab früher hinten im Polo geschlafen. Mama durfte am Tor erst raus, wenn jemand ihre Schicht übernommen hatte.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Neben »Ost« steht noch eine Zahl. Ich hab sie dir auf die Rückseite der Kopie geschrieben.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Damals dachte ich, das Warten sei Zeitverschwendung. Heute bin ich froh, dass jemand gewartet hat.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Papa hatte die Angewohnheit, den Motor auszumachen, bevor er was Wichtiges sagte. Auf Seite B hörst du das.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Das kurze Klicken am Ende ist sein Schlüsselbund. Ich hab ihn als Kind immer daran erkannt.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Ich bin am Vorplatz. Die Ablage steht links vom Glaseingang. Ich hab sie für euch freigehalten.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+   Zum Osttor zurückkehren	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+   Zur Schichtablage zurückkehren	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Die erste Antwort landet bei mir. Die Namen bleiben bei der Gruppe.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Niko hat die Liste bei sich. Wenn jemand von damals auftaucht, kann er selbst entscheiden, ob er sprechen will.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+   Schichtbuch öffnen	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Steig aus und geh zur alten Schichtablage am Eingang.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Hier steht Mamas Unterschrift. Schau auf die letzte Zeile. Wir könnten die alte Schicht wieder zusammenrufen.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Er hat die Uhrzeit durchgestrichen und die Namen stehen lassen. Vielleicht wartet längst jemand darauf, dass wir fragen.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+   Namen für die alte Schicht hinterlegen	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+   Die Namen vorerst bei uns behalten	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Entscheide am Schichtbuch oder sprich mit 	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Ich ruf die alte Schicht an. Heute wollte ich nur sehen, ob uns jemand die Tür aufmacht.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Dann bleiben sie bei uns. Die nächste Einladung kommt von mir. Diesmal darf jeder selbst entscheiden, ob er fährt.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Der Eintrag konnte gerade nicht gespeichert werden. Versuch es bitte noch einmal.	Scripts/OpenWorld/NeonSceneAwakens.EastGateDrive.cs
+Ein Platz in der Szene	Scripts/OpenWorld/NeonSceneAwakens.cs
+Spuren der Vergangenheit	Scripts/OpenWorld/NeonSceneAwakens.cs
+Kapitel 3 · 	Scripts/OpenWorld/NeonSceneAwakens.cs
+ zum nächsten Halt folgen	Scripts/OpenWorld/NeonSceneAwakens.cs
+Kapitel 4 · Seite B	Scripts/OpenWorld/NeonSceneAwakens.cs
+Zu Fuß Nikos Kassette abspielen	Scripts/OpenWorld/NeonSceneAwakens.cs
+Niko die Kassette zurückgeben oder Mira den Hinweis geben	Scripts/OpenWorld/NeonSceneAwakens.cs
+Kapitel 4 · Das Schichtbuch	Scripts/OpenWorld/NeonSceneAwakens.cs
+ zum Osttor folgen	Scripts/OpenWorld/NeonSceneAwakens.cs
+Über die Namen im Schichtbuch entscheiden	Scripts/OpenWorld/NeonSceneAwakens.cs
+Am Osttor das Schichtbuch öffnen	Scripts/OpenWorld/NeonSceneAwakens.cs
+ auf dem südlichen Parkplatz am Midnight Yard treffen	Scripts/OpenWorld/NeonSceneAwakens.cs
+Niko auf dem südlichen Parkplatz am Midnight Yard treffen	Scripts/OpenWorld/NeonSceneAwakens.cs
+Leyla hat den Platz neben dem R34 freigehalten. Heute Abend, Midnight Yard. Bring den BMW mit.   [	Scripts/OpenWorld/NeonSceneAwakens.cs
+Martin hat schon Kaffee im Fox. Heute Abend, Midnight Yard. Ich stell dich den anderen vor.   [	Scripts/OpenWorld/NeonSceneAwakens.cs
+Bleib kurz hier. Das Klacken vom Band – ich probier die alte Klappe.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Die Wagen stehen bereit. Steig ein und gib von deinem Auto aus das Startzeichen.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Deinen Namen auf die Mitfahrliste setzen	Scripts/OpenWorld/NeonSceneAwakens.cs
+Den Meldekasten mit Niko öffnen	Scripts/OpenWorld/NeonSceneAwakens.cs
+Die Ankunft bei Mira melden	Scripts/OpenWorld/NeonSceneAwakens.cs
+Mit Niko der Bandspur folgen	Scripts/OpenWorld/NeonSceneAwakens.cs
+Spätschicht-Aushang · Niko wartet	Scripts/OpenWorld/NeonSceneAwakens.cs
+Spätschicht-Aushang · Beim Yaris halten	Scripts/OpenWorld/NeonSceneAwakens.cs
+Schichtrunde · Bei der Zieltafel halten	Scripts/OpenWorld/NeonSceneAwakens.cs
+Niko geht um den Skyline · Den Meldekasten freihalten	Scripts/OpenWorld/NeonSceneAwakens.cs
+   ·   Zur Lichtprobe die Bremse lösen und kurz antippen	Scripts/OpenWorld/NeonSceneAwakens.cs
+Beide Rücklichter kommen sofort. Falls du die Bremsbalance abstimmst: immer nur einen Schritt. So merkst du, was sich ändert.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Der Eintrag ließ sich gerade nicht speichern. Der letzte bestätigte Abschnitt ist gesichert.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Mir fehlt gerade die Strecke im Navi. Ruf mich über das Fahrtenbuch noch einmal an.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Der Yaris gehört eigentlich meiner Mutter. Mira meint, ich darf vorne fahren. Bleibst du hinter mir?	Scripts/OpenWorld/NeonSceneAwakens.cs
+Hör mal hinter den beiden Hupen. Das Klappern ist kein Motor. Papa hat das Fenster runtergekurbelt, um es aufzunehmen.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Du hast mir den Platz am Start freigehalten. Heute hältst du meine Gruppe zusammen. An der Kontrolle unter fünfundzwanzig.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Martin hat deinen Namen auf meine Liste gesetzt. Fahr hinter mir. Die Kontrolle nehmen wir gemeinsam, unter fünfundzwanzig.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Ich halte dir den Platz am Midnight Yard frei.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Ich halte den letzten Standort im Fahrtenbuch fest. Ruf durch, wenn du wieder mitfährst.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Stempel sitzt. Genau so. Wer hinten fährt, sieht unsere Rücklichter noch.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Zeitkontrolle · Bei Leyla auf unter 25 km/h abbremsen	Scripts/OpenWorld/NeonSceneAwakens.cs
+Da ist unser Posten. Komm in Sichtweite und nimm das Tempo raus.	Scripts/OpenWorld/NeonSceneAwakens.cs
+ wartet · Zum Konvoi zurückkehren	Scripts/OpenWorld/NeonSceneAwakens.cs
+Den Yaris bis zur Mitfahrliste begleiten	Scripts/OpenWorld/NeonSceneAwakens.cs
+Mit dem R34 zum alten Meldeposten	Scripts/OpenWorld/NeonSceneAwakens.cs
+Leylas BMW bis zur Zeitkontrolle begleiten	Scripts/OpenWorld/NeonSceneAwakens.cs
+Der Aushang hat mal die Schichten zusammengebracht. Jona, rück ein Stück. Unten ist noch Platz für einen Namen.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Genau das Klackern. Schau mal im Kasten unter dem Emailledeckel. Ich zeichne es auf.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Wir sind zusammen angekommen. Mira hat das Fahrtenbuch. Der letzte Eintrag gehört dir.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Jona kommt direkt vom Paketdienst. Letztes Mal stand er draußen vor dem Zaun. Heute gehört die erste Reihe ihm.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Danke, dass du hinter mir bleibst. Ich dachte, ich müsste erst ein schnelleres Auto haben.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Im Stadtarchiv nennen sie das einen Meldeposten. Da hing der Schlüssel für den Nachtpförtner. Hör noch mal hin.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Auf Seite B steht seine Handschrift. Ich dachte, das wäre unsere Hausnummer. Das ist eine Tornummer.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Der Schlusswagen ist da. Wenn eure Bremslichter kurz aufblitzen, weiß ich, dass der Hintermann auch durch ist.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Die Masse am Rücklicht vom Fox sitzt wieder. Vom Schlusswagen aus sehe ich, ob alle durch die Kurve sind.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Die Liste hat früher nur Ankunftszeiten gezählt. Heute schreibe ich die Namen daneben.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Neben deiner Unterschrift ist noch die alte Durchschrift. Da steht »Meldeposten 7«. Niko, war das nicht auf deinem Band?	Scripts/OpenWorld/NeonSceneAwakens.cs
+»Seite B, Tor Ost, Schlüssel beim Letzten.« Das ist Papas Schrift. Mira, nimm das mit auf. Die Rückseite hören wir zusammen.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Leyla hat deinen Namen als Streckenpatin eingetragen. Die nächste Schicht vertraut uns den Schlüssel an. Die Kassette bleibt bei Niko.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Martin überlässt dir das Fahrtenbuch vom Schlusswagen. Zum Schlüssel am Osttor hören wir erst Niko. Heute fahren alle nach Hause.	Scripts/OpenWorld/NeonSceneAwakens.cs
+Werkhof Stellflächen	Scripts/OpenWorld/NeonSceneMeeting.cs
+Stahlfuß	Scripts/OpenWorld/NeonSceneMeeting.cs
+SPÄTSCHICHT	Scripts/OpenWorld/NeonSceneMeeting.cs
+SEITE B\nPFÖRTNER · TOR OST	Scripts/OpenWorld/NeonSceneMeeting.cs
+Rekordergehäuse	Scripts/OpenWorld/NeonSceneMeeting.cs
+Street seating and waste bin	Scripts/OpenWorld/NeonShowcaseDistrict.cs
+Waste bin recess	Scripts/OpenWorld/NeonShowcaseDistrict.cs
+ENTER   Überspringen	Scripts/OpenWorld/NeonStartIntro.cs
+Beim ersten Start läuft das Intro einmal ganz. Danach kannst du es überspringen.	Scripts/OpenWorld/NeonStartIntro.cs
+ENTER DRÜCKEN	Scripts/OpenWorld/NeonStartIntro.cs
+Umgebung wird geladen …	Scripts/OpenWorld/NeonStartIntro.cs
+Vegetation wird vorbereitet …	Scripts/OpenWorld/NeonStartIntro.cs
+Der gespeicherte Garagentorzustand konnte nicht sicher hergestellt werden.	Scripts/OpenWorld/NeonStartMenu.cs
+Das Grundstück in Fontanelles konnte nicht sicher geladen werden.	Scripts/OpenWorld/NeonStartMenu.cs
+Das Haus konnte nicht sicher geöffnet werden.	Scripts/OpenWorld/NeonStartMenu.cs
+Der gespeicherte Villa- oder Garagenzustand konnte nicht sicher geladen werden.	Scripts/OpenWorld/NeonStartMenu.cs
+Die Entwicklergarage konnte nicht geöffnet werden.	Scripts/OpenWorld/NeonStartMenu.cs
+{} Runden · 	Scripts/OpenWorld/NeonThursdayData.cs
+Startplatz prüfen und den Wagen in Fahrtrichtung ausrichten.	Scripts/OpenWorld/NeonThursdayRuns.cs
+Lauf beendet · Ziel nicht erreicht	Scripts/OpenWorld/NeonThursdayRuns.cs
+Frontstoßstange / Frontlippe	Scripts/OpenWorld/NeonTuningProfile.cs
+Heckstoßstange / Diffusor	Scripts/OpenWorld/NeonTuningProfile.cs
+Spoiler / Heckflügel	Scripts/OpenWorld/NeonTuningProfile.cs
+Felgen	Scripts/OpenWorld/NeonTuningProfile.cs
+Felgengröße	Scripts/OpenWorld/NeonTuningProfile.cs
+Bremssättel	Scripts/OpenWorld/NeonTuningProfile.cs
+Lackoberfläche	Scripts/OpenWorld/NeonTuningProfile.cs
+Scheibentönung	Scripts/OpenWorld/NeonTuningProfile.cs
+Getriebe	Scripts/OpenWorld/NeonTuningProfile.cs
+Reifen	Scripts/OpenWorld/NeonTuningProfile.cs
+Ladeluftkühlung	Scripts/OpenWorld/NeonTuningProfile.cs
+Motorkühlung	Scripts/OpenWorld/NeonTuningProfile.cs
+Dämpfer	Scripts/OpenWorld/NeonTuningProfile.cs
+Zündung	Scripts/OpenWorld/NeonTuningProfile.cs
+Leicht getönt	Scripts/OpenWorld/NeonTuningProfile.cs
+Dunkel getönt	Scripts/OpenWorld/NeonTuningProfile.cs
+Grün	Scripts/OpenWorld/NeonTuningProfile.cs
+Kein kompatibles Teil oder keine unterstützte Funktion vorhanden	Scripts/OpenWorld/NeonTuningProfile.cs
+Motorabstimmung als Teil des Gesamt-Builds	Scripts/OpenWorld/NeonTuningProfile.cs
+Aufladung; bei Saugmotoren einschließlich Umbau	Scripts/OpenWorld/NeonTuningProfile.cs
+Riemengetriebene Aufladung mit mehr Drehmoment bei niedriger Drehzahl	Scripts/OpenWorld/NeonTuningProfile.cs
+Motorsteuerung und Abstimmung	Scripts/OpenWorld/NeonTuningProfile.cs
+Längere Übersetzung der höheren Gänge für mehr Vmax	Scripts/OpenWorld/NeonTuningProfile.cs
+Federhärte +15 % je Stufe	Scripts/OpenWorld/NeonTuningProfile.cs
+Mehr Zug- und Druckstufendämpfung bremst das Ein- und Ausfedern. Je Stufe steigt die Dämpfung um 15 %.	Scripts/OpenWorld/NeonTuningProfile.cs
+Steifere Stabilisatoren mindern die Seitenneigung in Kurven. Je Stufe steigt die Stabilisatorrate um 15 %.	Scripts/OpenWorld/NeonTuningProfile.cs
+Standard −8 cm · einstellbar von Serienhöhe bis −10 cm	Scripts/OpenWorld/NeonTuningProfile.cs
+Auspuffanlage für den gewählten Motor-Build	Scripts/OpenWorld/NeonTuningProfile.cs
+Ansaugung für höheren Luftdurchsatz	Scripts/OpenWorld/NeonTuningProfile.cs
+Kraftstoffversorgung für höhere Leistung	Scripts/OpenWorld/NeonTuningProfile.cs
+Kühlung der verdichteten Ansaugluft	Scripts/OpenWorld/NeonTuningProfile.cs
+Verstärkte Motorinnereien für hohe Leistung	Scripts/OpenWorld/NeonTuningProfile.cs
+Motorkühlung für den Gesamt-Build	Scripts/OpenWorld/NeonTuningProfile.cs
+Beleuchtung unter dem Fahrzeug	Scripts/OpenWorld/NeonTuningProfile.cs
+Live-Vorschau · erst beim Bestätigen gespeichert	Scripts/OpenWorld/NeonTuningProfile.cs
+Motor nur im Stand schalten	Scripts/OpenWorld/NeonTwoCarCockpitControls.cs
+Karte gerade nicht verfügbar	Scripts/OpenWorld/NeonTwoCarCockpitControls.cs
+Cockpit schließen	Scripts/OpenWorld/NeonTwoCarCockpitControls.cs
+Licht: an	Scripts/OpenWorld/NeonTwoCarCockpitControls.cs
+Licht: aus	Scripts/OpenWorld/NeonTwoCarCockpitControls.cs
+Weltkarte öffnen	Scripts/OpenWorld/NeonTwoCarCockpitControls.cs
+Markierungen am Bildschirm und Schalter sind ebenfalls anklickbar.	Scripts/OpenWorld/NeonTwoCarCockpitControls.cs
+Der Bildschirm ist ebenfalls anklickbar.	Scripts/OpenWorld/NeonTwoCarCockpitControls.cs
+Licht	Scripts/OpenWorld/NeonTwoCarCockpitControls.cs
+Gebrauchtwagen · Klasse 	Scripts/OpenWorld/NeonUsedCarMarket.cs
+Die Grasgrafik konnte nicht vorbereitet werden: 	Scripts/OpenWorld/NeonVegetationWarmup.cs
+ · Bereit	Scripts/OpenWorld/NeonVehicleClassRecommendation.cs
+ · Dein Wagen: {} · Upgrade ratsam	Scripts/OpenWorld/NeonVehicleClassRecommendation.cs
+ · Dein Wagen: {} · deutlich darunter	Scripts/OpenWorld/NeonVehicleClassRecommendation.cs
+Fahrzeugangebot nicht mehr verfügbar.	Scripts/OpenWorld/NeonVehicleTrade.cs
+Dein letztes Fahrzeug kannst du nicht verkaufen.	Scripts/OpenWorld/NeonVehicleTrade.cs
+Wähle zuerst ein anderes eigenes Fahrzeug zum Fahren aus.	Scripts/OpenWorld/NeonVehicleTrade.cs
+Für dieses Fahrzeug liegt kein Ankaufspreis vor.	Scripts/OpenWorld/NeonVehicleTrade.cs
+Sammlung · am Tablet verfügbar	Scripts/OpenWorld/NeonVillaGarageStorage.cs
+Türbereich belegt · bitte freihalten	Scripts/OpenWorld/NeonVillaPedestrianAccess.cs
+Zuerst die Hebebühne absenken	Scripts/OpenWorld/NeonVillaPedestrianAccess.cs
+Haustür nicht verfügbar	Scripts/OpenWorld/NeonVillaPedestrianAccess.cs
+Übergang unterbrochen · Zielbereich freihalten	Scripts/OpenWorld/NeonVillaPedestrianAccess.cs
+Fahrzeug bleibt am bisherigen Ort; Garagenauswahl bei getrenntem Standort gesperrt	Scripts/OpenWorld/NeonVillaPedestrianAccess.cs
+Die Online-Villa ist noch nicht mit der Firebase-Datenbank verbunden.	Scripts/OpenWorld/NeonVillaPresence.cs
+Villa Stadtblick konnte nicht geladen werden.	Scripts/OpenWorld/NeonVillaPresence.cs
+Firebase verweigert den Zugriff auf die Online-Villa. Prüfe die Datenbankregeln.	Scripts/OpenWorld/NeonVillaPresence.cs
+Die konfigurierte Firebase-Datenbank ist nicht verfügbar.	Scripts/OpenWorld/NeonVillaPresence.cs
+Verbindung zur Online-Villa fehlgeschlagen. Bitte versuche es erneut.	Scripts/OpenWorld/NeonVillaPresence.cs
+LaFerrari abgelehnt · Fahrzeug wechseln	Scripts/OpenWorld/NeonVillaPresence.cs
+Online-Auto · 	Scripts/OpenWorld/NeonVillaRemotePlayer.cs
+Fahrzeug nicht verfügbar	Scripts/OpenWorld/NeonVillaTablet.cs
+Ausfahrt nicht möglich	Scripts/OpenWorld/NeonVillaTablet.cs
+ – Fahrzeugsammlung öffnen	Scripts/OpenWorld/NeonVillaTablet.cs
+Garagentor öffnet …	Scripts/OpenWorld/NeonVillaTablet.cs
+Deine Fahrzeugsammlung wird vorbereitet	Scripts/OpenWorld/NeonVillaTabletPresentation.cs
+Fahrzeuge der Multiplayer-Flotte  ·  Villa Stadtblick	Scripts/OpenWorld/NeonVillaTabletPresentation.cs
+Fahrzeuge im Besitz  ·  	Scripts/OpenWorld/NeonVillaTabletPresentation.cs
+ESC  Schließen	Scripts/OpenWorld/NeonVillaTabletPresentation.cs
+Keine Fahrzeuge verfügbar.	Scripts/OpenWorld/NeonVillaTabletPresentation.cs
+Dieses Fahrzeug fahren   ›	Scripts/OpenWorld/NeonVillaTabletPresentation.cs
+ESC  Zurück / Schließen	Scripts/OpenWorld/NeonVillaTabletPresentation.cs
+BEREIT FÜR DIE STRASSE	Scripts/OpenWorld/NeonVillaTabletPresentation.cs
+Mit diesem Fahrzeug zur gemeinsamen Ausfahrt starten?	Scripts/OpenWorld/NeonVillaTabletPresentation.cs
+Möchtest du dieses Fahrzeug wirklich fahren?	Scripts/OpenWorld/NeonVillaTabletPresentation.cs
+Das Tor öffnet sich. Draußen siehst du die Autos der anderen Spieler.	Scripts/OpenWorld/NeonVillaTabletPresentation.cs
+Nach der Bestätigung öffnet das Tor. Du startest draußen mit deinem Fahrzeug.	Scripts/OpenWorld/NeonVillaTabletPresentation.cs
+Bestätigen & fahren	Scripts/OpenWorld/NeonVillaTabletPresentation.cs
+Frontstoßstange	Scripts/OpenWorld/NeonVisualParts.cs
+Felgen Vorderachse	Scripts/OpenWorld/NeonVisualParts.cs
+Felgen Hinterachse	Scripts/OpenWorld/NeonVisualParts.cs
+Kotflügel / Bodykit	Scripts/OpenWorld/NeonVisualParts.cs
+Heckstoßstange	Scripts/OpenWorld/NeonVisualParts.cs
+Rückleuchten	Scripts/OpenWorld/NeonVisualParts.cs
+Felgen Vorderachse · beide Räder	Scripts/OpenWorld/NeonVisualParts.cs
+Felgen Hinterachse · beide Räder	Scripts/OpenWorld/NeonVisualParts.cs
+Kotflügel links / Bodykit	Scripts/OpenWorld/NeonVisualParts.cs
+Kotflügel rechts / Bodykit	Scripts/OpenWorld/NeonVisualParts.cs
+Originalteil des Fahrzeugs. Abbrechen stellt den eingebauten Zustand vollständig wieder her.	Scripts/OpenWorld/NeonVisualTuning.cs
+Filter und Luftführung bestimmen den Durchsatz vor der Ansaugbrücke.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Kurze Ansaugführung	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Kühlsystem	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Der Ladeluftkühler schafft Reserven für verdichtete Ansaugluft.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Ladeluftkühler 26 × 6	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Ladeluftkühler 31 × 8	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Ladeluftkühler 31 × 10	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Ladeluftkühler 34 × 10	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Ansaugbrücke	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Die Ansaugbrücke verteilt Luft auf die Zylinder. Größere Drosselklappen ändern den Durchsatz.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Nachrüst-Ansaugbrücke	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Große Drosselklappe	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Extragroße Drosselklappe	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Pumpe, Einspritzung und Kraftstoffleiste versorgen den Motor bei höherer Last.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Nachrüst-Kraftstoffpumpe	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Eigenständiges Kraftstoffsystem	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Turbo und Kompressor sind alternative Einbauten. Die Auswahl verändert den Drehmomentaufbau.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Kabel und Masseverbindungen stabilisieren die elektrische Versorgung unter Last.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Nachrüst-Verkabelung	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Mehrfachfunken ändern den Drehmomentaufbau, besonders bei niedriger Drehzahl.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Mehrfachfunken-Zündanlage	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Hochleistungs-Mehrfachfunkenzündung	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Renn-Mehrfachfunkenzündung	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Die Motorsteuerung stimmt Einspritzung und Zündzeitpunkt auf die Einbauten ab.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Plug-and-Play-Steuergerät	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Eigenständiges Steuergerät	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Die Blockabstimmung erhöht das nutzbare Drehmoment über das Drehzahlband innerhalb der fahrzeugspezifischen Ausbaugrenze.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Block mit Laufbuchsen v3	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Bearbeiteter Block mit Laufbuchsen v4	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Ventilöffnungszeiten und Hub verändern den Verlauf der Leistung bei höheren Drehzahlen.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Elite.5 · 240 Ein / 211 Aus	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Elite.4 · 243 Ein / 283 Aus	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Elite.3 · 263 Ein / 310 Aus	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Elite.2 · 308 Ein / 277 Aus	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Elite.1 · 312 Ein / 283 Aus	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Bearbeitete Kanäle verbessern den Gaswechsel und erweitern das nutzbare Drehmomentband.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Auspuffkrümmer	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Rohrführung und Sammler verändern die Abgasströmung direkt am Motor.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Gleichlanger Krümmer · EL	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Ungleichlanger Krümmer · UEL	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Rennkrümmer	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Titankrümmer	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Die Abgasanlage hinter dem Krümmer verändert den Durchsatz bei hoher Last.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Rennabgasanlage mit Kat	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Ohne Kat und Resonator	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Kupplung	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Die Kupplung bestimmt die Schaltpause. Die Getriebeabstimmung von Neon District ist separat einstellbar.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Kupplung · 0,40 s	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Kupplung · 0,30 s	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Kupplung · 0,20 s	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Kupplung · 0,10 s	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Kupplung · 0,05 s	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Zeit-Nitro füllt sich mit der Zeit. Aktions-Nitro gewinnt Ladung durch Driften zurück.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Zeit-Nitro · 5 lb	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Zeit-Nitro · 10 lb	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Zeit-Nitro · 15 lb	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Das verbaute Fahrwerk verändert Federung und Dämpfung. Die Feinabstimmung wirkt auf dem gewählten Kit.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Das Sperrdifferenzial verteilt Drehmoment zwischen den angetriebenen Rädern.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Grip-Reifen erhöhen die Seitenhaftung. Drift-Reifen lassen sich leichter quer stellen.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Scheiben und Beläge erhöhen die Bremskraft. Die Stärke lässt sich separat feinabstimmen.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Das Handbrems-Kit bestimmt das verfügbare Bremsmoment an der Hinterachse.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Halb einstellbare Handbremse	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Voll einstellbare Handbremse	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Ein steiferes Kit senkt die Wankneigung. Der vorhandene Regler bestimmt die Feinabstimmung.	Scripts/OpenWorld/NeonWorkshopCatalog.cs
+Nachricht	Scripts/OpenWorld/NeonWorldAmbience.cs
+Hügelpass	Scripts/OpenWorld/NeonWorldAmbience.cs
+Welt wird vorbereitet …	Scripts/OpenWorld/NeonWorldLoading.cs
+Bevölkerung wird vorbereitet …	Scripts/OpenWorld/NeonWorldLoading.cs
+Verkehr wird vorbereitet …	Scripts/OpenWorld/NeonWorldLoading.cs
+Darstellung wird vorbereitet …	Scripts/OpenWorld/NeonWorldLoading.cs
+Stadt, Fahrzeuge und Wetter …	Scripts/OpenWorld/NeonWorldLoading.cs
+Letzte Ansicht wird geprüft …	Scripts/OpenWorld/NeonWorldLoading.cs
+Die Umgebung konnte nicht vollständig geladen werden. Bitte erneut versuchen.	Scripts/OpenWorld/NeonWorldLoading.cs
+Spielstand wird geladen …	Scripts/OpenWorld/NeonWorldLoading.cs
+Dein Spielerhaus mit direktem Zugang zur Garage.	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Zweites Spielerhaus mit Aquarium und eigener Garage.	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Besichtigung und Hauskauf bei Lea am Vorplatz der Villa.	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Apartment mit zwei Fahrzeugplätzen. Zufahrt über die westliche Wohnstraße.	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Aussichtspunkt zu Fuß. Das GPS führt zum Halteplatz am Boulevard.	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Deine Fahrzeuge und die Ausfahrt in die offene Welt.	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Werkstatt für die vorhandenen Fahrzeug-Upgrades und die Abstimmung deines Autos.	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Zufahrt zur Neon Ridge Raceway. Die Rennwahl bleibt am bestehenden Streckeneingang verfügbar.	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Grand-Prix-Rennstrecke mit eigener Zufahrt. Route zum vorhandenen Streckeneingang planen.	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Vorhandene Rennstrecke mit GPS-Zufahrt und Schnellreise zur Startaufstellung.	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Fahrzeughändler mit dem vorhandenen Fahrzeugangebot. Verkäufer: 	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+90-Sekunden-Driftlauf und freies Üben. In der Driftfläche anhalten und das Menü per Interaktion öffnen.	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Treffpunkt am Midnight Yard für Fahrzeuge und freie Fahrt.	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Schnellreisepunkt. Neue Punkte werden beim Besuch entdeckt.	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+{} {} km · Bronze {} s · Silber {} s · Gold {} s. Am Start anhalten und interagieren.	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Gesamte Karte	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Alle ein	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Deine Position / Fahrtrichtung	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Dein Wegpunkt	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+A7 · Autobahn	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Hauptstraße	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Nebenstraße	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Wohn- / Servicestraße	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Hügel / Höhenlagen	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Küste / Wasser	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Innenstadt, Bebauung	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Hafen / Industrie	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Verbindungsstraßen	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+{} · Abkühlung ×{}	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Vorhandener Zielpunkt auf dem Straßennetz. Die sichere Ankunft wird vor der Reise geprüft.	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Wähle einen Marker oder einen Ort aus der Liste. Plane deine Route oder reise zu einem entdeckten Schnellreisepunkt.	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Noch nicht entdeckt	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Ziel: 	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Route nicht verfügbar	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+  ·  Nächster →	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Ort auf der Karte anzeigen	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Schnellreise auswählen	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Keine Ziele für die aktiven Filter.	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Auto	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Ziel entfernen	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Ziehen: Verschieben   ·   Mausrad: Zoom   ·   Klick: Auswahl / Wegpunkt   ·   Rechtsklick: Entfernen   ·   ESC: Zurück	Scripts/OpenWorld/NeonWorldMap.Presentation.cs
+Schnellreise erst nach der Probefahrt.	Scripts/OpenWorld/NeonWorldMap.cs
+Zuerst den Innenstadt-Sprint beenden.	Scripts/OpenWorld/NeonWorldMap.cs
+Zuerst den Showdown beenden.	Scripts/OpenWorld/NeonWorldMap.cs
+Zuerst die Donnerstagsfahrt beenden.	Scripts/OpenWorld/NeonWorldMap.cs
+Schnellreise wird noch vorbereitet.	Scripts/OpenWorld/NeonWorldMap.cs
+Schnellreise wird bereits geladen.	Scripts/OpenWorld/NeonWorldMap.cs
+Zuerst den Drift-Zeitlauf beenden.	Scripts/OpenWorld/NeonWorldMap.cs
+Zuerst das Rennen verlassen.	Scripts/OpenWorld/NeonWorldMap.cs
+Schnellreise: In der Garage ins Auto steigen und ausfahren.	Scripts/OpenWorld/NeonWorldMap.cs
+Schnellreise: Zuerst mit dem Auto die Garage verlassen.	Scripts/OpenWorld/NeonWorldMap.cs
+Schnellreise: Ein- oder Ausfahrt abwarten.	Scripts/OpenWorld/NeonWorldMap.cs
+Schnellreise: Zuerst draußen ins Auto einsteigen.	Scripts/OpenWorld/NeonWorldMap.cs
+Zuerst das Fahrzeugmenü schließen.	Scripts/OpenWorld/NeonWorldMap.cs
+Zuerst die Werkstatt schließen.	Scripts/OpenWorld/NeonWorldMap.cs
+Zuerst die Hebebühne absenken.	Scripts/OpenWorld/NeonWorldMap.cs
+Das Fahrzeug ist gerade nicht fahrbereit.	Scripts/OpenWorld/NeonWorldMap.cs
+Schnellreise benötigt sicheren Bodenkontakt.	Scripts/OpenWorld/NeonWorldMap.cs
+Zuerst das geöffnete Menü schließen.	Scripts/OpenWorld/NeonWorldMap.cs
+Schnellreise momentan nicht verfügbar.	Scripts/OpenWorld/NeonWorldMap.cs
+Ziel wird geladen …	Scripts/OpenWorld/NeonWorldMap.cs
+Umgebung am Ziel wird vorbereitet …	Scripts/OpenWorld/NeonWorldMap.cs
+Ziel nicht sicher – Rückkehr wird geladen …	Scripts/OpenWorld/NeonWorldMap.cs
+Rückkehr wartet auf Welt-Streaming.	Scripts/OpenWorld/NeonWorldMap.cs
+Schnellreise abgebrochen: Ziel nicht sicher.	Scripts/OpenWorld/NeonWorldMap.cs
+Schnellreise unterbrochen – Rückkehr wird geladen …	Scripts/OpenWorld/NeonWorldMap.cs
+Die Welt konnte bisher nicht geladen werden. Du kannst weiter warten.	Scripts/OpenWorld/NeonWorldMap.cs
+Ohne Speichern zum Hauptmenü	Scripts/OpenWorld/NeonWorldMap.cs
+Ungespeicherter Fortschritt geht verloren. Wirklich zum Hauptmenü?	Scripts/OpenWorld/NeonWorldMap.cs
+Weiter warten	Scripts/OpenWorld/NeonWorldMap.cs
+Ohne Speichern verlassen	Scripts/OpenWorld/NeonWorldMap.cs
+Tankstelle Hafen-West	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Hofladen Küstenweg	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Wohnhof Süd	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Gewerbehof Südhafen	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Hofladen Höhenweg	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Rastplatz Südost	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Spedition Hafen-West	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Hafen-West Werkhöfe	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Verteilerhalle Hafen-West	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Lagerhöfe Südhafen	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Kühlhaus Südhafen	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Wohnzeile Küstenbogen	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Wohnhäuser Dünenweg	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Wohnzeile Südallee	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Wohnhöfe am Südpark	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Wohnhäuser Westbogen	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Wohnzeile Westgärten	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Flugfeld Geräteservice	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Wohnhäuser Osthang	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Picknickwiese Südost	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Tankstellensträucher	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+SÜDHAFEN LOGISTIK	Scripts/OpenWorld/OpenWorldLandscape.Frontages.cs
+Wohnstraße Gehweg	Scripts/OpenWorld/OpenWorldLandscape.RegionalCorridors.cs
+Weidezäune am Feldrand	Scripts/OpenWorld/OpenWorldLandscape.RegionalCorridors.cs
+Mira · Siehst du die Garage hinter dem Pool? Der BMW gehört dir.	Scripts/OpenWorld/VillaGarageTransition.Fontanelles.cs
+Wohnhof Fontanelles · Dein Stellplatz	Scripts/OpenWorld/VillaGarageTransition.Fontanelles.cs
+Willkommen zu Hause · Fontanelles House · Die Wohnungstür führt direkt in die Garage	Scripts/OpenWorld/VillaGarageTransition.Fontanelles.cs
+Fontanelles-Garage · Zu einem Fahrzeug gehen und TAB drücken · Tür hinten links zur Wohnung	Scripts/OpenWorld/VillaGarageTransition.Fontanelles.cs
+Fontanelles House · Zwei Stellplätze · Wohnungstür direkt zur Garage	Scripts/OpenWorld/VillaGarageTransition.Fontanelles.cs
+Einfahrt blockiert · Bereich vor dem Garagentor freimachen	Scripts/OpenWorld/VillaGarageTransition.Fontanelles.cs
+Fontanelles House · Einfahrt in die Garage	Scripts/OpenWorld/VillaGarageTransition.Fontanelles.cs
+Kein freier Platz am Garagenzugang	Scripts/OpenWorld/VillaGarageTransition.Fontanelles.cs
+Fontanelles · Wohnung	Scripts/OpenWorld/VillaGarageTransition.Fontanelles.cs
+Ausfahrt ist belegt · Bereich freimachen	Scripts/OpenWorld/VillaGarageTransition.Fontanelles.cs
+Garagentor öffnet nicht	Scripts/OpenWorld/VillaGarageTransition.Fontanelles.cs
+Fontanelles House verlassen · Fahrzeug in der Einfahrt	Scripts/OpenWorld/VillaGarageTransition.Fontanelles.cs
+Villa Stadtblick · Besichtigung bei Lea auf dem Vorplatz	Scripts/OpenWorld/VillaGarageTransition.Meditation.cs
+Villa Stadtblick · Freischaltung bei {} verdienten District-Credits	Scripts/OpenWorld/VillaGarageTransition.Meditation.cs
+Kein Stellplatz für das ausgewählte Fahrzeug verfügbar	Scripts/OpenWorld/VillaGarageTransition.Meditation.cs
+Kein freier Platz zum Aussteigen	Scripts/OpenWorld/VillaGarageTransition.Meditation.cs
+Aquarium-Villa · Fahrzeugwahl am FAHRZEUGE-Tablet im Wohnzimmer	Scripts/OpenWorld/VillaGarageTransition.Meditation.cs
+Garage · Zu einem Fahrzeug gehen und TAB drücken	Scripts/OpenWorld/VillaGarageTransition.Meditation.cs
+Ausfahrt ist belegt	Scripts/OpenWorld/VillaGarageTransition.Meditation.cs
+Villa verlassen · Dein Fahrzeug steht draußen	Scripts/OpenWorld/VillaGarageTransition.Meditation.cs
+Zuerst die Hebebühne vollständig absenken	Scripts/OpenWorld/VillaGarageTransition.Meditation.cs
+Direktausfahrt ist gerade nicht verfügbar	Scripts/OpenWorld/VillaGarageTransition.cs
+Zuerst das geöffnete Menü schließen	Scripts/OpenWorld/VillaGarageTransition.cs
+Fahrzeug nicht verfügbar oder nicht im Besitz	Scripts/OpenWorld/VillaGarageTransition.cs
+Zum ausgewählten Fahrzeug gehen	Scripts/OpenWorld/VillaGarageTransition.cs
+Fahrzeug am Tablet bestätigen	Scripts/OpenWorld/VillaGarageTransition.cs
+Fahrzeug konnte nicht ausgewählt werden	Scripts/OpenWorld/VillaGarageTransition.cs
+Einsteigen nicht möglich · bitte erneut versuchen	Scripts/OpenWorld/VillaGarageTransition.cs
+Ausfahrt ist gerade nicht verfügbar	Scripts/OpenWorld/VillaGarageTransition.cs
+Zum Ausfahren zuerst Gas und Rückwärtsgang loslassen	Scripts/OpenWorld/VillaGarageTransition.cs
+Direktausfahrt · Garagentor öffnet	Scripts/OpenWorld/VillaGarageTransition.cs
+Direktausfahrt konnte nicht gestartet werden	Scripts/OpenWorld/VillaGarageTransition.cs
+Garagentor öffnet nicht · bitte erneut versuchen	Scripts/OpenWorld/VillaGarageTransition.cs
+Ausfahrt nicht möglich · Bereich prüfen	Scripts/OpenWorld/VillaGarageTransition.cs
+Einfahrt unterbrochen · Bereich freihalten	Scripts/OpenWorld/VillaGarageTransition.cs
+Haus konnte nicht geladen werden	Scripts/OpenWorld/VillaGarageTransition.cs
+Willkommen zu Hause · Fahrzeugwahl am FAHRZEUGE-Tablet im Wohnzimmer	Scripts/OpenWorld/VillaGarageTransition.cs
+Direktausfahrt wird vorbereitet	Scripts/OpenWorld/VillaGarageTransition.cs
+Zum Ausfahren zuerst die Hebebühne absenken	Scripts/OpenWorld/VillaGarageTransition.cs
+Ausfahrt belegt · warte auf einen freien Platz	Scripts/OpenWorld/VillaGarageTransition.cs
+: Motor im Stand hochdrehen	Scripts/OpenWorld/VillaGarageTransition.cs
+Langsam in die Villa-Garage fahren	Scripts/OpenWorld/VillaGarageTransition.cs
+ · TAB für Fahrzeugaktionen	Scripts/OpenWorld/VillaVehicleSelection.cs
+)} · {lapTime:F1} s · Gas {gas:P0} · Bremse {(brakeHeld?	Scripts/Suzuka/NeonSuzukaLapDrive.cs
+Rennstrecke wird geladen	Scripts/Suzuka/NeonSuzukaLapTimer.cs
+ · Runde ungültig	Scripts/Suzuka/NeonSuzukaLapTimer.cs
+Gesperrt · wird beim ersten Besuch freigeschaltet	Scripts/Weltkarte/NeonWorldMap.Look.cs
+Freigeschaltet · Klick wählt das Reiseziel	Scripts/Weltkarte/NeonWorldMap.Look.cs
+Schnellreise freigeschaltet	Scripts/Weltkarte/NeonWorldMap.Look.cs
+Kein Schnellreiseziel · nur zur Orientierung	Scripts/Weltkarte/NeonWorldMap.Look.cs
+ hier · erneut klicken zum Wechseln	Scripts/Weltkarte/NeonWorldMap.Look.cs
+Schnellreise: leuchtendes Ziel anklicken oder eine Straße auf der Karte wählen.	Scripts/Weltkarte/NeonWorldMap.Look.cs
+Mehrere Ebenen: Ebene wählen	Scripts/Weltkarte/NeonWorldMap.Look.cs
+Hafen	Scripts/Weltkarte/NeonWorldMapStyleConfig.cs
+Wenn du am Midnight Yard etwas Zeit hast, schau in der Tuningwerkstatt vorbei. Ein erstes Straßen-Teil reicht, um einen Unterschied zu spüren. Dein Wagen ist auch ohne Umbau bereit für Nikos Fahrt.	StoryData/career_milestones.json
+Am Neon Ridge Raceway gibt es Credits für gültige Zeitrennen und neue Bestzeiten. Eine Runde reicht für den Anfang. Such dir deinen Bremspunkt an der Kuppe, bevor du auf die Uhr schaust.	StoryData/career_milestones.json
+Ich bin am Vorplatz der Villa Stadtblick. Falls deine Sammlung wächst, kannst du dir dort die zusätzlichen Stellplätze ansehen. Mit dem Schlüssel bekommst du 15 % Rabatt auf Tuning-Teile.	StoryData/career_milestones.json
+Am Driftkai Südhafen kannst du frei üben oder einen 90-Sekunden-Lauf fahren. Die Innenstadt-Sprints sind auf der Karte markiert. Beim Start schaltet die Stadt auf Nacht um. Pass auf die Blitzer auf. Der Heat-Bonus gehört dir erst, wenn du abgekühlt bist.	StoryData/career_milestones.json
+Vor der großen Nachtfahrt kannst du deinen Lieblingswagen in Ruhe vorbereiten. Wenn du ohnehin nach einer weiteren Garage suchst, frag Lea nach Sa Cala. Dort gibt es 25 % Teilerabatt und 20 % extra auf Eventprämien. Wir warten am Midnight Yard auch mit deinem jetzigen Wagen.	StoryData/career_milestones.json
+Von der Ostachse nordwärts, dann links über den Nordboulevard.	StoryData/city_sprints.json
+Aus der Südstadt nach Norden und am Querriegel rechts nach Osten.	StoryData/city_sprints.json
+Auf der Westachse nach Süden, dann links durch die Innenstadt.	StoryData/city_sprints.json
+Radar Südstadt	StoryData/city_sprints.json
+Kontrolle Südwest	StoryData/city_sprints.json
+Am Start anhalten und kurz stehen bleiben. Gleich geht es los.	StoryData/city_story.json
+Die Polizei sucht dich noch. Erst abhängen, dann starten.	StoryData/city_story.json
+Der Startplatz ist gerade belegt. Kurz warten.	StoryData/city_story.json
+Straßenrennen	StoryData/city_story.json
+Position {0}/{1} · noch {2}	StoryData/city_story.json
+Polizei abhängen	StoryData/city_story.json
+Häng die Polizei ab, erst dann gibt es das Preisgeld. Verstecke: Wohnwagen oder Midnight Yard	StoryData/city_story.json
+Der Stand konnte gerade nicht gesichert werden. Gleich nochmal.	StoryData/city_story.json
+Das hat gekracht! Jemand hat die Polizei gerufen.	StoryData/city_story.json
+Du bist geblitzt worden! Die Polizei ist unterwegs.	StoryData/city_story.json
+Die letzte Nacht um die Krone von Neon District	StoryData/city_story.json
+Bleib an Rafa dran. Hanas Polizei ist hinter euch.	StoryData/city_story.json
+Das letzte Rennen	StoryData/city_story.json
+Rafa vor dir · noch {0}	StoryData/city_story.json
+Enter halten: überspringen	StoryData/city_story.json
+Dein erster Tag in Neon District. Kein Auto, kein Name, nur dein Erspartes.	StoryData/city_story.json
+Gas und Bremse	StoryData/city_story.json
+Alle Einheiten: zwei Wagen Richtung Süden. Heute Nacht entkommt mir keiner.	StoryData/city_story.json
+Zwei Streifen direkt hinter dir! Nicht bremsen, bleib an Rafa!	StoryData/city_story.json
+Nicht schlecht für jemanden, der vor drei Monaten noch zu Fuß unterwegs war.	StoryData/city_story.json
+Die ganze Stadt schaut zu. Hol dir die Krone!	StoryData/city_story.json
+Du willst meine Krone? Dann hol sie dir.	StoryData/city_story.json
+Hana hat die halbe Stadt abgesperrt. Egal was passiert: Bleib an Rafa dran!	StoryData/city_story.json
+Prolog · Neu in der Stadt	StoryData/city_story.json
+Fahr zum Midnight Yard. Heute Nacht ist offenes Rennen.	StoryData/city_story.json
+Da ist ja der Wagen, den ich dir heute verkauft hab. Willkommen am Midnight Yard. Hier treffen sich alle, die nachts fahren.	StoryData/city_story.json
+Offenes Rennen heißt: Wer neu ist, fährt gegen mich. Vom Yard bis runter in die Südstadt. Traust du dich?	StoryData/city_story.json
+Ich bin Leyla. Ich hör den Polizeifunk mit. Wenn es eng wird, sag ich dir, wo du hinfahren musst.	StoryData/city_story.json
+Fahr raus zum Start, Niko stellt sich vor dich. Wer zuerst unten ist, gewinnt.	StoryData/city_story.json
+Rennen gegen Niko: Fahr zum Start vor dem Yard	StoryData/city_story.json
+Rennen gegen Niko	StoryData/city_story.json
+Streife an der Kreuzung! Die haben euch gesehen. Gib Gas!	StoryData/city_story.json
+Okay … du kannst fahren. Wir sehen uns am Yard.	StoryData/city_story.json
+Knapp daneben. Fahr zurück zum Start, wir fahren nochmal.	StoryData/city_story.json
+Die Streife hängt an dir! Fahr zum Wohnwagen nach Fontanelles oder zum Yard. Bleib aus ihrem Blickfeld.	StoryData/city_story.json
+Sauber, die haben dich verloren. Komm zum Yard, Martin will mit dir reden.	StoryData/city_story.json
+Sie haben dich. Das Preisgeld ist weg, und die Strafe tut weh. Fahr zurück zum Start, Niko wartet.	StoryData/city_story.json
+Zurück zum Midnight Yard	StoryData/city_story.json
+Niko geschlagen und der Polizei entkommen. In deiner ersten Nacht. Du kannst bleiben.	StoryData/city_story.json
+Aber du musst wissen, wem die Stadt gehört. Fünf Viertel, fünf Crews. Ada hat die Innenstadt, Selin den Hafen, Cem Neon-West, David Neon-Ost.	StoryData/city_story.json
+Und oben auf dem Ridge sitzt Rafa. Er nennt sich König und kassiert bei jedem Rennen in der Stadt mit.	StoryData/city_story.json
+Wer die vier Bosse schlägt, darf Rafa fordern. Das hat seit Jahren keiner geschafft.	StoryData/city_story.json
+Und bei der Polizei gibt es eine Neue. Hana Berg. Schau gleich mal aufs Handy.	StoryData/city_story.json
+Fang mit der Innenstadt an. Adas Leute fahren heute Nacht in der Südstadt.	StoryData/city_story.json
+Neon District Nachrichten	StoryData/city_story.json
+Neue Hauptkommissarin Hana Berg: »Diesen Sommer hören die Straßenrennen in Neon District auf. Jede Crew, jedes Viertel.«	StoryData/city_story.json
+Kapitel 1 · Innenstadt	StoryData/city_story.json
+Fahr in die Südstadt. Adas Crew wartet am Start.	StoryData/city_story.json
+Zwei Streifen auf der Nord-Süd-Achse! Die warten schon auf euch.	StoryData/city_story.json
+Du bist also Martins Neuer. Schlag uns zwei, dann redet Ada mit dir.	StoryData/city_story.json
+Nicht schlecht. Ada wird das gar nicht gefallen.	StoryData/city_story.json
+Zu langsam für die Innenstadt. Komm wieder an den Start, wenn du dich traust.	StoryData/city_story.json
+Die Polizei ist an dir dran! Raus aus der Innenstadt, ab zum Yard oder zum Wohnwagen.	StoryData/city_story.json
+Weg sind sie. Ada hat schon angerufen, sie will dich sehen.	StoryData/city_story.json
+Du hast meine Leute geschlagen. Mutig. Ostachse, meine Nachtrunde. Du gegen mich.	StoryData/city_story.json
+Bossrennen gegen Ada: Fahr zum Start an der Ostachse	StoryData/city_story.json
+Hana hat Streifen am Nordboulevard! Die wissen, dass ihr kommt.	StoryData/city_story.json
+Meine Runde, meine Regeln. Gewinnst du, gehört die Innenstadt dir. Verlierst du, fährst du hier nie wieder.	StoryData/city_story.json
+Das gibt's nicht. Na gut. Die Innenstadt gehört dir.	StoryData/city_story.json
+Das war's schon? Fahr zurück zum Start, wenn du noch Mut hast.	StoryData/city_story.json
+Jetzt sind sie richtig sauer! Häng sie ab, sonst war alles umsonst.	StoryData/city_story.json
+Die Innenstadt gehört dir. Das spricht sich rum. Auch bei Hana Berg.	StoryData/city_story.json
+Sie haben dich geschnappt. Das Preisgeld ist weg. Ada wartet am Start auf die Revanche.	StoryData/city_story.json
+Die Innenstadt gehört dir. Selin vom Hafen hat schon nach dir gefragt. Ihre Leute warten unten an der Kaistraße.	StoryData/city_story.json
+Kapitel 2 · Hafen	StoryData/city_story.json
+Fahr zum Hafen. Selins Crew wartet an der Kaistraße.	StoryData/city_story.json
+Hafenpolizei an den Kränen! Bleib auf der Straße und fahr nicht zwischen die Container!	StoryData/city_story.json
+Die Innenstadt war leicht. Hier am Hafen gibt es enge Kurven und nassen Asphalt. Mal sehen, ob du bremsen kannst.	StoryData/city_story.json
+Okay, du bist schnell. Selin hat zugeschaut. Sie meldet sich bei dir.	StoryData/city_story.json
+Zu spät gebremst. Komm wieder zum Start, der Hafen läuft nicht weg.	StoryData/city_story.json
+Die Hafenpolizei hängt an dir! Raus aus dem Hafen, ab zum Yard oder zum Wohnwagen.	StoryData/city_story.json
+Sauber, die haben dich verloren. Selin hat dir geschrieben. Schau aufs Handy.	StoryData/city_story.json
+Erwischt. Das Preisgeld ist weg. Mira und Leon warten wieder am Start.	StoryData/city_story.json
+Erst Ada, jetzt meine Leute. Heute Nacht fahren wir zwei, einmal um den ganzen Hafen. Ohne Tricks.	StoryData/city_story.json
+Bossrennen gegen Selin: Fahr zum Start oben am Hafen	StoryData/city_story.json
+Zwei Streifen unten an der Kaistraße! Die wussten genau, wo ihr fahrt.	StoryData/city_story.json
+Hier spricht Berg. Ich übernehme selbst. Sperrt den Hafen ab, heute kommt hier keiner raus.	StoryData/city_story.json
+Weißt du, warum ich noch hier fahre? Weil mich keiner aus dem Hafen vertreibt. Auch Rafa nicht.	StoryData/city_story.json
+Die Polizei redet heute anders im Funk. Ich glaube, Hana ist selbst unterwegs. Pass auf dich auf.	StoryData/city_story.json
+So ist mir lange keiner davongefahren. Komm zum Yard, ich muss dir etwas erzählen.	StoryData/city_story.json
+Der Hafen gehört noch mir. Fahr zurück zum Start, wenn du mehr willst.	StoryData/city_story.json
+Hana ist selbst da draußen! Weg vom Hafen, so schnell du kannst. Zum Yard oder zum Wohnwagen!	StoryData/city_story.json
+Du bist Hana Berg entkommen. In einer Stunde weiß das die ganze Stadt. Selin wartet am Yard auf dich.	StoryData/city_story.json
+Hana hat dich. Das Preisgeld ist weg. Selin wartet am Start auf die Revanche.	StoryData/city_story.json
+Wilde Verfolgung am Hafen: Hauptkommissarin Hana Berg kündigt Straßensperren in allen Vierteln an. »Wir wissen, wer da fährt.«	StoryData/city_story.json
+Fahr zum Midnight Yard. Selin will mit dir reden.	StoryData/city_story.json
+Der Hafen gehört jetzt dir. Ich halte mein Wort. Aber du sollst wissen, gegen wen du da eigentlich fährst.	StoryData/city_story.json
+Vor zwei Jahren hatte ich die größte Crew der Stadt. Eine Woche vor meinem Rennen gegen Rafa stand die Polizei bei uns in der Halle.	StoryData/city_story.json
+Jemand hat ihnen verraten, wo wir sind. Danach ist die Hälfte meiner Leute zu Rafa gegangen.	StoryData/city_story.json
+Du meinst, Rafa hat euch bei der Polizei verpfiffen?	StoryData/city_story.json
+Beweisen kann ich es nicht. Aber seitdem hat ihn keiner mehr gefordert. Frag Martin, der kennt Rafa länger als wir alle.	StoryData/city_story.json
+Das ist lange her. Und es ändert nichts.	StoryData/city_story.json
+Doch. Wenn Rafa damals mit der Polizei geredet hat, dann redet er vielleicht auch mit Hana.	StoryData/city_story.json
+Dann fahren wir ab jetzt vorsichtiger. Der Nächste ist Cem in Neon-West. Er baut die schnellsten Autos der Stadt.	StoryData/city_story.json
+Hab gehört, du hast Selin geschlagen. Respekt. Aber gegen meine Autos hast du keine Chance. Wir sehen uns in Neon-West.	StoryData/city_story.json
+Kapitel 3 · Neon-West	StoryData/city_story.json
+Fortsetzung folgt: Cem wartet in Neon-West. Der Hafen gehört dir schon.	StoryData/city_story.json
+Selin hat am Kai das Licht angelassen. Bei ihr heißt das so viel wie: Fahr morgen wieder vorbei.	StoryData/crew_reactions.json
+Cem hat deinen Rundenschnitt neben meine Richtzeit geschrieben. Sogar die Hundertstel. Das macht er selten.	StoryData/crew_reactions.json
+Ada hat uns das Ergebnis vom Nordboulevard geschickt. Am Midnight Yard wird noch diskutiert, wo du die letzte Sekunde gefunden hast.	StoryData/crew_reactions.json
+Fünf Runden gegen Rafa. Am Ring erkennt man die guten Fahrer daran, dass sie in der fünften noch dieselbe Linie treffen.	StoryData/crew_reactions.json
+Deine Suzuka-Zeit steht jetzt im Schichtbuch. Ich hab Papas Zeile direkt darüber stehen lassen. Sieht richtig aus, die beiden zusammen.	StoryData/crew_reactions.json
+Der Schlüssel für Stadtblick liegt jetzt bei dir. Pack ihn ans gleiche Band wie den Garagenschlüssel. Die Werkstatt kennt den Rabatt schon.	StoryData/crew_reactions.json
+Vom Vorplatz in Stadtblick sieht man nachts die Lichter am Midnight Yard. Wenn du oben bist, blink einmal. Vielleicht seh ich's.	StoryData/crew_reactions.json
+Sa Cala ist übergeben. Der Werkstattrabatt und der Bonus auf deine Eventprämien sind eingetragen. Den Schlüssel kannst du behalten.	StoryData/crew_reactions.json
+Papa ist nach der Schicht manchmal bis Sa Cala gefahren, nur um das Wasser zu hören. Jetzt hast du da einen Platz für deinen Wagen.	StoryData/crew_reactions.json
+Die Achse ist wieder ruhig. Merke dir, wo du abgebogen bist. Manchmal gewinnt man die Nacht, indem man den Motor eine Weile auslässt.	StoryData/crew_reactions.json
+Gold am Driftkai. Vom Kran aus sah dein letzter Übergang aus, als wär der Kai dafür gebaut worden.	StoryData/crew_reactions.json
+Gold in der Innenstadt. Behalt dir den Bremspunkt an der Querstraße. Die Zeit hast du beim Rausfahren geholt.	StoryData/crew_reactions.json
+Kundenüberführungen	StoryData/customer_deliveries.json
+Martin hat Kundenwagen zur Auslieferung. Such dir einen Auftrag aus.	StoryData/customer_deliveries.json
+{0} übergeben · {1} · Zustand {2} %	StoryData/customer_deliveries.json
+Überführung annehmen	StoryData/customer_deliveries.json
+Überführung abbrechen	StoryData/customer_deliveries.json
+Schließ erst die laufende Aktivität ab.	StoryData/customer_deliveries.json
+Der Wagen oder der Auslieferungsplatz ist gerade nicht verfügbar.	StoryData/customer_deliveries.json
+Dein Wagen steht weiterhin am gesicherten Abstellplatz. Du kannst es erneut versuchen.	StoryData/customer_deliveries.json
+Der Auftrag konnte gerade nicht gespeichert werden. Versuch es noch einmal.	StoryData/customer_deliveries.json
+Während der Überführung ist Schnellreise gesperrt.	StoryData/customer_deliveries.json
+Übergabe erledigt · +{0:N0} Cr	StoryData/customer_deliveries.json
+Überführung abgebrochen.	StoryData/customer_deliveries.json
+Der R8 wird bei Leon abgeholt. Stell ihn unten auf der Einfahrt ab.	StoryData/customer_deliveries.json
+David nimmt den GT2 am Osttor entgegen. Die Papiere liegen im Handschuhfach.	StoryData/customer_deliveries.json
+Den SVJ bitte unten in Fontanelles abstellen. Der Kunde kommt dir entgegen.	StoryData/customer_deliveries.json
+Südhafen	StoryData/customer_deliveries.json
+Die LaFerrari geht zum Transport in den Hafen. Die Übergabe ist an der Einfahrt zum Kai.	StoryData/customer_deliveries.json
+Niko nimmt den Chiron am Midnight Yard in Empfang. Auf dem Vorplatz ist ein Stück für dich frei.	StoryData/customer_deliveries.json
+Das letzte Band anhören	StoryData/final_epilogue.json
+GPS zum Midnight Yard setzen	StoryData/final_epilogue.json
+Der Stand konnte noch nicht gespeichert werden. Du kannst es gleich noch einmal versuchen.	StoryData/final_epilogue.json
+Noch nicht gefunden	StoryData/final_epilogue.json
+Anhören	StoryData/final_epilogue.json
+Unter der leeren Tasse am Midnight Yard lag noch ein letztes Band. Seit der großen Nachtfahrt trau ich mich nicht, es allein anzuhören. Komm vorbei, dann hören wir es zusammen.	StoryData/final_epilogue.json
+Niko hat Seite D ins Archiv gelegt. Die Thermoskanne ist noch hier. Wenn du am Donnerstag vorbeikommst, bring ich drei Becher mit. Man weiß ja nie, wer neu dazukommt.	StoryData/final_epilogue.json
+Ich hab Papas Fahrtenbuch heute zugeklappt. Jede Strecke hat jetzt einen Haken, auch die, die er nie zu Ende gefahren ist. Papa hat für so was immer zweimal gehupt. Ich hab es für ihn gemacht.	StoryData/final_epilogue.json
+Den E46 hab ich schon an der Einfahrt gehört. Lass ihn ruhig neben der Tür stehen. Da ist noch Platz.	StoryData/final_epilogue.json
+Ein R34 am Midnight Yard. Meiner stand früher immer mit der Nase zum Tor, damit ich nach der Schicht nicht rangieren musste.	StoryData/final_epilogue.json
+Die Supra erkennt man hier schon an den runden Rücklichtern. Ich hab dir den Stuhl neben Niko freigehalten.	StoryData/final_epilogue.json
+Der E92 klingt hier im Hof noch eine Weile nach. Lass ihn einfach stehen. Ich hol die Tasse vom Fensterbrett.	StoryData/final_epilogue.json
+Ein GT3 RS am Midnight Yard. Früher hätte ich gesagt, so einer fährt nie hinten. Stell ihn ruhig neben den Fox.	StoryData/final_epilogue.json
+Lass den Wagen ruhig da stehen. Ich hab zwei Stühle rausgestellt. Von hier hört man das Band besser.	StoryData/final_epilogue.json
+Mit dem bist du damals bei Martin vom Hof gefahren. Ich hab noch den ersten Eintrag im Buch.	StoryData/final_epilogue.json
+Im Handschuhfach des R34. Lief bei Nikos Abholfahrt nach der Überführung.	StoryData/final_epilogue.json
+Donnerstag, kurz nach zwölf. Leyla wartet in Fontanelles, Martin macht hinten. Na dann. Alle wieder nach Hause.	StoryData/final_epilogue.json
+Seite B · Der Schlüssel	StoryData/final_epilogue.json
+Rückseite von Seite A, im Handschuhfach des R34 gefunden. Aufnahme am Osttor. Abgespielt am Midnight Yard.	StoryData/final_epilogue.json
+Wenn keiner mehr am Tor steht, nimm den Schlüssel. Martins Kleine kommt heute Nacht, ich hab ihn heimgeschickt. Und Niko, falls du das irgendwann hörst: Heute war ich der Letzte. Das war so abgemacht.	StoryData/final_epilogue.json
+Seite C · Der letzte Halt der Nachtfahrt	StoryData/final_epilogue.json
+Am Geländer der Stadtterrasse von Fontanelles aufgenommen und wieder angehört.	StoryData/final_epilogue.json
+Seite D · Unter der leeren Tasse	StoryData/final_epilogue.json
+Unter der leeren Tasse am Midnight Yard. Aus den Jahren, in denen er allein herkam.	StoryData/final_epilogue.json
+Niko, ich hab den Schlüssel wieder unter die leere Tasse gelegt. Falls am Donnerstag jemand zum ersten Mal kommt, stell ihm einen Stuhl hin. Ich hab damals auch erst gewartet, bis mich einer rübergewinkt hat.	StoryData/final_epilogue.json
+Ich hab Seite A noch mal gehört. Papa fährt da eine Runde, die ich nicht kenne. Mein R34 steht am Midnight Yard. Komm vorbei, wenn du Zeit hast.	StoryData/night_journey.json
+Ich hör dich klar. Morgen an der Gabelung halten alle an, bis ich als Letzter durch bin.	StoryData/night_journey.json
+7.3 · Seite B für Leyla	StoryData/night_journey.json
+Mit Niko über Leyla sprechen	StoryData/night_journey.json
+Leyla war in der letzten Nacht am Osttor und hat Seite B nie gehört. Sie glaubt bis heute, Martin hat die anderen sitzen lassen. Ich spiel ihr das Band vor. Bleib bitte dabei.	StoryData/night_journey.json
+Bei Leyla bleiben, während Seite B läuft	StoryData/night_journey.json
+Lass sie. Morgen, wenn die Lampen über dem Hof angehen, sind alle wieder hier. Martin auch.	StoryData/night_journey.json
+Die Karten sind verteilt. Ich bleibe hier am Funk, halte die Einfahrt frei und weise Nachzüglern den Weg. Martin, gib mir durch, wenn dein Fox oben steht.	StoryData/night_journey.json
+An der Gabelung rechts Platz lassen und anhalten. Ich warte auf Martins Fox.	StoryData/night_journey.json
+An der Gabelung neben der Fahrspur anhalten	StoryData/night_journey.json
+Stehen bleiben · Martin meldet sich aus dem Schlusswagen	StoryData/night_journey.json
+Schlusswagen an Spitze. Mein Fox ist durch, hinter mir ist die Straße frei. Weiter zur Terrasse!	StoryData/night_journey.json
+Fahrtenbuch	StoryData/night_journey.json
+Leyla begleitet Niko nach Fontanelles und übernimmt die Strecke am Ridge.	StoryData/night_journey.json
+Martin erwartet Niko am Westbogen und übernimmt mit dem Fox den Schlusswagen.	StoryData/night_journey.json
+Mira hat den Streckenhinweis und führt die Fahrt zum Osttor.	StoryData/night_journey.json
+Niko behält Papas Kassette und führt selbst zum Osttor.	StoryData/night_journey.json
+Mira nimmt die Antworten der alten Schicht am Osttor entgegen.	StoryData/night_journey.json
+Niko verwahrt die Namensliste und fragt die früheren Fahrer persönlich.	StoryData/night_journey.json
+Mira bringt die Einladungen persönlich vorbei. Jona hält am Midnight Yard die Einfahrt und den Funk frei.	StoryData/night_journey.json
+Jona gibt die Treffzeit weiter und fährt mit seinem Yaris vor Martins Schlusswagen.	StoryData/night_journey.json
+Für die Nachtfahrt hast du {0} vorgemerkt.	StoryData/night_journey.json
+Mit dem {0} begleitest du Martins Schlusswagen zur Terrasse.	StoryData/night_journey.json
+Schnellreise erst nach Ende der Fahndung.	StoryData/police_pursuit.json
+Verhaftet · {0:N0} Cr Bußgeld	StoryData/police_pursuit.json
+Überführung · Leihwagen	StoryData/prologue_start.json
+Kunden-SVJ zum Westbogen bringen	StoryData/prologue_start.json
+Martin am Sammelpunkt an der Südachse treffen	StoryData/prologue_start.json
+Bei Martin anhalten oder [{0}] drücken, um zu sprechen	StoryData/prologue_start.json
+Am Westbogen anhalten und den Schlüssel übergeben	StoryData/prologue_start.json
+Such dir bei Martin deinen ersten eigenen Wagen aus	StoryData/prologue_start.json
+Geh in die Halle · Tab am Wagen für Inspektion und Probefahrt	StoryData/prologue_start.json
+Fahr zu deinem Wohnwagen in Fontanelles	StoryData/prologue_start.json
+In deinen Wagen einsteigen und nach Fontanelles fahren	StoryData/prologue_start.json
+Der Stand konnte gerade nicht gesichert werden. Versuch es noch einmal.	StoryData/prologue_start.json
+Schnellreise gibt es nach dem ersten eigenen Auto.	StoryData/prologue_start.json
+Wähle zuerst hier bei Martin einen Gebrauchtwagen aus.	StoryData/prologue_start.json
+Der Prolog-Standort konnte nicht sicher geladen werden. Lade den Spielstand erneut.	StoryData/prologue_start.json
+Bring den Kunden-SVJ sauber zu Martin am Westbogen. Lass dir Zeit. Der Lohn reicht für deinen ersten eigenen Wagen.	StoryData/prologue_start.json
+Neu in der Stadt? Dann brauchst du zuerst ein eigenes Auto. Dein Erspartes reicht für einen ehrlichen Gebrauchten. Schau dich in der Halle um, ich bin Martin.	StoryData/prologue_start.json
+Da bist du. Der SVJ muss nach Westbogen. Niko hat mir den Skyline geliehen. Wir fahren bis zum Tor und sehen, wie sich der Wagen anfühlt. Deinen Lohn gibt’s so oder so.	StoryData/prologue_start.json
+Du warst zuerst am Tor. Gut so. Vorne fahr ich sonst nie, ich bin eher der Letzte. Stell den SVJ auf dem Vorplatz ab. Ich nehme den Schlüssel und sag Niko Bescheid.	StoryData/prologue_start.json
+Ich war heute zuerst am Tor. Passiert mir selten, sonst fahr ich immer hinten. Du hast den SVJ hierhergebracht, das zählt. Stell ihn auf dem Vorplatz ab, Niko holt dich gleich ab.	StoryData/prologue_start.json
+Beschleunigen und bremsen	StoryData/prologue_start.json
+Links und rechts lenken	StoryData/prologue_start.json
+Mit der Handbremse das Heck lösen	StoryData/prologue_start.json
+Martin steigt ein	StoryData/prologue_start.json
+Danke, den Schlüssel nehme ich. Der Besitzer ist auch neu in der Stadt und kennt hier noch keine Straße. Deine {fee} Credits sind da. Niko ist schon unterwegs.	StoryData/prologue_start.json
+Leertaste / Esc · Mitfahrt überspringen	StoryData/prologue_start.json
+Sauber abgeliefert. Mit 30.000 Credits reicht es hier noch nicht für einen Neuwagen. Steig ein. Ich fahr dich zum Gebrauchtwagenmarkt.	StoryData/prologue_start.json
+Das war Seite A. Das Band lag in Papas Handschuhfach, er hat jeden Donnerstag mitlaufen lassen. Hier findest du was Solides für dein Budget. Schau in Ruhe hin und such dir deinen ersten Wagen aus.	StoryData/prologue_start.json
+Gute Wahl. Fahr erst mal zu deinem Stellplatz in Fontanelles. Und heute Nacht komm zum Midnight Yard, da läuft ein offenes Rennen.	StoryData/prologue_start.json
+Dein Wohnwagen. Klein, aber hier sucht dich keiner. Heute Nacht wartet der Midnight Yard.	StoryData/prologue_start.json
+Am Midnight Yard ist ein Platz neben dem R34 frei. Bring deinen Wagen mit.	StoryData/prologue_start.json
+Du bist mit deinem eigenen Wagen gekommen. Diesmal kennen alle den Fahrer.	StoryData/prologue_start.json
+Weißt du noch, wie du deinen ersten Wagen auf dem Markt ausgesucht hast?	StoryData/prologue_start.json
+Von hier aus kann man die Straße sehen, auf der du damals mit dem Kundenwagen losgefahren bist.	StoryData/prologue_start.json
+Die alte Spätschicht	StoryData/spaetschicht_rivals.json
+Öffne das Handy und wähle einen Rivalen.	StoryData/spaetschicht_rivals.json
+Die fünf Namen aus dem Schichtbuch, die nie abgehakt wurden: Die Leute fahren noch. Schau auf dein Handy. Selin fängt am Driftkai an, die anderen melden sich nach und nach.	StoryData/spaetschicht_rivals.json
+Neben Selin Aydins Namen ist ein weißer Strich. Reib mal drüber. Das ist noch Kreide vom Driftkai.	StoryData/spaetschicht_rivals.json
+Siehst du Cem Vogt mit der Stoppuhr? Er schreibt hier jede Rückkehrzeit auf. Meine hat er schon eingekreist.	StoryData/spaetschicht_rivals.json
+Hana am Midnight Yard zur Schlüsselübergabe treffen	StoryData/spaetschicht_rivals.json
+Von Hana den Schlüssel entgegennehmen	StoryData/spaetschicht_rivals.json
+Mach mal die Hand auf. Die Kerbe im Schlüssel ist von meiner ersten Nacht in Suzuka. Jetzt gehört er dir. Donnerstag will ich den Porsche hier einfahren hören.	StoryData/spaetschicht_rivals.json
+Selin hat die Linien am Südhafen nach der Spätschicht selbst gezogen. Im Schichtbuch steht neben ihrem Namen: Erst geradeziehen, dann zählen.	StoryData/spaetschicht_rivals.json
+Zwei saubere 90-Sekunden-Zeitläufe	StoryData/spaetschicht_rivals.json
+Einen persönlichen Drift-Rekord eintragen	StoryData/spaetschicht_rivals.json
+Niko hat mir gesagt, du hast das Heft wieder aufgemacht. Park hinter dem Schild, dann reden wir über die Linie.	StoryData/spaetschicht_rivals.json
+Neunzig Sekunden. Mir ist egal, wie breit du fährst. Was beim Ausleiten übrig bleibt, zählt.	StoryData/spaetschicht_rivals.json
+Die letzte Kurve war deine beste. Schreib die Zahl ordentlich hin. Ich muss sie morgen noch lesen können.	StoryData/spaetschicht_rivals.json
+Lass den Wagen erst wieder gerade laufen. Die Kurve wartet auf dich.	StoryData/spaetschicht_rivals.json
+Cem schrieb am Ridge die Rückkehrzeiten der Spätschicht ins Schichtbuch. Seine eigene Spalte blieb meistens frei.	StoryData/spaetschicht_rivals.json
+Ein gültiges 1-Runden-Zeitrennen	StoryData/spaetschicht_rivals.json
+Ein gültiges 3-Runden-Zeitrennen	StoryData/spaetschicht_rivals.json
+Eine persönliche Rundenbestzeit im Ridge-Zeitfahren	StoryData/spaetschicht_rivals.json
+{runden} Runden · unter {ziel}	StoryData/spaetschicht_rivals.json
+Wenn Leyla dir ihre Richtzeit verraten hat, weißt du, wo du anfangen kannst. Ich warte an der Zufahrt.	StoryData/spaetschicht_rivals.json
+Drei Runden. Die Uhr läuft ab Grün. Spar dir fürs letzte Stück noch eine saubere Linie auf.	StoryData/spaetschicht_rivals.json
+Du hast die dritte Runde gefahren wie die erste. Jetzt weiß ich, welche Zeit in meine Spalte gehört.	StoryData/spaetschicht_rivals.json
+Wir haben noch Licht. Wenn du wieder an der Zufahrt bist, versuchen wir es noch mal.	StoryData/spaetschicht_rivals.json
+Ampel	StoryData/spaetschicht_rivals.json
+Ada brachte die Lieferzettel nach Mitternacht zum Midnight Yard. Auf dem Stadtplan im Schichtbuch hatte sie ihre Abkürzungen mit Bleistift markiert.	StoryData/spaetschicht_rivals.json
+Innenstadt Nacht-Sprint	StoryData/spaetschicht_rivals.json
+Das Kurzstrecken-Zeitfahren abschließen	StoryData/spaetschicht_rivals.json
+Ein Performance-Upgrade im aktuellen Auto verbauen	StoryData/spaetschicht_rivals.json
+Mindestens Bronze in einem Innenstadt-Sprint holen	StoryData/spaetschicht_rivals.json
+Die Seite mit dem Stadtplan ist meine. Komm zur Ostseite der Innenstadt, ich zeige dir die Strecke nach Feierabend.	StoryData/spaetschicht_rivals.json
+Vorne an der Startlinie beginnt die Uhr. Bleib auf deiner Seite und nimm jedes Tor mit.	StoryData/spaetschicht_rivals.json
+Du warst durch, bevor ich den Zettel umdrehen konnte. Ich lasse die Strecke im Buch stehen.	StoryData/spaetschicht_rivals.json
+Uns fehlt ein sauberer Eintrag. Fahr zurück zum Start, ich hab noch Zeit.	StoryData/spaetschicht_rivals.json
+Rafa fuhr am Ring immer das letzte Auto der Spätschicht. Im Schichtbuch findet man seine Stintlängen an den Kaffeeflecken.	StoryData/spaetschicht_rivals.json
+Mindestens ein Stage-2-Teil im aktuellen Auto	StoryData/spaetschicht_rivals.json
+Eine gültige Runde am Neon Ring	StoryData/spaetschicht_rivals.json
+{runden} gültige Runden · unter {ziel}	StoryData/spaetschicht_rivals.json
+Martin hat mein altes Schlusslicht aufgehoben. Fünf Runden am Ring, dann können wir es ihm wiederbringen.	StoryData/spaetschicht_rivals.json
+Fünf gültige Runden am Stück. In der langen Geraden kannst du kurz die Finger lockern.	StoryData/spaetschicht_rivals.json
+Du bist bis zum Schluss auf Linie geblieben. Martin kann das Schlusslicht behalten.	StoryData/spaetschicht_rivals.json
+Bei fünf Runden hilft dir eine schnelle erste allein nicht. Komm wieder, wenn du bereit bist.	StoryData/spaetschicht_rivals.json
+Null Uhr	StoryData/spaetschicht_rivals.json
+Hana brachte den Suzuka-Streckenplan aus ihrer Werkstatt zum Midnight Yard. Die anderen ließen die letzte Zeile des Schichtbuchs für ihre Rückkehr frei.	StoryData/spaetschicht_rivals.json
+Ada im Nacht-Sprint besiegen	StoryData/spaetschicht_rivals.json
+Cem am Ridge und Rafa am Ring besiegen	StoryData/spaetschicht_rivals.json
+Vier Namen hast du abgehakt. Punkte am Kai, Zeiten auf den Strecken. Für den letzten Lauf sehen wir uns in Suzuka.	StoryData/spaetschicht_rivals.json
+Fünf Runden. Die Esses setzen den Rhythmus. Trag ihn bis ins Ziel.	StoryData/spaetschicht_rivals.json
+Ich trage deinen Namen ein. Der GT3 RS gehört in deine Garage. Den Schlüssel bringe ich Donnerstag zum Midnight Yard.	StoryData/spaetschicht_rivals.json
+Für heute klappen wir das Buch zu. Wenn du zurückkommst, steht der Wagen wieder da.	StoryData/spaetschicht_rivals.json
+Am Südhafen hält Jona den Kai für eine letzte Schicht frei. Hol Gold in einem 90-Sekunden-Lauf.	StoryData/thursday_runs.json
+Gold am Kai. Ich häng den Zettel am Midnight Yard neben den Schichtplan.	StoryData/thursday_runs.json
+Bring die Kopie des Schichtbuchs über die Ostachse. Fahr den Ostachsenlauf unter Zielzeit und komm mit mindestens Heat 2 an.	StoryData/thursday_runs.json
+Die Kopie liegt auf der Werkbank. Nimm für den Rückweg ruhig die Nebenstraßen.	StoryData/thursday_runs.json
+Drei Runden am Ridge. Lass dir an der ersten Kuppe Platz für die Linie, die du in Runde drei noch fahren willst.	StoryData/thursday_runs.json
+Drei Runden sind im Protokoll. Schau dir später noch mal deine letzte Bergaufpassage an.	StoryData/thursday_runs.json
+Zwei gültige Runden am Neon Ring. Für das Schichtbuch zählt die Gesamtzeit inklusive Strafen.	StoryData/thursday_runs.json
+Zwei gültige Runden. Die Gesamtzeit schreib ich morgen an die Tafel.	StoryData/thursday_runs.json
+Midnight Yard · Königsklasse	StoryData/thursday_runs.json
+Drei gültige Runden in Suzuka. Am Midnight Yard bleibt die Lampe an, bis du deine Zeit durchgibst.	StoryData/thursday_runs.json
+Deine Zeit hab ich über Funk durchgegeben. Ich mach die Lampe am Midnight Yard jetzt aus.	StoryData/thursday_runs.json
+Gebrauchtwagen in der alten Werkhalle an der Straße nach Fontanelles. Parke vor der Halle und geh zu Fuß zu den Wagen.	StoryData/used_cars.json

@@ -1,0 +1,356 @@
+Audio	NeonGameSettings.Garage.cs
+Standardbelegung wiederherstellen	NeonGameSettings.Garage.cs
+Sehr hoch	NeonGameSettings.Graphics.cs
+Ultra	NeonGameSettings.Graphics.cs
+Profil	NeonGameSettings.Graphics.cs
+MSAA 2×	NeonGameSettings.Graphics.cs
+MSAA 4×	NeonGameSettings.Graphics.cs
+Nativ · 100 %	NeonGameSettings.Graphics.cs
+FSR · 85 %	NeonGameSettings.Graphics.cs
+FSR · 75 %	NeonGameSettings.Graphics.cs
+FSR · 67 %	NeonGameSettings.Graphics.cs
+Transient graphics presets require a protected diagnostic run	NeonGameSettings.Graphics.cs
+Display synchronization is limited to protected diagnostics	NeonGameSettings.Graphics.cs
+Voll	NeonGameSettings.Graphics.cs
+FSR · 	NeonGameSettings.Graphics.cs
+ % (bisher)	NeonGameSettings.Graphics.cs
+ · hart	NeonGameSettings.Graphics.cs
+Geschwindigkeitseffekte	NeonGameSettings.cs
+Fahrphysik	NeonGameSettings.cs
+Kameraempfindlichkeit	NeonGameSettings.cs
+Schattenart	NeonGameSettings.cs
+Minimap	NeonGameSettings.cs
+Auspuff	NeonGameSettings.cs
+Wind	NeonGameSettings.cs
+Verkehrsstil	NeonGameSettings.cs
+Nebeldichte	NeonGameSettings.cs
+Scheibenwischer	NeonGameSettings.cs
+Umgebung	NeonGameSettings.cs
+Hupen	NeonGameSettings.cs
+Nitro	NeonGameSettings.cs
+Gamma	NeonGameSettings.cs
+Bloom	NeonGameSettings.cs
+Randlos	NeonGameSettings.cs
+Arcade	NeonGameSettings.cs
+Standard	NeonGameSettings.cs
+Drag	NeonGameSettings.cs
+Hart	NeonGameSettings.cs
+Weich	NeonGameSettings.cs
+Normal	NeonGameSettings.cs
+Ruhig	NeonGameSettings.cs
+Aggressiv	NeonGameSettings.cs
+Tag	NeonGameSettings.cs
+Sun	NeonGameSettings.cs
+Allgemein [F1]	NeonGameSettings.cs
+Audio [F2]	NeonGameSettings.cs
+Standardbelegung wiederhergestellt.	NeonGameSettings.cs
+Sprache	NeonPauseMenu.cs
+Multiplayer	NeonPauseMenu.cs
+Entwicklermodus	NeonPauseMenu.cs
+Drohnenmodus	NeonPauseMenu.cs
+Vorbereitung fehlgeschlagen. Bitte erneut versuchen.	NeonPauseMenu.Garage.cs
+Villa Stadtblick  ·  {} / {} verdient	NeonPauseMenu.Garage.cs
+Club-Rang · 	NeonPauseMenu.Garage.cs
+Geistermodus: 	NeonPauseMenu.Garage.cs
+Probefahrt beenden	NeonPauseMenu.Garage.cs
+SPIEL STARTEN	NeonPauseMenu.Garage.cs
+Orte  	NeonPauseMenu.Garage.cs
+       Rennarten  	NeonPauseMenu.Garage.cs
+Spielstand laden	NeonPauseMenu.Garage.cs
+BEREIT  ·  100 %	NeonPauseMenu.Garage.cs
+VORBEREITUNG  ·  	NeonPauseMenu.Garage.cs
+Karriere	NeonPauseMenu.Career.cs
+Empfohlen: {} · {}	NeonPauseMenu.Career.cs
+Hauptstory	NeonPauseMenu.Career.cs
+Epilog abgeschlossen · 9/9	NeonPauseMenu.Career.cs
+{}/{} ab Bronze · {}/{} Gold	NeonPauseMenu.Career.cs
+{} · {} Pkt.	NeonPauseMenu.Career.cs
+Immobilien	NeonPauseMenu.Career.cs
+Donnerstag	NeonPauseMenu.Phone.cs
+Besiegt	NeonPauseMenu.Phone.cs
+Herausforderbar	NeonPauseMenu.Phone.cs
+Gesperrt	NeonPauseMenu.Phone.cs
+GPS setzen	NeonPauseMenu.Phone.cs
+Versuch abbrechen	NeonPauseMenu.Phone.cs
+Showdown starten	NeonPauseMenu.Phone.cs
+GPS · 	NeonPauseMenu.Phone.cs
+STRECKE   /   FAHRZEUG   /   MODUS   /   START	NeonPauseMenu.Racing.cs
+Zeitfahren	NeonPauseMenu.Racing.cs
+Freie Fahrt	NeonPauseMenu.Racing.cs
+Starten	NeonPauseMenu.Racing.cs
+Villa Stadtblick	NeonPauseMenu.Multiplayer.cs
+Nutzername · 	NeonPauseMenu.Multiplayer.cs
+Erneut verbinden	NeonPauseMenu.Multiplayer.cs
+Abmelden	NeonPauseMenu.Multiplayer.cs
+Anmelden	NeonPauseMenu.Multiplayer.cs
+Konto erstellen	NeonPauseMenu.Multiplayer.cs
+Nutzername	NeonPauseMenu.Multiplayer.cs
+Passwort	NeonPauseMenu.Multiplayer.cs
+Passwort wiederholen	NeonPauseMenu.Multiplayer.cs
+Bestehendes Konto verbinden	NeonPauseMenu.Multiplayer.cs
+Wird verarbeitet …	NeonPauseMenu.Multiplayer.cs
+Geistermodus	NeonPauseMenu.MultiplayerVilla.cs
+Nitro 	NeonGarageMenuTheme.cs
+  ·  Fernlicht 	NeonGarageMenuTheme.cs
+NEON RING CIRCUIT	NeonRaceMenuUI.cs
+SUZUKA CIRCUIT	NeonRaceMenuUI.cs
+NEON RIDGE RACEWAY	NeonRaceMenuUI.cs
+ KM   /   13 M BREIT	NeonRaceMenuUI.cs
+5,81 KM   /   14 M BREIT	NeonRaceMenuUI.cs
+4,20 KM   /   11 M BREIT	NeonRaceMenuUI.cs
+NEON DISTRICT  /  RENNSTRECKE	NeonRaceMenuUI.cs
+Weiterfahren	NeonRaceMenuUI.cs
+Zeitrennen · {} {}	NeonRaceMenuUI.cs
+Donnerstag · 	NeonRaceMenuUI.cs
+Showdown · 	NeonRaceMenuUI.cs
+HUD reference requires a protected diagnostic	PrototypeDrivingHUD.cs
+Reset  [	PrototypeDrivingHUD.cs
+Pannenhilfe	PrototypeDrivingHUD.cs
+ESP 	PrototypeDrivingHUD.cs
+TCS 	PrototypeDrivingHUD.cs
+ABS 	PrototypeDrivingHUD.cs
+RPM\nx1000	PrototypeDrivingHUD.cs
+MANUELL [	PrototypeDrivingHUD.cs
+AUTO [	PrototypeDrivingHUD.cs
+Prolog	NeonCityStory.cs
+Universal Render Pipeline/Unlit	NeonCityStory.cs
+Leyla · Funk	NeonCityStory.cs
+Wohnwagen Fontanelles	NeonCityHeatSystem.cs
+Midnight Yard	NeonCityHeatSystem.cs
+Sa Cala	NeonCityHeatSystem.cs
+Kontrollen	NeonCityHeatSystem.cs
+Fahndung	NeonCityHeatSystem.cs
+Heat {} · {}   +{} Cr offen	NeonCityHeatSystem.cs
+An installed local meadow is required	NeonWorldLoading.cs
+Suzuka circuit	NeonWorldLoading.cs
+Suzuka meadow unavailable	NeonWorldLoading.cs
+World streamer unavailable	NeonWorldLoading.cs
+World neighbourhood	NeonWorldLoading.cs
+Meadow system unavailable	NeonWorldLoading.cs
+Vegetation resources	NeonWorldLoading.cs
+Vegetation resources unavailable	NeonWorldLoading.cs
+Vegetation coverage	NeonWorldLoading.cs
+Vegetation preparation stopped	NeonWorldLoading.cs
+Vegetation graphics preparation: 	NeonWorldLoading.cs
+World shader preparation: 	NeonWorldLoading.cs
+Gameplay camera unavailable before loading release	NeonWorldLoading.cs
+Final gameplay rendering	NeonWorldLoading.cs
+Vegetation coverage changed before release: 	NeonWorldLoading.cs
+ exceeded loading deadline	NeonWorldLoading.cs
+Vorbereitung: 	NeonMenuPreloader.cs
+Vorbereitung unterbrochen	NeonMenuPreloader.cs
+Texturverzeichnis fehlt	NeonMenuPreloader.cs
+Texturverzeichnis ist leer	NeonMenuPreloader.cs
+Material fehlt: 	NeonMenuPreloader.cs
+Umgebung nicht bereit	NeonMenuPreloader.cs
+Umgebung: 	NeonMenuPreloader.cs
+Grafikgerät fehlt	NeonMenuPreloader.cs
+Shader-Renderziel fehlt	NeonMenuPreloader.cs
+Hidden shader sample	NeonMenuPreloader.cs
+In deiner Garage	NeonDestinationDialog.cs
+Verabschieden	NeonDestinationDialog.cs
+  ·  {} Credits	NeonDestinationDialog.cs
+Neuwagen ansehen	NeonDestinationDialog.cs
+Fahrzeugdetails	NeonDestinationDialog.cs
+Probefahrt (2 Min.)	NeonDestinationDialog.cs
+Galerie	NeonDestinationDialog.cs
+STADTBLICK IMMOBILIEN  /  LEA	NeonDestinationDialog.cs
+MEINE GARAGE  /  FAHRZEUGVERKAUF	NeonDestinationDialog.cs
+Gebrauchtwagenhof	NeonDestinationDialog.cs
+Neuwagen	NeonDestinationDialog.cs
+Serienzustand	NeonDestinationDialog.cs
+Ausstellungsmodell	NeonDestinationDialog.cs
+{} Cr gebraucht · {} Cr neu	NeonDestinationDialog.cs
+Rechte Maustaste  Drehen  ·  Rad  Zoom	NeonDestinationDialog.cs
+{fee}	NeonPrologueData.cs
+Markt · Kollisionskörper	NeonUsedCarArchitecture.cs
+Alter Sichtbeton · warme Ausbesserungen	NeonUsedCarArchitecture.cs
+Ziegel von Fontanelles	NeonUsedCarArchitecture.cs
+Gestrahlter Beton	NeonUsedCarArchitecture.cs
+Dunkles Walzblech	NeonUsedCarArchitecture.cs
+Schwarzgrau	NeonUsedCarArchitecture.cs
+Bordeaux · Händlerfarbe	NeonUsedCarArchitecture.cs
+Aluminium und verzinkter Stahl	NeonUsedCarArchitecture.cs
+Räuchereiche	NeonUsedCarArchitecture.cs
+Wollstoff	NeonUsedCarArchitecture.cs
+Pflanzsubstrat	NeonUsedCarArchitecture.cs
+Olivenlaub	NeonUsedCarArchitecture.cs
+Buchtenmarkierung	NeonUsedCarArchitecture.cs
+Preistafel · gebrochenes Weiß	NeonUsedCarArchitecture.cs
+Warmweiß · Diffusor	NeonUsedCarArchitecture.cs
+Milchglas · Hallenlicht	NeonUsedCarArchitecture.cs
+Halle · geripptes Dachblech	NeonUsedCarArchitecture.cs
+Halle · mattes Oberlicht	NeonUsedCarArchitecture.cs
+Asphalt	NeonUsedCarArchitecture.cs
+Zufahrt	NeonUsedCarArchitecture.cs
+Längsbordstein	NeonUsedCarArchitecture.cs
+Vorderer Bordstein	NeonUsedCarArchitecture.cs
+Torpfosten · Fundament	NeonUsedCarArchitecture.cs
+Torpfosten · Betonschaft	NeonUsedCarArchitecture.cs
+Torpfosten · Attika	NeonUsedCarArchitecture.cs
+Torpfosten · Leuchte	NeonUsedCarArchitecture.cs
+Rückwärtiger Bordstein	NeonUsedCarArchitecture.cs
+Preispult	NeonUsedCarArchitecture.cs
+Preispult · Fuß und Ständer	NeonUsedCarArchitecture.cs
+Preispult · Kartenhalter	NeonUsedCarArchitecture.cs
+Einsteckrahmen	NeonUsedCarArchitecture.cs
+Preistafel · Einleger	NeonUsedCarArchitecture.cs
+Preistafel · Trennlinie	NeonUsedCarArchitecture.cs
+Modell	NeonUsedCarArchitecture.cs
+Klasse und PI	NeonUsedCarArchitecture.cs
+Preis	NeonUsedCarArchitecture.cs
+Zaunpfosten	NeonUsedCarArchitecture.cs
+Zaun · oberer Riegel	NeonUsedCarArchitecture.cs
+Zaun · unterer Riegel	NeonUsedCarArchitecture.cs
+Zaunstab	NeonUsedCarArchitecture.cs
+Abgezogener Hallenbeton	NeonUsedCarArchitecture.cs
+Verkauf · Kalkputz über Mauerwerk	NeonUsedCarArchitecture.cs
+Verkauf · salbeigrüner Stoßanstrich	NeonUsedCarArchitecture.cs
+Verkaufshalle · Betonboden	NeonUsedCarArchitecture.cs
+Rückwand	NeonUsedCarArchitecture.cs
+Halle · seitliche Ziegelwand	NeonUsedCarArchitecture.cs
+Halle · Kalkputz	NeonUsedCarArchitecture.cs
+Halle · mineralischer Sockel	NeonUsedCarArchitecture.cs
+Putzkante	NeonUsedCarArchitecture.cs
+Kalkputz · Abschlussprofil	NeonUsedCarArchitecture.cs
+Halle · dunkler Stoßschutz	NeonUsedCarArchitecture.cs
+Betonstütze	NeonUsedCarArchitecture.cs
+Ziegelpfeiler	NeonUsedCarArchitecture.cs
+Türpfeiler	NeonUsedCarArchitecture.cs
+Gemauerter Sturz	NeonUsedCarArchitecture.cs
+Eingang · Querrahmen	NeonUsedCarArchitecture.cs
+Tür-Oberlicht	NeonUsedCarArchitecture.cs
+Vordach	NeonUsedCarArchitecture.cs
+Vordach · Lichtlinie	NeonUsedCarArchitecture.cs
+Dachschild · emaillierte Kassette	NeonUsedCarArchitecture.cs
+Dachschild · rote Unterkante	NeonUsedCarArchitecture.cs
+AN- & VERKAUF  ·  PROBEFAHRT	NeonUsedCarArchitecture.cs
+Vorplatz · Eingang	NeonUsedCarArchitecture.cs
+Hallenbank · Sitzbrett	NeonUsedCarArchitecture.cs
+Hallenbank · Lehne	NeonUsedCarArchitecture.cs
+Hallenbank · Fuß	NeonUsedCarArchitecture.cs
+Hallenbank · Lehnenstütze	NeonUsedCarArchitecture.cs
+Halle · Aushangrahmen	NeonUsedCarArchitecture.cs
+Halle · Aushangfläche	NeonUsedCarArchitecture.cs
+Halle · Papieraushang	NeonUsedCarArchitecture.cs
+Halle · Aushangkopf	NeonUsedCarArchitecture.cs
+Wandhalter · Feuerlöscher	NeonUsedCarArchitecture.cs
+Erkennungsfeld · Feuerlöscher	NeonUsedCarArchitecture.cs
+Halle · Stahlsäule	NeonUsedCarArchitecture.cs
+Stütze · Steg	NeonUsedCarArchitecture.cs
+Stütze · Flansch	NeonUsedCarArchitecture.cs
+Stütze · Kopfplatte	NeonUsedCarArchitecture.cs
+Stütze · Fußplatte	NeonUsedCarArchitecture.cs
+Halle · Betonschuh	NeonUsedCarArchitecture.cs
+Elektro · Anschlusskasten	NeonUsedCarArchitecture.cs
+Elektro · Abdeckung	NeonUsedCarArchitecture.cs
+Elektro · Kontrollleuchte	NeonUsedCarArchitecture.cs
+Boden · mattes Elfenbein	NeonUsedCarArchitecture.cs
+Beton · Dehnfugen	NeonUsedCarArchitecture.cs
+Mittelgang · Bodenlinie	NeonUsedCarArchitecture.cs
+Eingang · Gummimatte	NeonUsedCarArchitecture.cs
+Oberlicht · unteres Stahlprofil	NeonUsedCarArchitecture.cs
+Oberlicht · oberes Stahlprofil	NeonUsedCarArchitecture.cs
+Sheddach · Stahlsprosse	NeonUsedCarArchitecture.cs
+Sheddach · Oberlicht	NeonUsedCarArchitecture.cs
+Oberlicht	NeonUsedCarArchitecture.cs
+Fachwerkträger · Untergurt	NeonUsedCarArchitecture.cs
+Fachwerkträger · Obergurt	NeonUsedCarArchitecture.cs
+Oberlicht · Tageslicht auf der Ausstellung	NeonUsedCarArchitecture.cs
+Sheddach · Stahlblech	NeonUsedCarArchitecture.cs
+Halle · Ganglicht	NeonUsedCarArchitecture.cs
+Ausstellung · Leuchtstoffprofil	NeonUsedCarArchitecture.cs
+Ausstellung · Diffusor	NeonUsedCarArchitecture.cs
+Ausstellung · neutrales Seitenlicht	NeonUsedCarArchitecture.cs
+Halle · weiches Licht an der Seitenwand	NeonUsedCarArchitecture.cs
+Gemauerte Fensterbrüstung	NeonUsedCarArchitecture.cs
+Fensterbank · Beton	NeonUsedCarArchitecture.cs
+Glastür · geöffneter Flügel	NeonUsedCarArchitecture.cs
+Eingang · Aluminiumrahmen	NeonUsedCarArchitecture.cs
+Eingang · Griff	NeonUsedCarArchitecture.cs
+Eingang · Türglas	NeonUsedCarArchitecture.cs
+Aufbereitung · Sockel	NeonUsedCarArchitecture.cs
+Aufbereitung · Rückwand	NeonUsedCarArchitecture.cs
+Aufbereitung · geschlossene Seitenwand	NeonUsedCarArchitecture.cs
+Aufbereitung · Dach	NeonUsedCarArchitecture.cs
+Aufbereitung · linker Pfeiler	NeonUsedCarArchitecture.cs
+Aufbereitung · rechter Pfeiler	NeonUsedCarArchitecture.cs
+Aufbereitung · Sturz	NeonUsedCarArchitecture.cs
+Sektionaltor	NeonUsedCarArchitecture.cs
+Sektionaltor · Torblatt	NeonUsedCarArchitecture.cs
+Sektionaltor · horizontale Lamelle	NeonUsedCarArchitecture.cs
+Sektionaltor · Führungsprofil	NeonUsedCarArchitecture.cs
+Aufbereitung · Rahmen	NeonUsedCarArchitecture.cs
+Aufbereitung · Torleuchte	NeonUsedCarArchitecture.cs
+Torleuchte	NeonUsedCarArchitecture.cs
+Schutzstreifen	NeonUsedCarArchitecture.cs
+Beratung · Stufe	NeonUsedCarArchitecture.cs
+Beratung · Podest	NeonUsedCarArchitecture.cs
+Empfang · Korpus	NeonUsedCarArchitecture.cs
+Empfang · Thekenplatte	NeonUsedCarArchitecture.cs
+Empfang · eingelassenes Panel	NeonUsedCarArchitecture.cs
+Monitor · Sockel	NeonUsedCarArchitecture.cs
+Monitor · Stütze	NeonUsedCarArchitecture.cs
+Kassenmonitor	NeonUsedCarArchitecture.cs
+Monitor · Statusleiste	NeonUsedCarArchitecture.cs
+Tastatur	NeonUsedCarArchitecture.cs
+Schreibtischlampe · Schirm	NeonUsedCarArchitecture.cs
+Schreibtischlampe · Diffusor	NeonUsedCarArchitecture.cs
+Sofa · Untergestell	NeonUsedCarArchitecture.cs
+Sofa · Rückenpolster	NeonUsedCarArchitecture.cs
+Sofa · Sitzpolster	NeonUsedCarArchitecture.cs
+Sofa	NeonUsedCarArchitecture.cs
+Couchtisch · Platte	NeonUsedCarArchitecture.cs
+Couchtisch · Gestell	NeonUsedCarArchitecture.cs
+Magazin	NeonUsedCarArchitecture.cs
+Aktenschrank	NeonUsedCarArchitecture.cs
+Aktenschrank · Schublade	NeonUsedCarArchitecture.cs
+Aktenschrank · Schubladengriff	NeonUsedCarArchitecture.cs
+Aktenregal · Rückwand	NeonUsedCarArchitecture.cs
+Aktenregal · Fachboden	NeonUsedCarArchitecture.cs
+Aktenordner	NeonUsedCarArchitecture.cs
+Ehemalige Werkbank	NeonUsedCarArchitecture.cs
+Werkbank · Rahmen	NeonUsedCarArchitecture.cs
+Deckenleuchte · warmes Streuglas	NeonUsedCarArchitecture.cs
+Warmweiß · Verkaufsraum	NeonUsedCarArchitecture.cs
+Warmweiß · Rückwand	NeonUsedCarArchitecture.cs
+Verkauf · Holzsockel	NeonUsedCarArchitecture.cs
+Verkauf · Tresenprofil	NeonUsedCarArchitecture.cs
+Verkauf · Oberrahmen	NeonUsedCarArchitecture.cs
+Verkauf · Fensterpfosten	NeonUsedCarArchitecture.cs
+Beratungsglas	NeonUsedCarArchitecture.cs
+Verkauf · emailliertes Hinweisschild	NeonUsedCarArchitecture.cs
+AN- & VERKAUF	NeonUsedCarArchitecture.cs
+Verkauf · Eingangsmatte	NeonUsedCarArchitecture.cs
+Drehstuhl · Rolle	NeonUsedCarArchitecture.cs
+Drehstuhl · Sitzpolster	NeonUsedCarArchitecture.cs
+Drehstuhl · Lehne	NeonUsedCarArchitecture.cs
+Drehstuhl · Armlehne	NeonUsedCarArchitecture.cs
+Fahrzeugposter · Rahmen	NeonUsedCarArchitecture.cs
+Fahrzeugposter · Druck	NeonUsedCarArchitecture.cs
+Posterpapier 	NeonUsedCarArchitecture.cs
+Fahrzeugposter · Silhouette 	NeonUsedCarArchitecture.cs
+Sicherheitsglas	NeonUsedCarArchitecture.cs
+Klares Sicherheitsglas	NeonUsedCarArchitecture.cs
+Pflanzkübel · Beton	NeonUsedCarArchitecture.cs
+Pflanzkübel · Putzkante	NeonUsedCarArchitecture.cs
+Pflanzkübel · Erde	NeonUsedCarArchitecture.cs
+Lichtmast · Fundament	NeonUsedCarArchitecture.cs
+Hof-Lichtmast · Ausleger	NeonUsedCarArchitecture.cs
+Hof-Lichtmast · Strahler	NeonUsedCarArchitecture.cs
+Hof-Lichtmast · Diffusor	NeonUsedCarArchitecture.cs
+Hoflicht	NeonUsedCarArchitecture.cs
+Pylon · Fundament	NeonUsedCarArchitecture.cs
+Pylon · Stahlschaft	NeonUsedCarArchitecture.cs
+Pylon · Werbekörper	NeonUsedCarArchitecture.cs
+Pylon · Bordeaux-Kopf	NeonUsedCarArchitecture.cs
+Pylon · Unterlicht	NeonUsedCarArchitecture.cs
+Händlerfahne · Fuß	NeonUsedCarArchitecture.cs
+Universal Render Pipeline/Lit	NeonUsedCarArchitecture.cs
+Mouse X	NeonUsedCarInspection.cs
+Mouse Y	NeonUsedCarInspection.cs
+Used car / 	NeonUsedCarLot.cs
+Westbogen fehlt im Ortskatalog.	NeonFirstDrive.cs
+Zur eigenen Garage in Fontanelles fahren	NeonFirstDrive.cs
+Mira	NeonFirstDrive.cs
+Ende · GPS aus	NeonFirstDrive.cs
